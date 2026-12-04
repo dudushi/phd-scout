@@ -1,1 +1,118 @@
-[]
+[
+ {
+  "id": "zhu-xiaoxiang",
+  "pi": "Xiaoxiang Zhu",
+  "lab": "Chair of Data Science in Earth Observation (SiPEO)",
+  "institution": "TU Munich",
+  "country": "Germany",
+  "track": "A",
+  "fit": 9,
+  "why": "Leads EO ML (projects ThinkingEarth, AUROrA, EarthCare, ML4Earth listed on lab page, opened tonight). Direct home for L2R4D-style dense EO prediction and multimodal fusion; MCML member (MCML call closes 7 Dec).",
+  "recent_papers": [
+   "titles not verified tonight (arXiv API unreachable); check lab publications page"
+  ],
+  "page_url": "https://www.asg.ed.tum.de/sipeo/jobs",
+  "openings_page": "https://www.asg.ed.tum.de/sipeo/jobs",
+  "last_checked": "2026-12-04",
+  "status": "no opening visible on page tonight; apply via MCML",
+  "topics": [
+   "remote sensing",
+   "computer vision",
+   "time series"
+  ],
+  "hook": "Ranking-based prioritisation (L2R4D) as a loss for foundation-model fine-tuning on multimodal Sentinel stacks.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "kanoulas-evangelos",
+  "pi": "Evangelos Kanoulas",
+  "lab": "Information Retrieval Lab (IRLab)",
+  "institution": "University of Amsterdam",
+  "country": "Netherlands",
+  "track": "A",
+  "fit": 8,
+  "why": "Runs the EVELYN foundation-models-for-environment project (posting verified tonight); IR lab = ranking expertise that matches Kevin's learning-to-rank. Co-supervises with Dr. A. Lucic.",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+  "openings_page": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (deadline 2027-01-15)",
+  "topics": [
+   "learning-to-rank",
+   "remote sensing",
+   "computer vision"
+  ],
+  "hook": "Probabilistic L2R for retrieving and ranking satellite evidence for environmental detections.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "trapp-martin",
+  "pi": "Martin Trapp",
+  "lab": "Probabilistic ML group (WASP)",
+  "institution": "KTH Royal Institute of Technology",
+  "country": "Sweden",
+  "track": "A",
+  "fit": 8,
+  "why": "Works on reliability and uncertainty of ML models with tractable probabilistic models; fits Kevin's Bayesian/MCMC skills. His WASP PhD call closed 19 Dec 2025 (per search result); a LinkedIn card says KTH posted a probabilistic-ML doctoral post 1 day ago (deadline not in text, KTH listing not found).",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.kth.se/lediga-jobb?l=en",
+  "openings_page": "https://www.kth.se/lediga-jobb?l=en",
+  "last_checked": "2026-12-04",
+  "status": "possible new WASP call (unverified)",
+  "topics": [
+   "bayesian ml"
+  ],
+  "hook": "Calibrated uncertainty for ranking losses on dense spatial predictions (L2R4D with probabilistic circuits).",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "nascetti-andrea",
+  "pi": "Andrea Nascetti",
+  "lab": "Geoinformatics / Geodesy",
+  "institution": "KTH Royal Institute of Technology",
+  "country": "Sweden",
+  "track": "A",
+  "fit": 7,
+  "why": "Supervises the railway-monitoring licentiate (verified tonight); works on EO foundation-model themes at KTH per search hits (not verified).",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.kth.se/lediga-jobb/992477?l=en",
+  "openings_page": "https://www.kth.se/lediga-jobb/992477?l=en",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (licentiate, 2026-12-24)",
+  "topics": [
+   "remote sensing",
+   "computer vision"
+  ],
+  "hook": "Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "bagheri-shervin",
+  "pi": "Shervin Bagheri",
+  "lab": "FLOW, Fluids and Surfaces Group",
+  "institution": "KTH Royal Institute of Technology",
+  "country": "Sweden",
+  "track": "B",
+  "fit": 6,
+  "why": "Probabilistic ML for inference and data assimilation in turbulent flows (posting verified tonight). Transfer: Bayesian inference and dense spatio-temporal prediction are an edge over typical fluid-mechanics applicants; ML surrogates for simulation is a new CS direction for Kevin.",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.kth.se/lediga-jobb/982870?l=en",
+  "openings_page": "https://www.kth.se/lediga-jobb/982870?l=en",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (2026-12-21)",
+  "topics": [
+   "bayesian ml",
+   "time series"
+  ],
+  "hook": "Ranking-based experimental design (which sensors to place) for sparse flow measurements.",
+  "first_seen": "2026-12-04"
+ }
+]

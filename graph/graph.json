@@ -1,0 +1,909 @@
+{
+ "nodes": [
+  {
+   "id": "Kevin",
+   "label": "Kevin",
+   "color": {
+    "background": "#222222",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 30,
+   "title": "Kevin Elezi\ntype: kevin  community: 4\nPPR 0.2515  betweenness 0.241  degree 8",
+   "url": "",
+   "shape": "star",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:graph ML",
+   "label": "graph ML",
+   "color": {
+    "background": "#8A8F98",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 27.82926198182286,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0401  betweenness 0.132  degree 4",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:computer vision",
+   "label": "computer vision",
+   "color": {
+    "background": "#8A8F98",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 39.004466034447304,
+   "title": "topic\ntype: topic  community: 4\nPPR 0.0701  betweenness 0.224  degree 10",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:remote sensing",
+   "label": "remote sensing",
+   "color": {
+    "background": "#8A8F98",
+    "border": "#59A14F"
+   },
+   "borderWidth": 3,
+   "size": 40.34347930825762,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0739  betweenness 0.189  degree 11",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:learning-to-rank",
+   "label": "learning-to-rank",
+   "color": {
+    "background": "#8A8F98",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 28.917210317804983,
+   "title": "topic\ntype: topic  community: 4\nPPR 0.0428  betweenness 0.011  degree 4",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:Bayesian ML",
+   "label": "Bayesian ML",
+   "color": {
+    "background": "#8A8F98",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 32.60075369462952,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0525  betweenness 0.324  degree 8",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:time series",
+   "label": "time series",
+   "color": {
+    "background": "#8A8F98",
+    "border": "#B07AA1"
+   },
+   "borderWidth": 3,
+   "size": 29.901742888705474,
+   "title": "topic\ntype: topic  community: 3\nPPR 0.0454  betweenness 0.090  degree 6",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "P:kevin-l2r4d",
+   "label": "Learning to Rank in 2D: Differ",
+   "color": {
+    "background": "#59A14F",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 29.619759097780967,
+   "title": "Learning to Rank in 2D: Differentiable Spatial Prioritization for Deforestation Forecast (IEEE JSTARS 2026)\ntype: paper  community: 4\nPPR 0.0447  betweenness 0.007  degree 4",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "P:kevin-fusion",
+   "label": "Multimodal Fusion for Deforest",
+   "color": {
+    "background": "#59A14F",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 26.749047846526665,
+   "title": "Multimodal Fusion for Deforestation Detection (ISPRS Annals 2026)\ntype: paper  community: 4\nPPR 0.0374  betweenness 0.002  degree 3",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "L:zhu-xiaoxiang",
+   "label": "Xiaoxiang Zhu",
+   "color": {
+    "background": "#4C78A8",
+    "border": "#B07AA1"
+   },
+   "borderWidth": 3,
+   "size": 19.24396720346364,
+   "title": "Xiaoxiang Zhu - TU Munich (fit 9, no opening visible on page tonight; apply via MCML)\ntype: piA  community: 3\nPPR 0.0197  betweenness 0.076  degree 4",
+   "url": "https://www.asg.ed.tum.de/sipeo/jobs",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:TU Munich",
+   "label": "TU Munich",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#B07AA1"
+   },
+   "borderWidth": 3,
+   "size": 11.256793740580592,
+   "title": "TU Munich\ntype: institution  community: 3\nPPR 0.0042  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "L:kanoulas-evangelos",
+   "label": "Evangelos Kanoulas",
+   "color": {
+    "background": "#4C78A8",
+    "border": "#4C78A8"
+   },
+   "borderWidth": 3,
+   "size": 23.779780020502805,
+   "title": "Evangelos Kanoulas - University of Amsterdam (fit 8, recruiting (deadline 2027-01-15))\ntype: piA  community: 0\nPPR 0.0301  betweenness 0.027  degree 5",
+   "url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:University of Amsterdam",
+   "label": "University of Amsterdam",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#4C78A8"
+   },
+   "borderWidth": 3,
+   "size": 16.009308628653145,
+   "title": "University of Amsterdam\ntype: institution  community: 0\nPPR 0.0129  betweenness 0.016  degree 3",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "L:trapp-martin",
+   "label": "Martin Trapp",
+   "color": {
+    "background": "#4C78A8",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 13.449434284278603,
+   "title": "Martin Trapp - KTH Royal Institute of Technology (fit 8, possible new WASP call (unverified))\ntype: piA  community: 1\nPPR 0.0080  betweenness 0.014  degree 2",
+   "url": "https://www.kth.se/lediga-jobb?l=en",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:KTH Royal Institute of Technology",
+   "label": "KTH Royal Institute of Technology",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#59A14F"
+   },
+   "borderWidth": 3,
+   "size": 23.056011990322048,
+   "title": "KTH Royal Institute of Technology\ntype: institution  community: 2\nPPR 0.0284  betweenness 0.093  degree 8",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "L:nascetti-andrea",
+   "label": "Andrea Nascetti",
+   "color": {
+    "background": "#4C78A8",
+    "border": "#59A14F"
+   },
+   "borderWidth": 3,
+   "size": 19.691265589983256,
+   "title": "Andrea Nascetti - KTH Royal Institute of Technology (fit 7, recruiting (licentiate, 2026-12-24))\ntype: piA  community: 2\nPPR 0.0207  betweenness 0.021  degree 4",
+   "url": "https://www.kth.se/lediga-jobb/992477?l=en",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "L:bagheri-shervin",
+   "label": "Shervin Bagheri",
+   "color": {
+    "background": "#E39A3B",
+    "border": "#B07AA1"
+   },
+   "borderWidth": 3,
+   "size": 19.567299654343852,
+   "title": "Shervin Bagheri - KTH Royal Institute of Technology (fit 6, recruiting (2026-12-21))\ntype: piB  community: 3\nPPR 0.0204  betweenness 0.027  degree 4",
+   "url": "https://www.kth.se/lediga-jobb/982870?l=en",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:uva-evelyn-2-phds-ai-for-science",
+   "label": "University of Amsterdam",
+   "color": {
+    "background": "#C0504D",
+    "border": "#4C78A8"
+   },
+   "borderWidth": 3,
+   "size": 23.779780020502805,
+   "title": "Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | fit 9 | chances Medium | deadline 2027-01-15\ntype: position  community: 0\nPPR 0.0301  betweenness 0.027  degree 5",
+   "url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:mcml-phd-matchmaking-2027",
+   "label": "Munich Center for Machin",
+   "color": {
+    "background": "#C0504D",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 22.115068458068286,
+   "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) | fit 8 | chances Low | deadline 2026-12-07\ntype: position  community: 1\nPPR 0.0262  betweenness 0.159  degree 5",
+   "url": "https://mcml.ai/opportunities/",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:Munich Center for Machine Learning (TUM + LMU)",
+   "label": "Munich Center for Machine Learning (TUM + LMU)",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 11.419956147202672,
+   "title": "Munich Center for Machine Learning (TUM + LMU)\ntype: institution  community: 1\nPPR 0.0045  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:uva-phd-bayesian-statistics-deep-learning",
+   "label": "University of Amsterdam",
+   "color": {
+    "background": "#C0504D",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 17.238437823773555,
+   "title": "PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes) | fit 7 | chances Medium | deadline 2027-01-15\ntype: position  community: 1\nPPR 0.0154  betweenness 0.045  degree 3",
+   "url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:kth-phd-probabilistic-ml-fluid-mechanics",
+   "label": "KTH Royal Institute of T",
+   "color": {
+    "background": "#C0504D",
+    "border": "#B07AA1"
+   },
+   "borderWidth": 3,
+   "size": 19.567299654343852,
+   "title": "Doctoral student in probabilistic machine learning for fluid mechanics | fit 6 | chances Medium | deadline 2026-12-21\ntype: position  community: 3\nPPR 0.0204  betweenness 0.027  degree 4",
+   "url": "https://www.kth.se/lediga-jobb/982870?l=en",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:kth-licentiate-ai-multisensor-railway",
+   "label": "KTH Royal Institute of T",
+   "color": {
+    "background": "#C0504D",
+    "border": "#59A14F"
+   },
+   "borderWidth": 3,
+   "size": 19.691265589983256,
+   "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring | fit 6 | chances Medium | deadline 2026-12-24\ntype: position  community: 2\nPPR 0.0207  betweenness 0.021  degree 4",
+   "url": "https://www.kth.se/lediga-jobb/992477?l=en",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:ellis-tampere-multimodal-phd",
+   "label": "Tampere University / ELL",
+   "color": {
+    "background": "#C0504D",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 13.722532565927995,
+   "title": "PhD in Multimodal Learning, Foundation Models and Agentic Systems | fit 6 | chances Medium | deadline 2026-12-31\ntype: position  community: 4\nPPR 0.0085  betweenness 0.061  degree 2",
+   "url": "https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:Tampere University / ELLIS Institute Finland",
+   "label": "Tampere University / ELLIS Institute Finland",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#76B7B2"
+   },
+   "borderWidth": 3,
+   "size": 10.885864436474842,
+   "title": "Tampere University / ELLIS Institute Finland\ntype: institution  community: 4\nPPR 0.0036  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:dfki-nexbite-3-phds-heilbronn",
+   "label": "DFKI",
+   "color": {
+    "background": "#C0504D",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 14.87749657608448,
+   "title": "3 PhD candidates: AI for next-generation food technology (explainable GNNs on a microbiome-gut-brain knowledge graph, agentic recommenders) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 1\nPPR 0.0107  betweenness 0.061  degree 2",
+   "url": "https://de.linkedin.com/jobs/view/doktorand-innen-phd-candidates-m-w-d-x-at-deutsches-forschungszentrum-f%C3%BCr-k%C3%BCnstliche-intelligenz-dfki-4495305697",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:DFKI",
+   "label": "DFKI",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 11.468157347685313,
+   "title": "DFKI\ntype: institution  community: 1\nPPR 0.0045  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:kth-licentiate-ai-spatial-planning",
+   "label": "KTH Royal Institute of T",
+   "color": {
+    "background": "#C0504D",
+    "border": "#59A14F"
+   },
+   "borderWidth": 3,
+   "size": 13.60017335790662,
+   "title": "Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning | fit 5 | chances Medium | deadline 2026-12-24\ntype: position  community: 2\nPPR 0.0083  betweenness 0.006  degree 2",
+   "url": "https://www.kth.se/lediga-jobb/991843?l=en",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:kth-phd-scalable-ml",
+   "label": "KTH Royal Institute of T",
+   "color": {
+    "background": "#C0504D",
+    "border": "#B07AA1"
+   },
+   "borderWidth": 3,
+   "size": 13.75042482989899,
+   "title": "Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW) | fit 5 | chances Medium | deadline 2027-01-15\ntype: position  community: 3\nPPR 0.0085  betweenness 0.002  degree 2",
+   "url": "https://www.kth.se/lediga-jobb/992485?l=en",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:kth-licentiate-compound-climate-risks",
+   "label": "KTH Royal Institute of T",
+   "color": {
+    "background": "#C0504D",
+    "border": "#59A14F"
+   },
+   "borderWidth": 3,
+   "size": 16.43194740227036,
+   "title": "Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES) | fit 4 | chances Medium | deadline 2026-12-24\ntype: position  community: 2\nPPR 0.0138  betweenness 0.013  degree 3",
+   "url": "https://www.kth.se/lediga-jobb/991900?l=en",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:supsi-idsia-phd-causal-multi-agent",
+   "label": "SUPSI",
+   "color": {
+    "background": "#C0504D",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 13.331705987728304,
+   "title": "PhD Student in AI: Causal Modelling and Multi-Agent Systems (SNSF Formal Epistemology of Human-AI Interactions) | fit 4 | chances Low | deadline not stated\ntype: position  community: 1\nPPR 0.0078  betweenness 0.061  degree 2",
+   "url": "https://ch.linkedin.com/jobs/view/phd-student-in-artificial-intelligence-causal-modelling-and-multi-agent-systems-at-university-of-applied-sciences-and-arts-of-southern-switzerland-4496314763",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:SUPSI",
+   "label": "SUPSI",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 10.688652597662482,
+   "title": "SUPSI\ntype: institution  community: 1\nPPR 0.0033  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:polimi-phd-online-learning-game-theory",
+   "label": "Politecnico di Milano",
+   "color": {
+    "background": "#C0504D",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 13.331705987728304,
+   "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) | fit 3 | chances Medium | deadline 2026-12-31\ntype: position  community: 1\nPPR 0.0078  betweenness 0.061  degree 2",
+   "url": "https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:Politecnico di Milano",
+   "label": "Politecnico di Milano",
+   "color": {
+    "background": "#D9D9D9",
+    "border": "#E39A3B"
+   },
+   "borderWidth": 3,
+   "size": 10.688652597662482,
+   "title": "Politecnico di Milano\ntype: institution  community: 1\nPPR 0.0033  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  }
+ ],
+ "edges": [
+  {
+   "from": "Kevin",
+   "to": "T:graph ML",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "T:computer vision",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "T:remote sensing",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "T:learning-to-rank",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "T:Bayesian ML",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "T:time series",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "P:kevin-l2r4d",
+   "weight": 2
+  },
+  {
+   "from": "Kevin",
+   "to": "P:kevin-fusion",
+   "weight": 2
+  },
+  {
+   "from": "T:graph ML",
+   "to": "O:mcml-phd-matchmaking-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:graph ML",
+   "to": "O:uva-phd-bayesian-statistics-deep-learning",
+   "weight": 1
+  },
+  {
+   "from": "T:graph ML",
+   "to": "O:dfki-nexbite-3-phds-heilbronn",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "P:kevin-l2r4d",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "P:kevin-fusion",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "L:zhu-xiaoxiang",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "L:kanoulas-evangelos",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "L:nascetti-andrea",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "O:uva-evelyn-2-phds-ai-for-science",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "O:mcml-phd-matchmaking-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "O:kth-licentiate-ai-multisensor-railway",
+   "weight": 1
+  },
+  {
+   "from": "T:computer vision",
+   "to": "O:ellis-tampere-multimodal-phd",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "P:kevin-l2r4d",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "P:kevin-fusion",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "L:zhu-xiaoxiang",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "L:kanoulas-evangelos",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "L:nascetti-andrea",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "O:uva-evelyn-2-phds-ai-for-science",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "O:mcml-phd-matchmaking-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "O:kth-licentiate-ai-multisensor-railway",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "O:kth-licentiate-ai-spatial-planning",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "O:kth-licentiate-compound-climate-risks",
+   "weight": 1
+  },
+  {
+   "from": "T:learning-to-rank",
+   "to": "P:kevin-l2r4d",
+   "weight": 1
+  },
+  {
+   "from": "T:learning-to-rank",
+   "to": "L:kanoulas-evangelos",
+   "weight": 1
+  },
+  {
+   "from": "T:learning-to-rank",
+   "to": "O:uva-evelyn-2-phds-ai-for-science",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "L:trapp-martin",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "L:bagheri-shervin",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "O:mcml-phd-matchmaking-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "O:uva-phd-bayesian-statistics-deep-learning",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "O:kth-phd-probabilistic-ml-fluid-mechanics",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "O:supsi-idsia-phd-causal-multi-agent",
+   "weight": 1
+  },
+  {
+   "from": "T:Bayesian ML",
+   "to": "O:polimi-phd-online-learning-game-theory",
+   "weight": 1
+  },
+  {
+   "from": "T:time series",
+   "to": "L:zhu-xiaoxiang",
+   "weight": 1
+  },
+  {
+   "from": "T:time series",
+   "to": "L:bagheri-shervin",
+   "weight": 1
+  },
+  {
+   "from": "T:time series",
+   "to": "O:kth-phd-probabilistic-ml-fluid-mechanics",
+   "weight": 1
+  },
+  {
+   "from": "T:time series",
+   "to": "O:kth-phd-scalable-ml",
+   "weight": 1
+  },
+  {
+   "from": "T:time series",
+   "to": "O:kth-licentiate-compound-climate-risks",
+   "weight": 1
+  },
+  {
+   "from": "L:zhu-xiaoxiang",
+   "to": "I:TU Munich",
+   "weight": 1
+  },
+  {
+   "from": "L:kanoulas-evangelos",
+   "to": "I:University of Amsterdam",
+   "weight": 1
+  },
+  {
+   "from": "L:kanoulas-evangelos",
+   "to": "O:uva-evelyn-2-phds-ai-for-science",
+   "weight": 2
+  },
+  {
+   "from": "I:University of Amsterdam",
+   "to": "O:uva-evelyn-2-phds-ai-for-science",
+   "weight": 1
+  },
+  {
+   "from": "I:University of Amsterdam",
+   "to": "O:uva-phd-bayesian-statistics-deep-learning",
+   "weight": 1
+  },
+  {
+   "from": "L:trapp-martin",
+   "to": "I:KTH Royal Institute of Technology",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "L:nascetti-andrea",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "L:bagheri-shervin",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "O:kth-phd-probabilistic-ml-fluid-mechanics",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "O:kth-licentiate-ai-multisensor-railway",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "O:kth-licentiate-ai-spatial-planning",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "O:kth-phd-scalable-ml",
+   "weight": 1
+  },
+  {
+   "from": "I:KTH Royal Institute of Technology",
+   "to": "O:kth-licentiate-compound-climate-risks",
+   "weight": 1
+  },
+  {
+   "from": "L:nascetti-andrea",
+   "to": "O:kth-licentiate-ai-multisensor-railway",
+   "weight": 2
+  },
+  {
+   "from": "L:bagheri-shervin",
+   "to": "O:kth-phd-probabilistic-ml-fluid-mechanics",
+   "weight": 2
+  },
+  {
+   "from": "O:mcml-phd-matchmaking-2027",
+   "to": "I:Munich Center for Machine Learning (TUM + LMU)",
+   "weight": 1
+  },
+  {
+   "from": "O:ellis-tampere-multimodal-phd",
+   "to": "I:Tampere University / ELLIS Institute Finland",
+   "weight": 1
+  },
+  {
+   "from": "O:dfki-nexbite-3-phds-heilbronn",
+   "to": "I:DFKI",
+   "weight": 1
+  },
+  {
+   "from": "O:supsi-idsia-phd-causal-multi-agent",
+   "to": "I:SUPSI",
+   "weight": 1
+  },
+  {
+   "from": "O:polimi-phd-online-learning-game-theory",
+   "to": "I:Politecnico di Milano",
+   "weight": 1
+  }
+ ]
+}

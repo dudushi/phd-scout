@@ -1,1 +1,203 @@
-[]
+[
+ {
+  "id": "mcml-phd-matchmaking-2027",
+  "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)",
+  "lab": "Munich Center for Machine Learning (TUM + LMU)",
+  "url": "https://mcml.ai/opportunities/",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-07",
+  "fit": 8,
+  "chances": "Low",
+  "country": "Germany",
+  "source": "other (mcml.ai)",
+  "institution": "Munich Center for Machine Learning (TUM + LMU)",
+  "topics": [
+   "computer vision",
+   "remote sensing",
+   "bayesian ml",
+   "graph ml"
+  ]
+ },
+ {
+  "id": "uva-evelyn-2-phds-ai-for-science",
+  "title": "Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks",
+  "lab": "Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute",
+  "url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-15",
+  "fit": 9,
+  "chances": "Medium",
+  "country": "Netherlands",
+  "source": "other (AcademicTransfer)",
+  "institution": "University of Amsterdam",
+  "topics": [
+   "remote sensing",
+   "computer vision",
+   "learning-to-rank"
+  ]
+ },
+ {
+  "id": "uva-phd-bayesian-statistics-deep-learning",
+  "title": "PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes)",
+  "lab": "Statistics / ML, with Amsterdam UMC",
+  "url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-15",
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Netherlands",
+  "source": "LinkedIn job + AcademicTransfer",
+  "institution": "University of Amsterdam",
+  "topics": [
+   "bayesian ml",
+   "graph ml"
+  ]
+ },
+ {
+  "id": "kth-phd-probabilistic-ml-fluid-mechanics",
+  "title": "Doctoral student in probabilistic machine learning for fluid mechanics",
+  "lab": "Prof. S. Bagheri, FLOW, Fluids and Surfaces Group",
+  "url": "https://www.kth.se/lediga-jobb/982870?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-21",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies, new channel)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "bayesian ml",
+   "time series"
+  ]
+ },
+ {
+  "id": "kth-phd-scalable-ml",
+  "title": "Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW)",
+  "lab": "Prof. M. Johansson, EECS",
+  "url": "https://www.kth.se/lediga-jobb/992485?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-15",
+  "fit": 5,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "LinkedIn job + KTH vacancies",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "time series"
+  ]
+ },
+ {
+  "id": "kth-licentiate-ai-multisensor-railway",
+  "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring",
+  "lab": "Assoc. Prof. A. Nascetti, Geodesy and Geoinformatics",
+  "url": "https://www.kth.se/lediga-jobb/992477?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-24",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies, new channel)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "computer vision",
+   "remote sensing"
+  ]
+ },
+ {
+  "id": "kth-licentiate-ai-spatial-planning",
+  "title": "Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning",
+  "lab": "Assoc. Prof. Z. Kalantari, Environmental Engineering",
+  "url": "https://www.kth.se/lediga-jobb/991843?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-24",
+  "fit": 5,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies, new channel)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "remote sensing"
+  ]
+ },
+ {
+  "id": "kth-licentiate-compound-climate-risks",
+  "title": "Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES)",
+  "lab": "Assoc. Prof. Z. Kalantari / G. Taheri, SEED",
+  "url": "https://www.kth.se/lediga-jobb/991900?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-24",
+  "fit": 4,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies, new channel)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "remote sensing",
+   "time series"
+  ]
+ },
+ {
+  "id": "ellis-tampere-multimodal-phd",
+  "title": "PhD in Multimodal Learning, Foundation Models and Agentic Systems",
+  "lab": "Multimodal Intelligence Lab, ELLIS Institute Finland",
+  "url": "https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-31",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Finland",
+  "source": "other (ELLIS jobs)",
+  "institution": "Tampere University / ELLIS Institute Finland",
+  "topics": [
+   "computer vision"
+  ]
+ },
+ {
+  "id": "supsi-idsia-phd-causal-multi-agent",
+  "title": "PhD Student in AI: Causal Modelling and Multi-Agent Systems (SNSF Formal Epistemology of Human-AI Interactions)",
+  "lab": "IDSIA USI-SUPSI",
+  "url": "https://ch.linkedin.com/jobs/view/phd-student-in-artificial-intelligence-causal-modelling-and-multi-agent-systems-at-university-of-applied-sciences-and-arts-of-southern-switzerland-4496314763",
+  "first_seen": "2026-12-04",
+  "deadline": null,
+  "fit": 4,
+  "chances": "Low",
+  "country": "Switzerland",
+  "source": "LinkedIn job",
+  "institution": "SUPSI",
+  "topics": [
+   "bayesian ml"
+  ]
+ },
+ {
+  "id": "dfki-nexbite-3-phds-heilbronn",
+  "title": "3 PhD candidates: AI for next-generation food technology (explainable GNNs on a microbiome-gut-brain knowledge graph, agentic recommenders)",
+  "lab": "NexBite@DFKI (Prof. A. Dengel's research area)",
+  "url": "https://de.linkedin.com/jobs/view/doktorand-innen-phd-candidates-m-w-d-x-at-deutsches-forschungszentrum-f%C3%BCr-k%C3%BCnstliche-intelligenz-dfki-4495305697",
+  "first_seen": "2026-12-04",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job",
+  "institution": "DFKI",
+  "topics": [
+   "graph ml"
+  ]
+ },
+ {
+  "id": "polimi-phd-online-learning-game-theory",
+  "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)",
+  "lab": "Prof. A. Marchesi",
+  "url": "https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-31",
+  "fit": 3,
+  "chances": "Medium",
+  "country": "Italy",
+  "source": "other (ELLIS jobs)",
+  "institution": "Politecnico di Milano",
+  "topics": [
+   "bayesian ml"
+  ]
+ }
+]

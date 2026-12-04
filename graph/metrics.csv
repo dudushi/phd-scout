@@ -1,0 +1,35 @@
+node,type,label,degree,weighted_degree,betweenness,closeness,eigenvector,dist_from_kevin,community,reach_ppr
+Kevin,kevin,Kevin,8,16,0.2406,0.5,0.5335,0,4,0.25149
+T:graph ML,topic,graph ML,4,5,0.132,0.3837,0.1732,1,1,0.04008
+T:computer vision,topic,computer vision,10,11,0.224,0.4583,0.3369,1,4,0.07008
+T:remote sensing,topic,remote sensing,11,12,0.1892,0.4583,0.3503,1,2,0.07388
+T:learning-to-rank,topic,learning-to-rank,4,5,0.0111,0.3626,0.2256,1,4,0.04285
+T:Bayesian ML,topic,Bayesian ML,8,9,0.3242,0.4459,0.2075,1,1,0.05248
+T:time series,topic,time series,6,7,0.0895,0.3929,0.2002,1,3,0.04538
+P:kevin-l2r4d,paper,Learning to Rank in 2D: Differ,4,5,0.0072,0.4074,0.2649,1,4,0.04465
+P:kevin-fusion,paper,Multimodal Fusion for Deforest,3,4,0.0016,0.4024,0.2348,1,4,0.03737
+L:zhu-xiaoxiang,piA,Xiaoxiang Zhu,4,4,0.0759,0.375,0.1209,2,3,0.01972
+I:TU Munich,institution,TU Munich,1,1,0.0,0.275,0.0162,3,3,0.00419
+L:kanoulas-evangelos,piA,Evangelos Kanoulas,5,6,0.0268,0.3626,0.1769,2,0,0.03012
+I:University of Amsterdam,institution,University of Amsterdam,3,3,0.0157,0.3367,0.0551,3,0,0.01291
+L:trapp-martin,piA,Martin Trapp,2,2,0.0137,0.3511,0.0402,2,1,0.00797
+I:KTH Royal Institute of Technology,institution,KTH Royal Institute of Technology,8,8,0.0932,0.3587,0.0927,3,2,0.02841
+L:nascetti-andrea,piA,Andrea Nascetti,4,5,0.0211,0.3793,0.1425,2,2,0.02071
+L:bagheri-shervin,piB,Shervin Bagheri,4,5,0.0273,0.3793,0.0914,2,3,0.02043
+O:uva-evelyn-2-phds-ai-for-science,position,University of Amsterdam,5,6,0.0268,0.3626,0.1769,2,0,0.03012
+O:mcml-phd-matchmaking-2027,position,Munich Center for Machin,5,5,0.1589,0.4583,0.1455,2,1,0.02621
+I:Munich Center for Machine Learning (TUM + LMU),institution,Munich Center for Machine Learning (TUM + LMU),1,1,0.0,0.3173,0.0195,3,1,0.00445
+O:uva-phd-bayesian-statistics-deep-learning,position,University of Amsterdam,3,3,0.0445,0.3511,0.0583,2,1,0.01543
+O:kth-phd-probabilistic-ml-fluid-mechanics,position,KTH Royal Institute of T,4,5,0.0273,0.3793,0.0914,2,3,0.02043
+O:kth-licentiate-ai-multisensor-railway,position,KTH Royal Institute of T,4,5,0.0211,0.3793,0.1425,2,2,0.02071
+O:ellis-tampere-multimodal-phd,position,Tampere University / ELL,2,2,0.0606,0.3235,0.0459,2,4,0.00848
+I:Tampere University / ELLIS Institute Finland,institution,Tampere University / ELLIS Institute Finland,1,1,0.0,0.2463,0.0061,3,4,0.0036
+O:dfki-nexbite-3-phds-heilbronn,position,DFKI,2,2,0.0606,0.2845,0.0236,2,1,0.01067
+I:DFKI,institution,DFKI,1,1,0.0,0.223,0.0032,3,1,0.00453
+O:kth-licentiate-ai-spatial-planning,position,KTH Royal Institute of T,2,2,0.0062,0.3511,0.0593,2,2,0.00825
+O:kth-phd-scalable-ml,position,KTH Royal Institute of T,2,2,0.0025,0.3113,0.0392,2,3,0.00853
+O:kth-licentiate-compound-climate-risks,position,KTH Royal Institute of T,3,3,0.0131,0.3587,0.0861,2,2,0.01376
+O:supsi-idsia-phd-causal-multi-agent,position,SUPSI,2,2,0.0606,0.3173,0.0283,2,1,0.00776
+I:SUPSI,institution,SUPSI,1,1,0.0,0.2426,0.0038,3,1,0.0033
+O:polimi-phd-online-learning-game-theory,position,Politecnico di Milano,2,2,0.0606,0.3173,0.0283,2,1,0.00776
+I:Politecnico di Milano,institution,Politecnico di Milano,1,1,0.0,0.2426,0.0038,3,1,0.0033

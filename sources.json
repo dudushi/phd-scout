@@ -1,0 +1,134 @@
+[
+ {
+  "id": "linkedin-guest-jobs",
+  "name": "LinkedIn guest job search",
+  "url": "https://www.linkedin.com/jobs-guest/",
+  "kind": "LinkedIn job",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 4,
+  "hits_last_30d": 4
+ },
+ {
+  "id": "kth-vacancies",
+  "name": "KTH vacancies portal (NEW 2026-12-04)",
+  "url": "https://www.kth.se/lediga-jobb?l=en",
+  "kind": "university portal",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 5,
+  "hits_last_30d": 5
+ },
+ {
+  "id": "ellis-jobs",
+  "name": "ELLIS jobs board",
+  "url": "https://ellis.eu/research/jobs",
+  "kind": "network",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 2,
+  "hits_last_30d": 2
+ },
+ {
+  "id": "academictransfer",
+  "name": "AcademicTransfer (NL)",
+  "url": "https://www.academictransfer.com",
+  "kind": "national portal",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 2,
+  "hits_last_30d": 2
+ },
+ {
+  "id": "mcml-call",
+  "name": "MCML PhD matchmaking call",
+  "url": "https://mcml.ai/opportunities/",
+  "kind": "network",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 1,
+  "hits_last_30d": 1
+ },
+ {
+  "id": "websearch",
+  "name": "WebSearch (general)",
+  "url": "",
+  "kind": "search",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "jobsacuk",
+  "name": "jobs.ac.uk",
+  "url": "https://www.jobs.ac.uk",
+  "kind": "aggregator",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "euraxess",
+  "name": "EURAXESS",
+  "url": "https://euraxess.ec.europa.eu",
+  "kind": "aggregator",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": false,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "jobbnorge",
+  "name": "Jobbnorge",
+  "url": "https://www.jobbnorge.no",
+  "kind": "national portal",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": false,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "academicpositions",
+  "name": "academicpositions.com",
+  "url": "https://academicpositions.com",
+  "kind": "aggregator",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": false,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "findaphd",
+  "name": "FindAPhD",
+  "url": "https://www.findaphd.com",
+  "kind": "aggregator",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": false,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "arxiv-api",
+  "name": "arXiv API",
+  "url": "http://export.arxiv.org",
+  "kind": "papers",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": false,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ }
+]
