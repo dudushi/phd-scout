@@ -245,6 +245,8 @@ chtab="| Channel | Kind | Reachable | Hits (30d) |\n|---|---|---|---|\n"+"".join
 figs=lambda a,b:f'<table><tr><td><img src="figures/{a}.svg" width="100%"></td><td><img src="figures/{b}.svg" width="100%"></td></tr></table>\n'
 rd=f"""# phd-scout: nightly PhD digest for Kevin
 
+**Website:** https://dudushi.github.io/phd-scout/ (same data, with filters, tabs and the interactive graph)
+
 **Last run {TS} (run 4): {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: ML-news mailing list archive. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, Aalto, jobs.ac.uk, AAU vacancy page; LinkedIn guest partly 429.**
 
 ## Closing soon (<=14 days)
@@ -279,4 +281,7 @@ Interactive graph: download graph/graph.html and open it in a browser.
 ## Channels
 {chtab}"""
 open("README.md","w").write(rd)
+# site.json feeds index.html (GitHub Pages). Keep it: the website reads it every load.
+W("site.json",dict(updated=TS,status=re.sub(r"\*\*","",[x for x in rd.split("\n") if x.startswith("**Last run")][0]) if "**Last run" in rd else f"Last run {TS}",
+  digests=sorted(os.listdir("digests"),key=lambda f:(f[:10],int((re.findall(r"run(\d+)",f) or ["1"])[0])),reverse=True),insights=ins))
 print("built",len(open_pos),len(labs))

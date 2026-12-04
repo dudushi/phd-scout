@@ -1,5 +1,7 @@
 # phd-scout: nightly PhD digest for Kevin
 
+**Website:** https://dudushi.github.io/phd-scout/ (same data, with filters, tabs and the interactive graph)
+
 **Last run 2026-12-04 (run 4): 1 new positions, 0 new labs, new channel: ML-news mailing list archive. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, Aalto, jobs.ac.uk, AAU vacancy page; LinkedIn guest partly 429.**
 
 ## Closing soon (<=14 days)
@@ -90,12 +92,12 @@
 - Alexis Hrysiewicz (0.018)
 
 **Communities:**
-- C0: topics computer vision, learning-to-rank; members: Evangelos Kanoulas, University of Amsterdam, Tampere University / ELL, University of Amsterdam, Munich Center for Machin
-- C1: topics remote sensing; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, Alexis Hrysiewicz, Andrea Nascetti, University College Dubli, KTH Royal Institute of T
-- C2: topics time series; members: KTH Royal Institute of T, Shervin Bagheri, Aarhus University, Xiaoxiang Zhu, KTH Royal Institute of T, Christian Reimers / Markus Reichstein
-- C3: topics Bayesian ML; members: Politecnico di Milano, KTH Royal Institute of T, Aarhus University (Roski, Pedro Carvalho / Julian Merder, Martin Trapp, SUPSI
+- C0: topics learning-to-rank, computer vision; members: Tampere University / ELL, Munich Center for Machin, University of Amsterdam, University of Amsterdam, Evangelos Kanoulas
+- C1: topics remote sensing; members: KTH Royal Institute of T, KTH Royal Institute of T, Alexis Hrysiewicz, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, Andrea Nascetti, University College Dubli
+- C2: topics time series; members: KTH Royal Institute of T, Aarhus University, Shervin Bagheri, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, Xiaoxiang Zhu
+- C3: topics Bayesian ML; members: Aarhus University (Roski, Martin Trapp, Politecnico di Milano, KTH Royal Institute of T, Pedro Carvalho / Julian Merder, SUPSI
 - C4: topics -; members: Francois Bremond, Inria Centre at Universi
-- C5: topics graph ML; members: SAP Labs France, ETH Zurich, DFKI, Julia Vogt, ETH Zurich, Christoph Stadtfeld
+- C5: topics graph ML; members: SAP Labs France, Julia Vogt, ETH Zurich, DFKI, Christoph Stadtfeld, ETH Zurich
 
 **Positions whose lab sits in Kevin's own community:** University of Amsterdam, Munich Center for Machin, University of Amsterdam, Tampere University / ELL
 
