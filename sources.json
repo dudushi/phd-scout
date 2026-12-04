@@ -7,8 +7,8 @@
   "added": "2026-12-04",
   "last_used": "2026-12-04",
   "reachable": true,
-  "hits_total": 4,
-  "hits_last_30d": 4
+  "hits_total": 6,
+  "hits_last_30d": 6
  },
  {
   "id": "kth-vacancies",
@@ -18,8 +18,8 @@
   "added": "2026-12-04",
   "last_used": "2026-12-04",
   "reachable": true,
-  "hits_total": 5,
-  "hits_last_30d": 5
+  "hits_total": 9,
+  "hits_last_30d": 9
  },
  {
   "id": "ellis-jobs",
@@ -130,5 +130,16 @@
   "reachable": false,
   "hits_total": 0,
   "hits_last_30d": 0
+ },
+ {
+  "id": "egu-jobs",
+  "name": "EGU jobs board (NEW tonight)",
+  "url": "https://www.egu.eu/jobs/",
+  "kind": "society job board",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 2,
+  "hits_last_30d": 2
  }
 ]

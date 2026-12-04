@@ -199,5 +199,87 @@
   "topics": [
    "bayesian ml"
   ]
+ },
+ {
+  "id": "kth-phd-probabilistic-ml-trapp",
+  "title": "Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making)",
+  "lab": "Prof. M. Trapp (co-sup. D. Broman, H. Azizpour)",
+  "url": "https://www.kth.se/lediga-jobb/993487?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-15",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "bayesian ml",
+   "time series"
+  ]
+ },
+ {
+  "id": "kth-phd-ml-lindeberg-covariant-networks",
+  "title": "Doctoral student in Machine Learning (covariant deep networks under geometric image transformations)",
+  "lab": "Prof. T. Lindeberg, Computational Science and Technology",
+  "url": "https://www.kth.se/lediga-jobb/993494?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-18",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "computer vision"
+  ]
+ },
+ {
+  "id": "aarhus-phd-distributional-regression-env-risk",
+  "title": "PhD in Advancing Environmental Risk Prediction through Distributional Regression (ML-enhanced, aquatic ecosystems)",
+  "lab": "Assoc. Prof. P. Carvalho / Asst. Prof. J. Merder, Dept. of Environmental Science",
+  "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/advancing-environmental-risk-prediction-through-distributional-regression",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-03",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Denmark",
+  "source": "other (EGU jobs board, new channel)",
+  "institution": "Aarhus University (Roskilde)",
+  "topics": [
+   "bayesian ml",
+   "time series"
+  ]
+ },
+ {
+  "id": "ucd-phd-peatland-insar",
+  "title": "PhD Scholarship: Modelling of peatland surface displacements from InSAR observations",
+  "lab": "Dr. A. Hrysiewicz, School of Earth Sciences",
+  "url": "https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/",
+  "first_seen": "2026-12-04",
+  "deadline": null,
+  "fit": 5,
+  "chances": "Medium",
+  "country": "Ireland",
+  "source": "other (EGU jobs board, new channel)",
+  "institution": "University College Dublin",
+  "topics": [
+   "remote sensing"
+  ]
+ },
+ {
+  "id": "sap-cifre-phd-agentic-kg",
+  "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years)",
+  "lab": "SAP Labs France with academic partners (INRIA / CNRS / local universities)",
+  "url": "https://fr.linkedin.com/jobs/view/phd-student-agentic-ai-knowledge-graphs-llms-autonomous-query-reasoning-f-m-at-sap-4496636358",
+  "first_seen": "2026-12-04",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "France",
+  "source": "LinkedIn job",
+  "institution": "SAP Labs France",
+  "topics": [
+   "graph ml"
+  ]
  }
 ]

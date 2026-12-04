@@ -59,10 +59,10 @@
   "recent_papers": [
    "titles not verified tonight"
   ],
-  "page_url": "https://www.kth.se/lediga-jobb?l=en",
-  "openings_page": "https://www.kth.se/lediga-jobb?l=en",
+  "page_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+  "openings_page": "https://www.kth.se/lediga-jobb/993487?l=en",
   "last_checked": "2026-12-04",
-  "status": "possible new WASP call (unverified)",
+  "status": "recruiting: WASP PhD in Probabilistic ML, deadline 2027-01-15 (verified)",
   "topics": [
    "bayesian ml"
   ],
@@ -113,6 +113,98 @@
    "time series"
   ],
   "hook": "Ranking-based experimental design (which sensors to place) for sparse flow measurements.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "reimers-reichstein-jena",
+  "pi": "Christian Reimers / Markus Reichstein",
+  "lab": "Adapting Machine Learning for the Earth System (Dept. Biogeochemical Integration); ELLIS Unit Jena",
+  "institution": "Max Planck Institute for Biogeochemistry, Jena",
+  "country": "Germany",
+  "track": "A",
+  "fit": 7,
+  "why": "ELLIS Unit Jena (MPI-BGC, Uni Jena, DLR) targets AI for climate and Earth system science. Reimers' group works on ML for the Earth system, e.g. 'Atmospheric transport modeling of CO2 with neural networks' (JAMES 2025), and hybrid hydrology-carbon models (GMD 2026). Spatio-temporal dense prediction and uncertainty overlap Kevin's EO and Bayesian skills.",
+  "recent_papers": [
+   "Atmospheric transport modeling of CO2 with neural networks, 2025 (Benson, Bastos, Reimers, Winkler, Yang, Reichstein; JAMES)",
+   "Hybrid hydrological-carbon cycle model H2CM, 2026 (GMD, preprint egusphere-2025-3123)"
+  ],
+  "page_url": "https://www.bgc-jena.mpg.de/en/bgi/amles",
+  "openings_page": "https://www.bgc-jena.mpg.de/en/bgi/amles",
+  "last_checked": "2026-12-04",
+  "status": "no opening verified tonight",
+  "topics": [
+   "remote sensing",
+   "time series",
+   "bayesian ml"
+  ],
+  "hook": "Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "lindeberg-tony",
+  "pi": "Tony Lindeberg",
+  "lab": "Computational Science and Technology (CST), scale-space and covariant networks",
+  "institution": "KTH Royal Institute of Technology",
+  "country": "Sweden",
+  "track": "B",
+  "fit": 6,
+  "why": "Recruiting for covariant deep networks (posting verified tonight). Geometric/equivariant deep learning is a CS direction new to Kevin where PyTorch dense prediction experience transfers; multi-scale structure of satellite imagery is a natural test bed.",
+  "recent_papers": [
+   "titles not verified tonight; see posting project 'Covariant deep networks under geometric image transformations'"
+  ],
+  "page_url": "https://www.kth.se/lediga-jobb/993494?l=en",
+  "openings_page": "https://www.kth.se/lediga-jobb/993494?l=en",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (deadline 2027-01-18)",
+  "topics": [
+   "computer vision"
+  ],
+  "hook": "Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "carvalho-pedro",
+  "pi": "Pedro Carvalho / Julian Merder",
+  "lab": "Dept. of Environmental Science (Roskilde)",
+  "institution": "Aarhus University (Roskilde)",
+  "country": "Denmark",
+  "track": "B",
+  "fit": 5,
+  "why": "Recruiting for ML-enhanced distributional regression on aquatic ecosystems (posting verified via EGU tonight). Kevin's GLM/bootstrap/Bayesian skills transfer to biodiversity/ecology ML.",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/advancing-environmental-risk-prediction-through-distributional-regression",
+  "openings_page": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/advancing-environmental-risk-prediction-through-distributional-regression",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (deadline 2027-01-03)",
+  "topics": [
+   "bayesian ml",
+   "time series"
+  ],
+  "hook": "Spatio-temporal distributional models of algal-bloom risk fused with Sentinel-2 imagery.",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "hrysiewicz-alexis",
+  "pi": "Alexis Hrysiewicz",
+  "lab": "Remote sensing and modelling team (peatlands, volcanoes, landslides)",
+  "institution": "University College Dublin",
+  "country": "Ireland",
+  "track": "A",
+  "fit": 4,
+  "why": "SAR/InSAR remote sensing PI recruiting a PhD (verified tonight); modelling-heavy, light on ML.",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/",
+  "openings_page": "https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (open until filled)",
+  "topics": [
+   "remote sensing"
+  ],
+  "hook": "Learned InSAR time-series displacement forecasting with uncertainty.",
   "first_seen": "2026-12-04"
  }
 ]
