@@ -245,7 +245,7 @@ chtab="| Channel | Kind | Reachable | Hits (30d) |\n|---|---|---|---|\n"+"".join
 figs=lambda a,b:f'<table><tr><td><img src="figures/{a}.svg" width="100%"></td><td><img src="figures/{b}.svg" width="100%"></td></tr></table>\n'
 rd=f"""# phd-scout: nightly PhD digest for Kevin
 
-**Website:** https://dudushi.github.io/phd-scout/ (same data, with filters, tabs and the interactive graph)
+**Dashboard:** download [dashboard.html](dashboard.html) (Download raw file) and open it in a browser: same data with tabs, filters and the interactive graph.
 
 **Last run {TS} (run 4): {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: ML-news mailing list archive. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, Aalto, jobs.ac.uk, AAU vacancy page; LinkedIn guest partly 429.**
 
@@ -284,4 +284,8 @@ open("README.md","w").write(rd)
 # site.json feeds index.html (GitHub Pages). Keep it: the website reads it every load.
 W("site.json",dict(updated=TS,status=re.sub(r"\*\*","",[x for x in rd.split("\n") if x.startswith("**Last run")][0]) if "**Last run" in rd else f"Last run {TS}",
   digests=sorted(os.listdir("digests"),key=lambda f:(f[:10],int((re.findall(r"run(\d+)",f) or ["1"])[0])),reverse=True),insights=ins))
+# dashboard.html = index.html with every data file inlined: one file that works offline (repo is private, no Pages).
+_emb={f:open(f,encoding="utf-8").read() for f in ["seen.json","labs.json","archive.json","applications.json","sources.json","site.json","graph/metrics.csv","graph/graph.html"]+[f"figures/{x}" for x in os.listdir("figures") if x.endswith(".svg")]+[f"digests/{x}" for x in os.listdir("digests")] if os.path.exists(f)}
+_js="<script>window.EMBED="+json.dumps(_emb,ensure_ascii=False).replace("</","<\\/")+";</script>"
+open("dashboard.html","w",encoding="utf-8").write(open("index.html",encoding="utf-8").read().replace("<!--EMBED-->",_js,1))
 print("built",len(open_pos),len(labs))
