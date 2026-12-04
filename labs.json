@@ -22,7 +22,9 @@
   ],
   "hook": "Ranking-based prioritisation (L2R4D) as a loss for foundation-model fine-tuning on multimodal Sentinel stacks.",
   "first_seen": "2026-12-04",
-  "city": "Munich"
+  "city": "Munich",
+  "lifecycle": "active",
+  "next_check": "2026-12-11"
  },
  {
   "id": "kanoulas-evangelos",
@@ -47,7 +49,9 @@
   ],
   "hook": "Probabilistic L2R for retrieving and ranking satellite evidence for environmental detections.",
   "first_seen": "2026-12-04",
-  "city": "Amsterdam"
+  "city": "Amsterdam",
+  "lifecycle": "active",
+  "next_check": "2026-12-11"
  },
  {
   "id": "trapp-martin",
@@ -70,7 +74,9 @@
   ],
   "hook": "Calibrated uncertainty for ranking losses on dense spatial predictions (L2R4D with probabilistic circuits).",
   "first_seen": "2026-12-04",
-  "city": "Stockholm"
+  "city": "Stockholm",
+  "lifecycle": "active",
+  "next_check": "2026-12-11"
  },
  {
   "id": "nascetti-andrea",
@@ -94,7 +100,9 @@
   ],
   "hook": "Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.",
   "first_seen": "2026-12-04",
-  "city": "Stockholm"
+  "city": "Stockholm",
+  "lifecycle": "active",
+  "next_check": "2026-12-18"
  },
  {
   "id": "bagheri-shervin",
@@ -118,7 +126,9 @@
   ],
   "hook": "Ranking-based experimental design (which sensors to place) for sparse flow measurements.",
   "first_seen": "2026-12-04",
-  "city": "Stockholm"
+  "city": "Stockholm",
+  "lifecycle": "active",
+  "next_check": "2026-12-18"
  },
  {
   "id": "reimers-reichstein-jena",
@@ -144,7 +154,9 @@
   ],
   "hook": "Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.",
   "first_seen": "2026-12-04",
-  "city": "Jena"
+  "city": "Jena",
+  "lifecycle": "active",
+  "next_check": "2026-12-18"
  },
  {
   "id": "lindeberg-tony",
@@ -167,7 +179,9 @@
   ],
   "hook": "Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.",
   "first_seen": "2026-12-04",
-  "city": "Stockholm"
+  "city": "Stockholm",
+  "lifecycle": "active",
+  "next_check": "2026-12-18"
  },
  {
   "id": "carvalho-pedro",
@@ -191,7 +205,9 @@
   ],
   "hook": "Spatio-temporal distributional models of algal-bloom risk fused with Sentinel-2 imagery.",
   "first_seen": "2026-12-04",
-  "city": "Roskilde"
+  "city": "Roskilde",
+  "lifecycle": "active",
+  "next_check": "2027-01-03"
  },
  {
   "id": "hrysiewicz-alexis",
@@ -214,7 +230,9 @@
   ],
   "hook": "Learned InSAR time-series displacement forecasting with uncertainty.",
   "first_seen": "2026-12-04",
-  "city": "Dublin"
+  "city": "Dublin",
+  "lifecycle": "active",
+  "next_check": "2027-01-03"
  },
  {
   "id": "bremond-francois",
@@ -237,7 +255,9 @@
   ],
   "hook": "Spatio-temporal ranking losses for insect/animal detection across multi-camera networks.",
   "first_seen": "2026-12-04",
-  "city": "Sophia Antipolis"
+  "city": "Sophia Antipolis",
+  "lifecycle": "active",
+  "next_check": "2027-01-03"
  },
  {
   "id": "stadtfeld-christoph",
@@ -261,7 +281,9 @@
   ],
   "hook": "Bayesian inference for dynamics on temporal contact networks combining SIR/opinion models with GNN surrogates.",
   "first_seen": "2026-12-04",
-  "city": "Zurich"
+  "city": "Zurich",
+  "lifecycle": "active",
+  "next_check": "2027-01-03"
  },
  {
   "id": "vogt-julia",
@@ -285,6 +307,8 @@
   ],
   "hook": "Patch/non-uniform tokenisation of irregular clinical time series for foundation models.",
   "first_seen": "2026-12-04",
-  "city": "Zurich"
+  "city": "Zurich",
+  "lifecycle": "active",
+  "next_check": "2026-12-18"
  }
 ]

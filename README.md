@@ -5,6 +5,13 @@
 ## Closing soon (<=14 days)
 - **2026-12-07** (3 d): [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) (Munich Center for Machine Learning (TUM + LMU)), fit 8, chances Low
 
+## My applications
+| Status | Position | Institution | Deadline | Date | Notes |
+|---|---|---|---|---|---|
+| **planned** | MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) | Munich Center for Machine Learning (TUM + LMU) | 2026-12-07 | 2026-12-04 | Target: Prof. Busam group (TUM). Letter drafted. Contact: Michael Greza. |
+| **planned** | PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | SAP Labs France |  | 2026-12-04 | CIFRE, SAP Labs France. Letter drafted. |
+| **planned** | PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) | Politecnico di Milano | 2026-12-31 | 2026-12-04 | Email to Prof. Marchesi drafted (Italian). |
+
 ## Open positions
 | Fit | Chances | Title | Lab / PI | City | Country | Deadline | Source | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -83,12 +90,12 @@
 - Alexis Hrysiewicz (0.018)
 
 **Communities:**
-- C0: topics learning-to-rank, computer vision; members: University of Amsterdam, Munich Center for Machin, Tampere University / ELL, University of Amsterdam, Evangelos Kanoulas
-- C1: topics remote sensing; members: Andrea Nascetti, University College Dubli, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Alexis Hrysiewicz, Tony Lindeberg, KTH Royal Institute of T
-- C2: topics time series; members: KTH Royal Institute of T, Shervin Bagheri, Christian Reimers / Markus Reichstein, Aarhus University, Xiaoxiang Zhu, KTH Royal Institute of T
-- C3: topics Bayesian ML; members: Pedro Carvalho / Julian Merder, Politecnico di Milano, Martin Trapp, SUPSI, KTH Royal Institute of T, Aarhus University (Roski
+- C0: topics computer vision, learning-to-rank; members: Evangelos Kanoulas, University of Amsterdam, Tampere University / ELL, University of Amsterdam, Munich Center for Machin
+- C1: topics remote sensing; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, Alexis Hrysiewicz, Andrea Nascetti, University College Dubli, KTH Royal Institute of T
+- C2: topics time series; members: KTH Royal Institute of T, Shervin Bagheri, Aarhus University, Xiaoxiang Zhu, KTH Royal Institute of T, Christian Reimers / Markus Reichstein
+- C3: topics Bayesian ML; members: Politecnico di Milano, KTH Royal Institute of T, Aarhus University (Roski, Pedro Carvalho / Julian Merder, Martin Trapp, SUPSI
 - C4: topics -; members: Francois Bremond, Inria Centre at Universi
-- C5: topics graph ML; members: ETH Zurich, Christoph Stadtfeld, DFKI, SAP Labs France, ETH Zurich, Julia Vogt
+- C5: topics graph ML; members: SAP Labs France, ETH Zurich, DFKI, Julia Vogt, ETH Zurich, Christoph Stadtfeld
 
 **Positions whose lab sits in Kevin's own community:** University of Amsterdam, Munich Center for Machin, University of Amsterdam, Tampere University / ELL
 
@@ -135,6 +142,10 @@ ML-news mailing list archive (groups.google.com/g/ml-news, also uai-list): reach
 
 ## Searches done
 7 WebSearch queries (EO/remote sensing, GNN, Italian dottorato, TU Delft, ML-news, Bayesian/UQ), 8 fetches. LinkedIn guest search: 429 on 2 of 3 queries (rate limited; one EO query returned only non-PhD cards). Fewer than the 25 requests requested because of time budget.
+
+
+## Archive
+0 archived positions ([ARCHIVE.md](ARCHIVE.md)). Strong-fit calls (fit >= 7) keep their lab on the watch list.
 
 
 ## Past digests

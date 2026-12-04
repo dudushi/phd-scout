@@ -5,7 +5,10 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from collections import Counter, defaultdict
 R=os.path.dirname(os.path.abspath(__file__)); os.chdir(R)
-TODAY=datetime.date(2026,12,4); TS=TODAY.isoformat()
+from zoneinfo import ZoneInfo
+TODAY=datetime.datetime.now(ZoneInfo("Europe/Rome")).date()  # never hard-code the date
+if os.environ.get("SCOUT_TODAY"): TODAY=datetime.date.fromisoformat(os.environ["SCOUT_TODAY"])
+TS=TODAY.isoformat()
 def J(f,d=None):
     return json.load(open(f)) if os.path.exists(f) else d
 def W(f,o): json.dump(o,open(f,"w"),indent=1,ensure_ascii=False)
@@ -24,7 +27,7 @@ LABS_NEW=[]
 CITY={"TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis"}
 
 # ---------------- persist state ----------------
-seen=J("seen.json",[]); sid={s["id"] for s in seen}
+seen=J("seen.json",[]); sid={s["id"] for s in seen}|{a["id"] for a in J("archive.json",[])}  # archived ids are never re-added
 for p in NEW:
     if p["id"] not in sid:
         seen.append(dict(id=p["id"],title=p["title"],lab=p["lab"],url=p["url"],first_seen=TS,deadline=p["deadline"],fit=p["fit"],chances=p["chances"],country=p["country"],source=p["source"],institution=p["institution"],city=p["city"],topics=p["topics"]))
@@ -78,14 +81,18 @@ def ptable(rows):
     o="| Fit | Chances | Title | Lab / PI | City | Country | Deadline | Source | Link |\n|---|---|---|---|---|---|---|---|---|\n"
     for s in rows: o+=f"| {s['fit']} | {s['chances']} | {s['title']} | {s['lab']} | {s.get('city','')} | {s['country']} | {dl(s)} | {s['source']} | {link(s)} |\n"
     return o
-labsA=sorted([l for l in labs if l["track"]=="A"],key=lambda l:-l["fit"]); labsB=sorted([l for l in labs if l["track"]=="B"],key=lambda l:-l["fit"])
+live=[l for l in labs if l.get("lifecycle")!="dormant"]; dormant=[l for l in labs if l.get("lifecycle")=="dormant"]
+labsA=sorted([l for l in live if l["track"]=="A"],key=lambda l:-l["fit"]); labsB=sorted([l for l in live if l["track"]=="B"],key=lambda l:-l["fit"])
+def lstat(l):
+    pc=l.get("past_calls",[])
+    return (f"WATCH ({len(pc)} past call{'s' if len(pc)!=1 else ''}: "+"; ".join(c["title"][:40]+" ("+str(c.get("deadline"))+")" for c in pc)+"). " if l.get("lifecycle")=="watch" else "")+l["status"]
 def ltable(rows):
     o="| Fit | PI | Lab | Institution | City | Country | Why | Recruiting? | Cold-email hook |\n|---|---|---|---|---|---|---|---|---|\n"
-    for l in rows: o+=f"| {l['fit']} | [{l['pi']}]({l['page_url']}) | {l['lab']} | {l['institution']} | {l.get('city','')} | {l['country']} | {l['why']} | {l['status']} | {l['hook']} |\n"
+    for l in rows: o+=f"| {l['fit']} | [{l['pi']}]({l['page_url']}) | {l['lab']} | {l['institution']} | {l.get('city','')} | {l['country']} | {l['why']} | {lstat(l)} | {l['hook']} |\n"
     return o
-top10="\n".join(f"{i+1}. **{l['pi']}** ({l['institution']}, fit {l['fit']}): {l['hook']}" for i,l in enumerate(sorted(labs,key=lambda l:-l["fit"])[:10]))
+top10="\n".join(f"{i+1}. **{l['pi']}** ({l['institution']}, fit {l['fit']}): {l['hook']}" for i,l in enumerate(sorted(live,key=lambda l:-l["fit"])[:10]))
 open("TRACKER.md","w").write(f"# Open positions (updated {TS})\n\n"+ptable(open_pos))
-open("LABS.md","w").write(f"# Labs and professors (updated {TS})\n\n## Top 10 to email this month\n{top10}\n\n## Track A: on my path\n{ltable(labsA)}\n## Track B: new strong fit\n{ltable(labsB)}\n")
+open("LABS.md","w").write(f"# Labs and professors (updated {TS})\n\n## Top 10 to email this month\n{top10}\n\n## Track A: on my path\n{ltable(labsA)}\n## Track B: new strong fit\n{ltable(labsB)}\n"+(f"\n## Dormant (kept, not shown in README)\n{ltable(dormant)}" if dormant else ""))
 
 # ---------------- plots ----------------
 # STYLE SPEC: font 10 / ticks 9 / legend 8.5 / annotations >= 8.5 / graph labels >= 7.5; dark #0d1117. Nightly runs must keep this.
@@ -229,6 +236,10 @@ ML-news mailing list archive (groups.google.com/g/ml-news, also uai-list): reach
 
 """
 open(f"digests/{TS}-run4.md","w").write(dig)
+apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}
+apptab="| Status | Position | Institution | Deadline | Date | Notes |\n|---|---|---|---|---|---|\n"+"".join(f"| **{a.get('status','')}** | {allpos.get(a.get('id'),{}).get('title',a.get('title',''))} | {allpos.get(a.get('id'),{}).get('institution',a.get('institution',''))} | {allpos.get(a.get('id'),{}).get('deadline') or a.get('deadline') or ''} | {a.get('date','')} | {a.get('notes','')} |\n" for a in apps) if apps else "_None yet. Add entries to applications.json (status: planned / applied / interview / rejected / offer / withdrawn)._\n"
+arch=J("archive.json",[]); recent=sorted(arch,key=lambda a:a.get("archived_on",""),reverse=True)[:8]
+archblk=f"{len(arch)} archived positions ([ARCHIVE.md](ARCHIVE.md)). Strong-fit calls (fit >= 7) keep their lab on the watch list.\n\n"+"".join(f"- {a.get('archived_on')}: {a['title']} ({a.get('institution','')}, fit {a.get('fit')}), {a.get('archive_reason')}{' -> lab on watch' if a.get('lab_kept') else ''}\n" for a in recent)
 past="\n".join(f"- [{f[:-3]}](digests/{f})" for f in sorted(os.listdir("digests"),reverse=True))
 chtab="| Channel | Kind | Reachable | Hits (30d) |\n|---|---|---|---|\n"+"".join(f"| {c['name']} | {c['kind']} | {'yes' if c['reachable'] else 'no'} | {c['hits_last_30d']} |\n" for c in src)
 figs=lambda a,b:f'<table><tr><td><img src="figures/{a}.svg" width="100%"></td><td><img src="figures/{b}.svg" width="100%"></td></tr></table>\n'
@@ -238,6 +249,8 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""
+## My applications
+{apptab}
 ## Open positions
 {ptable(open_pos)}
 ## Top 10 to email this month
@@ -258,6 +271,8 @@ Interactive graph: download graph/graph.html and open it in a browser.
 
 ## Tonight's digest
 {dig.split(chr(10),2)[2]}
+## Archive
+{archblk}
 ## Past digests
 {past}
 
