@@ -10,7 +10,7 @@
 ## My applications
 | Status | Position | Institution | Deadline | Date | Notes |
 |---|---|---|---|---|---|
-| **planned** | MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) | Munich Center for Machine Learning (TUM + LMU) | 2026-12-07 | 2026-12-04 | Target: Prof. Busam group (TUM). Letter drafted. Contact: Michael Greza. |
+| **planned** | MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) | Munich Center for Machine Learning (TUM + LMU) | 2026-12-07 | 2026-12-04 | Target: Prof. Busam group (TUM). Letter drafted. Already in contact with the group. |
 | **planned** | PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | SAP Labs France |  | 2026-12-04 | CIFRE, SAP Labs France. Letter drafted. |
 | **planned** | PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) | Politecnico di Milano | 2026-12-31 | 2026-12-04 | Email to Prof. Marchesi drafted (Italian). |
 
@@ -92,12 +92,12 @@
 - Alexis Hrysiewicz (0.018)
 
 **Communities:**
-- C0: topics computer vision, learning-to-rank; members: Evangelos Kanoulas, Munich Center for Machin, Tampere University / ELL, University of Amsterdam, University of Amsterdam
-- C1: topics remote sensing; members: KTH Royal Institute of T, Tony Lindeberg, Andrea Nascetti, KTH Royal Institute of T, KTH Royal Institute of T, Alexis Hrysiewicz, University College Dubli, KTH Royal Institute of T
-- C2: topics time series; members: Xiaoxiang Zhu, KTH Royal Institute of T, Shervin Bagheri, KTH Royal Institute of T, Aarhus University, Christian Reimers / Markus Reichstein
-- C3: topics Bayesian ML; members: Aarhus University (Roski, Pedro Carvalho / Julian Merder, SUPSI, Martin Trapp, Politecnico di Milano, KTH Royal Institute of T
+- C0: topics learning-to-rank, computer vision; members: Munich Center for Machin, Evangelos Kanoulas, University of Amsterdam, Tampere University / ELL, University of Amsterdam
+- C1: topics remote sensing; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, Andrea Nascetti, Alexis Hrysiewicz, KTH Royal Institute of T, KTH Royal Institute of T, University College Dubli
+- C2: topics time series; members: Shervin Bagheri, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, Xiaoxiang Zhu, Aarhus University, KTH Royal Institute of T
+- C3: topics Bayesian ML; members: Politecnico di Milano, Martin Trapp, SUPSI, Aarhus University (Roski, KTH Royal Institute of T, Pedro Carvalho / Julian Merder
 - C4: topics -; members: Francois Bremond, Inria Centre at Universi
-- C5: topics graph ML; members: ETH Zurich, Julia Vogt, Christoph Stadtfeld, DFKI, ETH Zurich, SAP Labs France
+- C5: topics graph ML; members: Christoph Stadtfeld, ETH Zurich, ETH Zurich, SAP Labs France, Julia Vogt, DFKI
 
 **Positions whose lab sits in Kevin's own community:** University of Amsterdam, Munich Center for Machin, University of Amsterdam, Tampere University / ELL
 
