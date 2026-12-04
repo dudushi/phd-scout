@@ -13,24 +13,14 @@ D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
 NEW=[
-dict(id="inria-stars-phd-plant-insect-foundation",title="PhD: Foundational models for understanding plant-insect interactions using video-monitoring tools (IPIDEO)",lab="Prof. F. Bremond, STARS team",institution="Inria Centre at Universite Cote d'Azur",country="France",city="Sophia Antipolis",url="https://jobs.inria.fr/public/classic/en/offres/2026-10791",deadline="2027-01-04",fit=5,chances="Medium",source="other (Inria jobs portal, new channel)",topics=["computer vision"],
- topic="Interpretable 2D tracking (boxes, masks, points) and re-identification of insects across camera networks for agroecology. 3 years from 1 March 2027, 2,300 EUR gross/month. Online application only.",
- why=["Dense prediction, PyTorch and CV background cover the core; ecology/agri imagery is a Track B direction.","Asks for OpenCV, Python and C++ and Linux; tracking/re-ID is new to Kevin and C++ is not in his profile.","Inria STARS is a well-known video-analysis group, moderately competitive; French not required."],emph="Dense spatio-temporal prediction from L2R4D and multimodal fusion; ability to publish fast (two first-author papers)."),
-dict(id="ethz-phd-statistical-network-modeling-stadtfeld",title="Doctoral Position in Statistical Network Modeling",lab="Prof. C. Stadtfeld, Social Networks Lab",institution="ETH Zurich",country="Switzerland",city="Zurich",url="https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",deadline=None,fit=5,chances="Low",source="other (ETH jobs portal)",topics=["graph ml","bayesian ml"],
- topic="Statistical models for social network data (surveys, digital traces), data collection and behavioural experiments. Applications reviewed from 14 Dec 2026 until filled; start 1 Feb 2027 or later; salary not stated.",
- why=["Network dynamics projects (opinion dynamics, SIR on contact graphs, Monte Carlo) plus Bayesian/GLM skills match the statistical-network core.","Posting wants a statistics/maths/behavioural-science MSc and social-science interest; Kevin's profile is ML-engineering heavy.","ETH is very competitive, so chances are low despite the stats overlap."],emph="Network-dynamics project and Bayesian/MCMC inference; frame DaVynci graph work as network modelling."),
-dict(id="ethz-phd-ml-medical-data-science-vogt",title="Doctoral Student in Machine Learning and Medical Data Science",lab="Prof. J. Vogt, Medical Data Science Group",institution="ETH Zurich",country="Switzerland",city="Zurich",url="https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",deadline=None,fit=6,chances="Low",source="other (ETH jobs portal)",topics=["time series","bayesian ml"],
- topic="ML for medicine: representation learning, foundation-model pre/post-training, generative AI, probabilistic modelling, time series, multimodal learning. Preferred deadline 22 Nov 2026 has passed but review is rolling and later applications may be considered; start 1 Jan 2027 or later.",
- why=["Time-series foundation model work (Chronos-2 patching), probabilistic modelling and multimodal fusion map onto the listed directions; medical data not required.","Past preferred deadline, so a late and fast application is needed; ETH is highly competitive.","Requires 3 references and a publication/thesis sample: Kevin's two first-author papers are a strong sample."],emph="Time-series foundation model tokenisation project and multimodal fusion paper; ask for rolling-review status."),
+dict(id="aarhus-phd-hydrothermal-drought-rs",title="PhD: New paradigm to disentangle hydrothermal stresses and assess regional agricultural vulnerability to drought-heatwave events",lab="Dept. of Agroecology (SDC project)",institution="Aarhus University",country="Denmark",city="Aarhus",url="https://app.researchplanner.net/Peoplexs22/CandidatesPortalNoLogin/ApplicationForm.cfm?PortalID=16581&VacatureID=1083935",deadline="2026-12-30",fit=7,chances="Medium",source="other (jobindex.dk; official ResearchPlanner form)",topics=["remote sensing","time series"],
+ topic="Remote sensing plus knowledge-guided deep learning to separate soil-water, VPD and temperature effects on crops and map drought/heatwave vulnerability. 3 years from 15 March 2027, Danish PhD salary grades; includes a 12-month stay at the Chinese Academy of Sciences in Beijing. Posting header says 30 Dec 2026 but the text says 10 Jan 2027: confirm.",
+ why=["EO deep learning, geospatial skills (GDAL) and time-series modelling match the preferred profile; data science MSc is explicitly accepted.","Radiative transfer modelling and crop-stress experience are gaps; the 12-month China stay may be a practical hurdle.","Danish PhD calls are moderately competitive; the first-author JSTARS paper is a strong signal."],emph="L2R4D dense EO forecasting and multimodal fusion paper; propose a knowledge-guided / uncertainty-aware extension."),
 ]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
 
-LABS_NEW=[
-dict(id="bremond-francois",pi="Francois Bremond",lab="STARS team (video understanding)",institution="Inria Centre at Universite Cote d'Azur",country="France",track="B",fit=5,why="Recruiting for foundation models for insect video monitoring (posting verified tonight). Kevin's dense spatio-temporal prediction transfers to agroecology/biodiversity vision, where few applicants combine EO and video experience.",recent_papers=["titles not verified tonight; see posting IPIDEO project"],page_url="https://jobs.inria.fr/public/classic/en/offres/2026-10791",openings_page="https://jobs.inria.fr/public/classic/en/offres/2026-10791",last_checked=TS,status="recruiting (deadline 2027-01-04); also other STARS posts (video generation, action detection)",topics=["computer vision"],hook="Spatio-temporal ranking losses for insect/animal detection across multi-camera networks."),
-dict(id="stadtfeld-christoph",pi="Christoph Stadtfeld",lab="Social Networks Lab",institution="ETH Zurich",country="Switzerland",track="A",fit=5,why="Statistical models for networks (relational event / stochastic actor-oriented style); ties to Kevin's network-dynamics project and Bayesian skills. Recruiting tonight (posting verified).",recent_papers=["titles not verified tonight"],page_url="https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",openings_page="https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",last_checked=TS,status="recruiting (reviews from 2026-12-14, until filled)",topics=["graph ml","bayesian ml"],hook="Bayesian inference for dynamics on temporal contact networks combining SIR/opinion models with GNN surrogates."),
-dict(id="vogt-julia",pi="Julia Vogt",lab="Medical Data Science Group",institution="ETH Zurich",country="Switzerland",track="B",fit=6,why="Probabilistic, time-series and multimodal ML for medicine; Kevin's time-series foundation model and fusion work transfers, and medical imaging is a Track B direction. Posting verified tonight (preferred deadline passed, rolling).",recent_papers=["titles not verified tonight"],page_url="https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",openings_page="https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",last_checked=TS,status="recruiting (rolling after 2026-11-22)",topics=["time series","bayesian ml"],hook="Patch/non-uniform tokenisation of irregular clinical time series for foundation models."),
-]
+LABS_NEW=[]
 CITY={"TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis"}
 
 # ---------------- persist state ----------------
@@ -72,10 +62,11 @@ W("linkedin_pages.json",lp)
 W("labs.json",labs)
 if not any(c["id"]=="inria-jobs" for c in src): src.append(S("inria-jobs","Inria jobs portal (new channel, run 3)","https://jobs.inria.fr/public/classic/en/offres","institute portal",True,1))
 if not any(c["id"]=="ethz-jobs" for c in src): src.append(S("ethz-jobs","ETH Zurich job portal","https://www.jobs.ethz.ch","university portal",True,2))
+if not any(c["id"]=="ml-news" for c in src): src.append(S("ml-news","ML-news mailing list archive (NEW run 4)","https://groups.google.com/g/ml-news","mailing list",True,0))
 if not any(c["id"]=="egu-jobs" for c in src):
     src.append(S("egu-jobs","EGU jobs board (NEW tonight)","https://www.egu.eu/jobs/","society job board",True,2))
 for c in src:
-    if c["id"] in("linkedin-guest-jobs","kth-vacancies","websearch","inria-jobs","ethz-jobs"): c["last_used"]=TS
+    if c["id"] in("linkedin-guest-jobs","websearch","ml-news"): c["last_used"]=TS
 W("sources.json",src)
 open_pos=[s for s in seen if not s["deadline"] or D(s["deadline"])>=TODAY]
 open_pos.sort(key=lambda s:(-s["fit"],s["deadline"] or "9999"))
@@ -207,28 +198,31 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-dig=f"# PhD digest {TS} (run 3 of the day)\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: Inria jobs portal (plus ETH job portal). Unreachable tonight: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API (carried over); Aalborg AAU vacancy page (position not found); LinkedIn guest not used this run.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
+dig=f"# PhD digest {TS} (run 4 of the day)\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: ML-news mailing list archive (Google Groups). Unreachable tonight: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API (carried over); Aalto and jobs.ac.uk (403), AAU vacancy page; LinkedIn guest rate-limited (429) on 2 of 3 queries.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
 dig+="## New labs on your path (Track A)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsA)+"\n## New directions to consider (Track B)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsB)
 dig+="""
 ## New channel tonight
-Inria jobs portal (jobs.inria.fr): reachable, lists PhD offers with deadlines; 1 useful hit (STARS). ETH Zurich job portal also tried: 2 hits. Other Inria offers seen but not scored: SynthUS ultrasound foundation models (EPIONE, deadline 2026-12-30), STARS action detection / re-ID (2027-01-04), Discrete diffusion theory (SIERRA, closed 12-03), STARS video generation / deepfake detection (closing 2026-12-06).
+ML-news mailing list archive (groups.google.com/g/ml-news, also uai-list): reachable via search snippets; archive is mostly 2021-2025 so recent yield is low (0 verified positions tonight; Aalborg graph-representation-learning PhD from Jul 2026 found there is now closed).
 
 ## Unverified leads (not in the table)
-- Inria STARS video generation and deepfake detection PhDs (deadline 2026-12-06), only seen in list view; low fit.
-- ETH Zurich D-BSSE computational biology PhDs (AI-guided gene editors, cell lineage dynamics; listed 2026-12-01): detail pages not opened.
-- Telecom Paris SIGMA graph-signal-processing PhD: page says closed, though text mentions rolling review; contact the supervisors if interested.
-- TUM SIPEO causal ML + EO urban flood PhD (AUROrA): jobs page shows no posting.
+- Aalto, doctoral researcher in probabilistic ML (biology-informed ML for dynamical systems): page returned 403, deadline unknown.
+- UCL/jobs.ac.uk studentship "ML and uncertainty quantification for complex scientific systems" (DTS643): 403, unverified.
+- TU Delft landslide-susceptibility deep-learning PhD (open until filled, posted 27 Jun 2026): seen only on an aggregator, not on jobs.tudelft.nl.
+- Birmingham UQ PhD (closes 18 Feb 2027) and UZH forest canopy height PhDs (deadline passed): snippets only.
+- Telecom Paris SIGMA graph-summarization PhD: marked closed, rolling review; Aalborg graph-learning PhD: page gone; TUM AUROrA causal ML+EO flood: not on jobs page; EGU causal ML EO ad removed.
+- Italian MUR doctoral portal: 43rd-cycle calls not yet published; a MUR bando with 17 Dec 2026 deadline appears to be unrelated to funded PhDs.
 
 ## Searches done
-2 WebSearch queries for EO and GNN PhDs plus 1 for EO foundation-model PIs; fetches: ETH job list and 2 postings, Inria list and 1 posting, TUM SIPEO, ELLIS Telecom Paris, AAU vacancy. Fewer than the 25 requests requested: this was a short extra run on a day with two earlier full runs.
+7 WebSearch queries (EO/remote sensing, GNN, Italian dottorato, TU Delft, ML-news, Bayesian/UQ), 8 fetches. LinkedIn guest search: 429 on 2 of 3 queries (rate limited; one EO query returned only non-PhD cards). Fewer than the 25 requests requested because of time budget.
+
 """
-open(f"digests/{TS}-run3.md","w").write(dig)
+open(f"digests/{TS}-run4.md","w").write(dig)
 past="\n".join(f"- [{f[:-3]}](digests/{f})" for f in sorted(os.listdir("digests"),reverse=True))
 chtab="| Channel | Kind | Reachable | Hits (30d) |\n|---|---|---|---|\n"+"".join(f"| {c['name']} | {c['kind']} | {'yes' if c['reachable'] else 'no'} | {c['hits_last_30d']} |\n" for c in src)
 figs=lambda a,b:f'<table><tr><td><img src="figures/{a}.svg" width="100%"></td><td><img src="figures/{b}.svg" width="100%"></td></tr></table>\n'
 rd=f"""# phd-scout: nightly PhD digest for Kevin
 
-**Last run {TS} (run 3): {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Inria jobs portal. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, AAU vacancy page; LinkedIn not queried this run.**
+**Last run {TS} (run 4): {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: ML-news mailing list archive. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, Aalto, jobs.ac.uk, AAU vacancy page; LinkedIn guest partly 429.**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""

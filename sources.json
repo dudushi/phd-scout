@@ -163,5 +163,16 @@
   "reachable": true,
   "hits_total": 2,
   "hits_last_30d": 2
+ },
+ {
+  "id": "ml-news",
+  "name": "ML-news mailing list archive (NEW run 4)",
+  "url": "https://groups.google.com/g/ml-news",
+  "kind": "mailing list",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 0,
+  "hits_last_30d": 0
  }
 ]

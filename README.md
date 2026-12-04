@@ -1,6 +1,6 @@
 # phd-scout: nightly PhD digest for Kevin
 
-**Last run 2026-12-04 (run 3): 3 new positions, 3 new labs, new channel: Inria jobs portal. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, AAU vacancy page; LinkedIn not queried this run.**
+**Last run 2026-12-04 (run 4): 1 new positions, 0 new labs, new channel: ML-news mailing list archive. Unreachable: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API, Aalto, jobs.ac.uk, AAU vacancy page; LinkedIn guest partly 429.**
 
 ## Closing soon (<=14 days)
 - **2026-12-07** (3 d): [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) (Munich Center for Machine Learning (TUM + LMU)), fit 8, chances Low
@@ -11,6 +11,7 @@
 | 9 | Medium | Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute | Amsterdam | Netherlands | 2027-01-15 | other (AcademicTransfer) | [link](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) |
 | 8 | Low | MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) | Munich Center for Machine Learning (TUM + LMU) | Munich | Germany | 2026-12-07 | other (mcml.ai) | [link](https://mcml.ai/opportunities/) |
 | 8 | Medium | Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making) | Prof. M. Trapp (co-sup. D. Broman, H. Azizpour) | Stockholm | Sweden | 2027-01-15 | other (KTH vacancies) | [link](https://www.kth.se/lediga-jobb/993487?l=en) |
+| 7 | Medium | PhD: New paradigm to disentangle hydrothermal stresses and assess regional agricultural vulnerability to drought-heatwave events | Dept. of Agroecology (SDC project) | Aarhus | Denmark | 2026-12-30 | other (jobindex.dk; official ResearchPlanner form) | [link](https://app.researchplanner.net/Peoplexs22/CandidatesPortalNoLogin/ApplicationForm.cfm?PortalID=16581&VacatureID=1083935) |
 | 7 | Medium | PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes) | Statistics / ML, with Amsterdam UMC | Amsterdam | Netherlands | 2027-01-15 | LinkedIn job + AcademicTransfer | [link](https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/) |
 | 7 | Medium | PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | SAP Labs France with academic partners (INRIA / CNRS / local universities) | Sophia Antipolis | France | not stated | LinkedIn job | [link](https://fr.linkedin.com/jobs/view/phd-student-agentic-ai-knowledge-graphs-llms-autonomous-query-reasoning-f-m-at-sap-4496636358) |
 | 6 | Medium | Doctoral student in probabilistic machine learning for fluid mechanics | Prof. S. Bagheri, FLOW, Fluids and Surfaces Group | Stockholm | Sweden | 2026-12-21 | other (KTH vacancies, new channel) | [link](https://www.kth.se/lediga-jobb/982870?l=en) |
@@ -63,33 +64,33 @@
 
 ## Network insights
 **Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**
-1. Evangelos Kanoulas (piA, PPR 0.022)
-2. University of Amsterdam (position, PPR 0.022)
+1. University of Amsterdam (position, PPR 0.022)
+2. Evangelos Kanoulas (piA, PPR 0.022)
 3. Munich Center for Machin (position, PPR 0.016)
-4. Andrea Nascetti (piA, PPR 0.014)
-5. KTH Royal Institute of T (position, PPR 0.014)
+4. Andrea Nascetti (piA, PPR 0.013)
+5. KTH Royal Institute of T (position, PPR 0.013)
 6. Christoph Stadtfeld (piA, PPR 0.013)
 7. ETH Zurich (position, PPR 0.013)
 8. Xiaoxiang Zhu (piA, PPR 0.012)
-9. Christian Reimers / Markus Reichstein (piA, PPR 0.011)
-10. Julia Vogt (piB, PPR 0.011)
+9. Julia Vogt (piB, PPR 0.011)
+10. ETH Zurich (position, PPR 0.011)
 
 **Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**
-- Christian Reimers / Markus Reichstein (0.061)
-- Xiaoxiang Zhu (0.061)
+- Xiaoxiang Zhu (0.059)
+- Christian Reimers / Markus Reichstein (0.058)
 - Pedro Carvalho / Julian Merder (0.020)
-- Christoph Stadtfeld (0.019)
-- Evangelos Kanoulas (0.018)
+- Evangelos Kanoulas (0.019)
+- Alexis Hrysiewicz (0.018)
 
 **Communities:**
-- C0: topics learning-to-rank, computer vision; members: Evangelos Kanoulas, Tampere University / ELL, University of Amsterdam, University of Amsterdam
-- C1: topics Bayesian ML; members: KTH Royal Institute of T, Pedro Carvalho / Julian Merder, Politecnico di Milano, SUPSI, Martin Trapp, Aarhus University (Roski
-- C2: topics -; members: Francois Bremond, Inria Centre at Universi
-- C3: topics graph ML; members: Christoph Stadtfeld, SAP Labs France, Julia Vogt, Munich Center for Machin, ETH Zurich, ETH Zurich, DFKI
-- C4: topics remote sensing; members: Xiaoxiang Zhu, Alexis Hrysiewicz, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, University College Dubli, Andrea Nascetti
-- C5: topics time series; members: Shervin Bagheri, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T
+- C0: topics learning-to-rank, computer vision; members: University of Amsterdam, Munich Center for Machin, Tampere University / ELL, University of Amsterdam, Evangelos Kanoulas
+- C1: topics remote sensing; members: Andrea Nascetti, University College Dubli, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Alexis Hrysiewicz, Tony Lindeberg, KTH Royal Institute of T
+- C2: topics time series; members: KTH Royal Institute of T, Shervin Bagheri, Christian Reimers / Markus Reichstein, Aarhus University, Xiaoxiang Zhu, KTH Royal Institute of T
+- C3: topics Bayesian ML; members: Pedro Carvalho / Julian Merder, Politecnico di Milano, Martin Trapp, SUPSI, KTH Royal Institute of T, Aarhus University (Roski
+- C4: topics -; members: Francois Bremond, Inria Centre at Universi
+- C5: topics graph ML; members: ETH Zurich, Christoph Stadtfeld, DFKI, SAP Labs France, ETH Zurich, Julia Vogt
 
-**Positions whose lab sits in Kevin's own community:** University of Amsterdam, University of Amsterdam, Tampere University / ELL
+**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Munich Center for Machin, University of Amsterdam, Tampere University / ELL
 
 ![](figures/proposals_graph.svg)
 
@@ -101,63 +102,44 @@ Interactive graph: download graph/graph.html and open it in a browser.
 <img src="figures/kevin_graph.svg" width="60%">
 
 ## Tonight's digest
-**3 new verified positions, 3 new labs. New channel: Inria jobs portal (plus ETH job portal). Unreachable tonight: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API (carried over); Aalborg AAU vacancy page (position not found); LinkedIn guest not used this run.**
+**1 new verified positions, 0 new labs. New channel: ML-news mailing list archive (Google Groups). Unreachable tonight: EURAXESS, Jobbnorge, academicpositions.com, findaphd.com, arXiv API (carried over); Aalto and jobs.ac.uk (403), AAU vacancy page; LinkedIn guest rate-limited (429) on 2 of 3 queries.**
 
 ## Closing soon (<=14 days)
 - **2026-12-07** (3 d): MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) (Munich Center for Machine Learning (TUM + LMU), Munich) fit 8, https://mcml.ai/opportunities/
 
 ## New positions (by fit)
-### Doctoral Student in Machine Learning and Medical Data Science
-- **Lab / PI:** Prof. J. Vogt, Medical Data Science Group; ETH Zurich, Zurich, Switzerland
-- **Link:** https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6 | **Deadline:** not stated | **Source:** other (ETH jobs portal)
-- **Topic:** ML for medicine: representation learning, foundation-model pre/post-training, generative AI, probabilistic modelling, time series, multimodal learning. Preferred deadline 22 Nov 2026 has passed but review is rolling and later applications may be considered; start 1 Jan 2027 or later.
-- **Fit 6/10, chances Low:**
-  - Time-series foundation model work (Chronos-2 patching), probabilistic modelling and multimodal fusion map onto the listed directions; medical data not required.
-  - Past preferred deadline, so a late and fast application is needed; ETH is highly competitive.
-  - Requires 3 references and a publication/thesis sample: Kevin's two first-author papers are a strong sample.
-- **Emphasise:** Time-series foundation model tokenisation project and multimodal fusion paper; ask for rolling-review status.
-
-### PhD: Foundational models for understanding plant-insect interactions using video-monitoring tools (IPIDEO)
-- **Lab / PI:** Prof. F. Bremond, STARS team; Inria Centre at Universite Cote d'Azur, Sophia Antipolis, France
-- **Link:** https://jobs.inria.fr/public/classic/en/offres/2026-10791 | **Deadline:** 2027-01-04 | **Source:** other (Inria jobs portal, new channel)
-- **Topic:** Interpretable 2D tracking (boxes, masks, points) and re-identification of insects across camera networks for agroecology. 3 years from 1 March 2027, 2,300 EUR gross/month. Online application only.
-- **Fit 5/10, chances Medium:**
-  - Dense prediction, PyTorch and CV background cover the core; ecology/agri imagery is a Track B direction.
-  - Asks for OpenCV, Python and C++ and Linux; tracking/re-ID is new to Kevin and C++ is not in his profile.
-  - Inria STARS is a well-known video-analysis group, moderately competitive; French not required.
-- **Emphasise:** Dense spatio-temporal prediction from L2R4D and multimodal fusion; ability to publish fast (two first-author papers).
-
-### Doctoral Position in Statistical Network Modeling
-- **Lab / PI:** Prof. C. Stadtfeld, Social Networks Lab; ETH Zurich, Zurich, Switzerland
-- **Link:** https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza | **Deadline:** not stated | **Source:** other (ETH jobs portal)
-- **Topic:** Statistical models for social network data (surveys, digital traces), data collection and behavioural experiments. Applications reviewed from 14 Dec 2026 until filled; start 1 Feb 2027 or later; salary not stated.
-- **Fit 5/10, chances Low:**
-  - Network dynamics projects (opinion dynamics, SIR on contact graphs, Monte Carlo) plus Bayesian/GLM skills match the statistical-network core.
-  - Posting wants a statistics/maths/behavioural-science MSc and social-science interest; Kevin's profile is ML-engineering heavy.
-  - ETH is very competitive, so chances are low despite the stats overlap.
-- **Emphasise:** Network-dynamics project and Bayesian/MCMC inference; frame DaVynci graph work as network modelling.
+### PhD: New paradigm to disentangle hydrothermal stresses and assess regional agricultural vulnerability to drought-heatwave events
+- **Lab / PI:** Dept. of Agroecology (SDC project); Aarhus University, Aarhus, Denmark
+- **Link:** https://app.researchplanner.net/Peoplexs22/CandidatesPortalNoLogin/ApplicationForm.cfm?PortalID=16581&VacatureID=1083935 | **Deadline:** 2026-12-30 | **Source:** other (jobindex.dk; official ResearchPlanner form)
+- **Topic:** Remote sensing plus knowledge-guided deep learning to separate soil-water, VPD and temperature effects on crops and map drought/heatwave vulnerability. 3 years from 15 March 2027, Danish PhD salary grades; includes a 12-month stay at the Chinese Academy of Sciences in Beijing. Posting header says 30 Dec 2026 but the text says 10 Jan 2027: confirm.
+- **Fit 7/10, chances Medium:**
+  - EO deep learning, geospatial skills (GDAL) and time-series modelling match the preferred profile; data science MSc is explicitly accepted.
+  - Radiative transfer modelling and crop-stress experience are gaps; the 12-month China stay may be a practical hurdle.
+  - Danish PhD calls are moderately competitive; the first-author JSTARS paper is a strong signal.
+- **Emphasise:** L2R4D dense EO forecasting and multimodal fusion paper; propose a knowledge-guided / uncertainty-aware extension.
 
 ## New labs on your path (Track A)
-- **Christoph Stadtfeld** (ETH Zurich, Zurich, fit 5): Statistical models for networks (relational event / stochastic actor-oriented style); ties to Kevin's network-dynamics project and Bayesian skills. Recruiting tonight (posting verified). Hook: Bayesian inference for dynamics on temporal contact networks combining SIR/opinion models with GNN surrogates.
 
 ## New directions to consider (Track B)
-- **Francois Bremond** (Inria Centre at Universite Cote d'Azur, Sophia Antipolis, fit 5): Recruiting for foundation models for insect video monitoring (posting verified tonight). Kevin's dense spatio-temporal prediction transfers to agroecology/biodiversity vision, where few applicants combine EO and video experience. Hook: Spatio-temporal ranking losses for insect/animal detection across multi-camera networks.
-- **Julia Vogt** (ETH Zurich, Zurich, fit 6): Probabilistic, time-series and multimodal ML for medicine; Kevin's time-series foundation model and fusion work transfers, and medical imaging is a Track B direction. Posting verified tonight (preferred deadline passed, rolling). Hook: Patch/non-uniform tokenisation of irregular clinical time series for foundation models.
 
 ## New channel tonight
-Inria jobs portal (jobs.inria.fr): reachable, lists PhD offers with deadlines; 1 useful hit (STARS). ETH Zurich job portal also tried: 2 hits. Other Inria offers seen but not scored: SynthUS ultrasound foundation models (EPIONE, deadline 2026-12-30), STARS action detection / re-ID (2027-01-04), Discrete diffusion theory (SIERRA, closed 12-03), STARS video generation / deepfake detection (closing 2026-12-06).
+ML-news mailing list archive (groups.google.com/g/ml-news, also uai-list): reachable via search snippets; archive is mostly 2021-2025 so recent yield is low (0 verified positions tonight; Aalborg graph-representation-learning PhD from Jul 2026 found there is now closed).
 
 ## Unverified leads (not in the table)
-- Inria STARS video generation and deepfake detection PhDs (deadline 2026-12-06), only seen in list view; low fit.
-- ETH Zurich D-BSSE computational biology PhDs (AI-guided gene editors, cell lineage dynamics; listed 2026-12-01): detail pages not opened.
-- Telecom Paris SIGMA graph-signal-processing PhD: page says closed, though text mentions rolling review; contact the supervisors if interested.
-- TUM SIPEO causal ML + EO urban flood PhD (AUROrA): jobs page shows no posting.
+- Aalto, doctoral researcher in probabilistic ML (biology-informed ML for dynamical systems): page returned 403, deadline unknown.
+- UCL/jobs.ac.uk studentship "ML and uncertainty quantification for complex scientific systems" (DTS643): 403, unverified.
+- TU Delft landslide-susceptibility deep-learning PhD (open until filled, posted 27 Jun 2026): seen only on an aggregator, not on jobs.tudelft.nl.
+- Birmingham UQ PhD (closes 18 Feb 2027) and UZH forest canopy height PhDs (deadline passed): snippets only.
+- Telecom Paris SIGMA graph-summarization PhD: marked closed, rolling review; Aalborg graph-learning PhD: page gone; TUM AUROrA causal ML+EO flood: not on jobs page; EGU causal ML EO ad removed.
+- Italian MUR doctoral portal: 43rd-cycle calls not yet published; a MUR bando with 17 Dec 2026 deadline appears to be unrelated to funded PhDs.
 
 ## Searches done
-2 WebSearch queries for EO and GNN PhDs plus 1 for EO foundation-model PIs; fetches: ETH job list and 2 postings, Inria list and 1 posting, TUM SIPEO, ELLIS Telecom Paris, AAU vacancy. Fewer than the 25 requests requested: this was a short extra run on a day with two earlier full runs.
+7 WebSearch queries (EO/remote sensing, GNN, Italian dottorato, TU Delft, ML-news, Bayesian/UQ), 8 fetches. LinkedIn guest search: 429 on 2 of 3 queries (rate limited; one EO query returned only non-PhD cards). Fewer than the 25 requests requested because of time budget.
+
 
 ## Past digests
 - [2026-12-04](digests/2026-12-04.md)
+- [2026-12-04-run4](digests/2026-12-04-run4.md)
 - [2026-12-04-run3](digests/2026-12-04-run3.md)
 - [2026-12-04-run2](digests/2026-12-04-run2.md)
 
@@ -179,3 +161,4 @@ Inria jobs portal (jobs.inria.fr): reachable, lists PhD offers with deadlines; 1
 | EGU jobs board (NEW tonight) | society job board | yes | 2 |
 | Inria jobs portal (new channel, run 3) | institute portal | yes | 1 |
 | ETH Zurich job portal | university portal | yes | 2 |
+| ML-news mailing list archive (NEW run 4) | mailing list | yes | 0 |
