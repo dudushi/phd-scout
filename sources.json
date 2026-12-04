@@ -141,5 +141,27 @@
   "reachable": true,
   "hits_total": 2,
   "hits_last_30d": 2
+ },
+ {
+  "id": "inria-jobs",
+  "name": "Inria jobs portal (new channel, run 3)",
+  "url": "https://jobs.inria.fr/public/classic/en/offres",
+  "kind": "institute portal",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 1,
+  "hits_last_30d": 1
+ },
+ {
+  "id": "ethz-jobs",
+  "name": "ETH Zurich job portal",
+  "url": "https://www.jobs.ethz.ch",
+  "kind": "university portal",
+  "added": "2026-12-04",
+  "last_used": "2026-12-04",
+  "reachable": true,
+  "hits_total": 2,
+  "hits_last_30d": 2
  }
 ]

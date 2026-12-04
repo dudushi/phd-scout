@@ -21,7 +21,8 @@
    "time series"
   ],
   "hook": "Ranking-based prioritisation (L2R4D) as a loss for foundation-model fine-tuning on multimodal Sentinel stacks.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Munich"
  },
  {
   "id": "kanoulas-evangelos",
@@ -45,7 +46,8 @@
    "computer vision"
   ],
   "hook": "Probabilistic L2R for retrieving and ranking satellite evidence for environmental detections.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Amsterdam"
  },
  {
   "id": "trapp-martin",
@@ -67,7 +69,8 @@
    "bayesian ml"
   ],
   "hook": "Calibrated uncertainty for ranking losses on dense spatial predictions (L2R4D with probabilistic circuits).",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Stockholm"
  },
  {
   "id": "nascetti-andrea",
@@ -90,7 +93,8 @@
    "computer vision"
   ],
   "hook": "Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Stockholm"
  },
  {
   "id": "bagheri-shervin",
@@ -113,7 +117,8 @@
    "time series"
   ],
   "hook": "Ranking-based experimental design (which sensors to place) for sparse flow measurements.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Stockholm"
  },
  {
   "id": "reimers-reichstein-jena",
@@ -138,7 +143,8 @@
    "bayesian ml"
   ],
   "hook": "Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Jena"
  },
  {
   "id": "lindeberg-tony",
@@ -160,7 +166,8 @@
    "computer vision"
   ],
   "hook": "Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Stockholm"
  },
  {
   "id": "carvalho-pedro",
@@ -183,7 +190,8 @@
    "time series"
   ],
   "hook": "Spatio-temporal distributional models of algal-bloom risk fused with Sentinel-2 imagery.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Roskilde"
  },
  {
   "id": "hrysiewicz-alexis",
@@ -205,6 +213,78 @@
    "remote sensing"
   ],
   "hook": "Learned InSAR time-series displacement forecasting with uncertainty.",
-  "first_seen": "2026-12-04"
+  "first_seen": "2026-12-04",
+  "city": "Dublin"
+ },
+ {
+  "id": "bremond-francois",
+  "pi": "Francois Bremond",
+  "lab": "STARS team (video understanding)",
+  "institution": "Inria Centre at Universite Cote d'Azur",
+  "country": "France",
+  "track": "B",
+  "fit": 5,
+  "why": "Recruiting for foundation models for insect video monitoring (posting verified tonight). Kevin's dense spatio-temporal prediction transfers to agroecology/biodiversity vision, where few applicants combine EO and video experience.",
+  "recent_papers": [
+   "titles not verified tonight; see posting IPIDEO project"
+  ],
+  "page_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
+  "openings_page": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (deadline 2027-01-04); also other STARS posts (video generation, action detection)",
+  "topics": [
+   "computer vision"
+  ],
+  "hook": "Spatio-temporal ranking losses for insect/animal detection across multi-camera networks.",
+  "first_seen": "2026-12-04",
+  "city": "Sophia Antipolis"
+ },
+ {
+  "id": "stadtfeld-christoph",
+  "pi": "Christoph Stadtfeld",
+  "lab": "Social Networks Lab",
+  "institution": "ETH Zurich",
+  "country": "Switzerland",
+  "track": "A",
+  "fit": 5,
+  "why": "Statistical models for networks (relational event / stochastic actor-oriented style); ties to Kevin's network-dynamics project and Bayesian skills. Recruiting tonight (posting verified).",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",
+  "openings_page": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (reviews from 2026-12-14, until filled)",
+  "topics": [
+   "graph ml",
+   "bayesian ml"
+  ],
+  "hook": "Bayesian inference for dynamics on temporal contact networks combining SIR/opinion models with GNN surrogates.",
+  "first_seen": "2026-12-04",
+  "city": "Zurich"
+ },
+ {
+  "id": "vogt-julia",
+  "pi": "Julia Vogt",
+  "lab": "Medical Data Science Group",
+  "institution": "ETH Zurich",
+  "country": "Switzerland",
+  "track": "B",
+  "fit": 6,
+  "why": "Probabilistic, time-series and multimodal ML for medicine; Kevin's time-series foundation model and fusion work transfers, and medical imaging is a Track B direction. Posting verified tonight (preferred deadline passed, rolling).",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",
+  "openings_page": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",
+  "last_checked": "2026-12-04",
+  "status": "recruiting (rolling after 2026-11-22)",
+  "topics": [
+   "time series",
+   "bayesian ml"
+  ],
+  "hook": "Patch/non-uniform tokenisation of irregular clinical time series for foundation models.",
+  "first_seen": "2026-12-04",
+  "city": "Zurich"
  }
 ]

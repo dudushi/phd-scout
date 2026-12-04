@@ -16,7 +16,8 @@
    "remote sensing",
    "bayesian ml",
    "graph ml"
-  ]
+  ],
+  "city": "Munich"
  },
  {
   "id": "uva-evelyn-2-phds-ai-for-science",
@@ -34,7 +35,8 @@
    "remote sensing",
    "computer vision",
    "learning-to-rank"
-  ]
+  ],
+  "city": "Amsterdam"
  },
  {
   "id": "uva-phd-bayesian-statistics-deep-learning",
@@ -51,7 +53,8 @@
   "topics": [
    "bayesian ml",
    "graph ml"
-  ]
+  ],
+  "city": "Amsterdam"
  },
  {
   "id": "kth-phd-probabilistic-ml-fluid-mechanics",
@@ -68,7 +71,8 @@
   "topics": [
    "bayesian ml",
    "time series"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "kth-phd-scalable-ml",
@@ -84,7 +88,8 @@
   "institution": "KTH Royal Institute of Technology",
   "topics": [
    "time series"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "kth-licentiate-ai-multisensor-railway",
@@ -101,7 +106,8 @@
   "topics": [
    "computer vision",
    "remote sensing"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "kth-licentiate-ai-spatial-planning",
@@ -117,7 +123,8 @@
   "institution": "KTH Royal Institute of Technology",
   "topics": [
    "remote sensing"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "kth-licentiate-compound-climate-risks",
@@ -134,7 +141,8 @@
   "topics": [
    "remote sensing",
    "time series"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "ellis-tampere-multimodal-phd",
@@ -150,7 +158,8 @@
   "institution": "Tampere University / ELLIS Institute Finland",
   "topics": [
    "computer vision"
-  ]
+  ],
+  "city": "Tampere"
  },
  {
   "id": "supsi-idsia-phd-causal-multi-agent",
@@ -166,7 +175,8 @@
   "institution": "SUPSI",
   "topics": [
    "bayesian ml"
-  ]
+  ],
+  "city": "Lugano"
  },
  {
   "id": "dfki-nexbite-3-phds-heilbronn",
@@ -182,7 +192,8 @@
   "institution": "DFKI",
   "topics": [
    "graph ml"
-  ]
+  ],
+  "city": "Heilbronn"
  },
  {
   "id": "polimi-phd-online-learning-game-theory",
@@ -198,7 +209,8 @@
   "institution": "Politecnico di Milano",
   "topics": [
    "bayesian ml"
-  ]
+  ],
+  "city": "Milan"
  },
  {
   "id": "kth-phd-probabilistic-ml-trapp",
@@ -215,7 +227,8 @@
   "topics": [
    "bayesian ml",
    "time series"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "kth-phd-ml-lindeberg-covariant-networks",
@@ -231,7 +244,8 @@
   "institution": "KTH Royal Institute of Technology",
   "topics": [
    "computer vision"
-  ]
+  ],
+  "city": "Stockholm"
  },
  {
   "id": "aarhus-phd-distributional-regression-env-risk",
@@ -248,7 +262,8 @@
   "topics": [
    "bayesian ml",
    "time series"
-  ]
+  ],
+  "city": "Roskilde"
  },
  {
   "id": "ucd-phd-peatland-insar",
@@ -264,7 +279,8 @@
   "institution": "University College Dublin",
   "topics": [
    "remote sensing"
-  ]
+  ],
+  "city": "Dublin"
  },
  {
   "id": "sap-cifre-phd-agentic-kg",
@@ -280,6 +296,60 @@
   "institution": "SAP Labs France",
   "topics": [
    "graph ml"
+  ],
+  "city": "Sophia Antipolis"
+ },
+ {
+  "id": "inria-stars-phd-plant-insect-foundation",
+  "title": "PhD: Foundational models for understanding plant-insect interactions using video-monitoring tools (IPIDEO)",
+  "lab": "Prof. F. Bremond, STARS team",
+  "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
+  "first_seen": "2026-12-04",
+  "deadline": "2027-01-04",
+  "fit": 5,
+  "chances": "Medium",
+  "country": "France",
+  "source": "other (Inria jobs portal, new channel)",
+  "institution": "Inria Centre at Universite Cote d'Azur",
+  "city": "Sophia Antipolis",
+  "topics": [
+   "computer vision"
+  ]
+ },
+ {
+  "id": "ethz-phd-statistical-network-modeling-stadtfeld",
+  "title": "Doctoral Position in Statistical Network Modeling",
+  "lab": "Prof. C. Stadtfeld, Social Networks Lab",
+  "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",
+  "first_seen": "2026-12-04",
+  "deadline": null,
+  "fit": 5,
+  "chances": "Low",
+  "country": "Switzerland",
+  "source": "other (ETH jobs portal)",
+  "institution": "ETH Zurich",
+  "city": "Zurich",
+  "topics": [
+   "graph ml",
+   "bayesian ml"
+  ]
+ },
+ {
+  "id": "ethz-phd-ml-medical-data-science-vogt",
+  "title": "Doctoral Student in Machine Learning and Medical Data Science",
+  "lab": "Prof. J. Vogt, Medical Data Science Group",
+  "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",
+  "first_seen": "2026-12-04",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Low",
+  "country": "Switzerland",
+  "source": "other (ETH jobs portal)",
+  "institution": "ETH Zurich",
+  "city": "Zurich",
+  "topics": [
+   "time series",
+   "bayesian ml"
   ]
  }
 ]
