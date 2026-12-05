@@ -1,0 +1,70 @@
+{
+ "_note": "Pictures for map.html and index.html. institutions: name -> {domain, logo}. logo = direct URL of the official logo image (null = use the domain's favicon). people: PI name -> {photo, profile} with a direct portrait URL seen on the official profile page (null = not found yet). Fallback order on the site: photo -> logo -> favicon -> initials.",
+ "institutions": {
+  "Aalborg University": {
+   "domain": "aau.dk",
+   "logo": null
+  },
+  "Aarhus University": {
+   "domain": "au.dk",
+   "logo": null
+  },
+  "Aarhus University (Roskilde)": {
+   "domain": "au.dk",
+   "logo": null
+  },
+  "DFKI": {
+   "domain": "dfki.de",
+   "logo": null
+  },
+  "ETH Zurich": {
+   "domain": "ethz.ch",
+   "logo": null
+  },
+  "Inria Centre at Universite Cote d'Azur": {
+   "domain": "inria.fr",
+   "logo": null
+  },
+  "KTH Royal Institute of Technology": {
+   "domain": "kth.se",
+   "logo": null
+  },
+  "Max Planck Institute for Biogeochemistry, Jena": {
+   "domain": "bgc-jena.mpg.de",
+   "logo": null
+  },
+  "Munich Center for Machine Learning (TUM + LMU)": {
+   "domain": "mcml.ai",
+   "logo": null
+  },
+  "Politecnico di Milano": {
+   "domain": "polimi.it",
+   "logo": null
+  },
+  "SAP Labs France": {
+   "domain": "sap.com",
+   "logo": null
+  },
+  "SUPSI": {
+   "domain": "supsi.ch",
+   "logo": null
+  },
+  "TU Munich": {
+   "domain": "tum.de",
+   "logo": null
+  },
+  "Tampere University / ELLIS Institute Finland": {
+   "domain": "tuni.fi",
+   "logo": null
+  },
+  "University College Dublin": {
+   "domain": "ucd.ie",
+   "logo": null
+  },
+  "University of Amsterdam": {
+   "domain": "uva.nl",
+   "logo": null
+  }
+ },
+ "people": {}
+}

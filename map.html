@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhD scout - Map</title>
+<meta name="theme-color" content="#dfe4ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2375aadb' stroke='%234a7fb5' stroke-width='2'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='bold' font-size='17' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+:root{
+  --win:#dfe4ea; --chrome1:#f7f8fa; --chrome2:#d9dee5; --border:#a6b1be; --border2:#c3cbd5;
+  --tab1:#f4f5f7; --tab2:#d3d9e1; --sel:#c5d8ee;
+  --ui:"Lucida Grande","Lucida Sans Unicode","Segoe UI",Tahoma,Verdana,sans-serif;
+  --mono:Monaco,"Lucida Console",Consolas,"DejaVu Sans Mono",monospace;
+  --u3:#c5060b; --u7:#e8590c; --u14:#e3a008; --u30:#2f6db5; --u99:#7fa7d6; --roll:#8a94a0; --lab:#3f8f3a; --ghost:#b9bec5;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--win);font:12px/1.35 var(--ui);color:#000;overflow:hidden}
+a{color:#0645ad}
+.menubar{height:22px;display:flex;align-items:center;gap:2px;padding:0 6px;background:linear-gradient(#fbfbfc,#e8ebef);border-bottom:1px solid #b9c2cd}
+.menubar span{padding:2px 8px;border-radius:2px;cursor:default}
+.menubar span:hover{background:var(--sel)}
+.menubar .proj{margin-left:auto;color:#333;display:flex;align-items:center;gap:5px}
+.rlogo{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#a9cdef,#4a7fb5);color:#fff;font:bold 10px/16px Arial;text-align:center}
+.toolbar{min-height:30px;display:flex;flex-wrap:wrap;align-items:center;gap:3px;padding:3px 6px;background:linear-gradient(var(--chrome1),var(--chrome2));border-bottom:1px solid var(--border)}
+.tb{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 7px;border:1px solid transparent;border-radius:3px;background:none;font:12px var(--ui);cursor:pointer;color:#000;text-decoration:none;white-space:nowrap}
+.tb:hover,.tb.on{border-color:#9fb0c4;background:linear-gradient(#fff,#e3e9f1)}
+.tb.on{background:linear-gradient(#e3e9f1,#fff)}
+.sep{width:1px;height:18px;background:#b5bfcb;margin:0 4px;box-shadow:1px 0 #fff}
+.toolbar input,.toolbar select{height:21px;font:11.5px var(--ui);border:1px solid #9aa7b5;border-radius:2px;padding:0 4px;background:#fff}
+.toolbar label{display:inline-flex;align-items:center;gap:2px;font-size:11.5px;cursor:pointer}
+#vdate{font-family:var(--mono);font-size:11.5px;min-width:150px}
+#nextdl{margin-left:auto;color:#445;font-size:11px;max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.main{position:absolute;top:var(--top,55px);left:0;right:0;bottom:0;padding:5px;display:grid;grid-template-columns:1fr 340px;grid-template-rows:1fr 168px;gap:5px}
+.pane{display:flex;flex-direction:column;min-height:0;background:#fff;border:1px solid var(--border);border-radius:4px 4px 2px 2px;box-shadow:0 1px 2px rgba(0,0,0,.12);overflow:hidden}
+.tabs{display:flex;align-items:flex-end;gap:1px;height:25px;padding:0 4px;background:linear-gradient(#eef1f4,#d5dbe3);border-bottom:1px solid var(--border);flex:none}
+.tab{display:flex;align-items:center;gap:5px;height:21px;padding:0 10px;border:1px solid #aab5c2;border-bottom:0;border-radius:5px 5px 0 0;background:linear-gradient(var(--tab1),var(--tab2));white-space:nowrap;color:#222;font-size:11.5px}
+.tab.on{background:#fff;height:23px;margin-bottom:-1px;font-weight:bold;color:#000}
+.tabs .info{margin-left:auto;align-self:center;color:#555;font-size:11px;padding-right:4px;white-space:nowrap}
+#mappane{grid-column:1;grid-row:1}
+#side{grid-column:2;grid-row:1/3}
+#tlpane{grid-column:1;grid-row:2}
+#map{flex:1;min-height:0;background:#e9eef2}
+.body{flex:1;overflow:auto;min-height:0;position:relative}
+/* list */
+.grp{background:linear-gradient(#f3f5f8,#e3e8ee);font-weight:bold;color:#333;border-top:1px solid #c9d1da;border-bottom:1px solid #c9d1da;padding:2px 6px;position:sticky;top:0;z-index:1}
+.it{display:flex;gap:7px;align-items:flex-start;padding:4px 6px;border-bottom:1px solid #eef0f3;cursor:pointer}
+.it:hover,.it.hl{background:var(--sel)}
+.it .t{font-size:11.5px;line-height:1.3}
+.it .m{color:#555;font-size:10.5px}
+.chip{display:inline-block;min-width:34px;text-align:center;font:bold 10.5px/15px var(--mono);color:#fff;border-radius:2px;padding:0 3px;flex:none;margin-top:1px}
+.fit{font-family:var(--mono);font-weight:bold}
+.star{color:#c99b2c}
+.av{width:30px;height:30px;border-radius:4px;object-fit:contain;background:#fff;border:1px solid #d3d9e1;flex:none}
+.av.ph{object-fit:cover;border-radius:50%}
+.ini{width:30px;height:30px;border-radius:4px;flex:none;display:flex;align-items:center;justify-content:center;font:bold 11px var(--ui);color:#fff;background:#7f95ad}
+.legend{padding:6px 8px;font-size:11px;color:#333;border-top:1px solid var(--border2);background:#fafbfc;flex:none}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:-1px;margin:0 3px 0 8px}
+.legend i:first-child{margin-left:0}
+.legend .sq{border-radius:2px}
+/* popup */
+.leaflet-popup-content{margin:10px 12px;font:12px/1.4 var(--ui);min-width:250px}
+.pp{display:flex;gap:9px}
+.pp .av{width:56px;height:56px}
+.pp h4{margin:0 0 3px;font-size:12.5px;color:#1f3f66}
+.pp .row{color:#333;margin:1px 0}
+.pp .mono{font-family:var(--mono);font-size:11px}
+.tag{display:inline-block;white-space:nowrap;border:1px solid #b7c3d1;background:#eef2f7;border-radius:2px;padding:0 4px;margin:1px 2px 1px 0;font-size:10.5px;color:#333}
+.pbtn{margin-top:6px;display:flex;gap:4px;flex-wrap:wrap}
+.pbtn .tb{border-color:#b7c3d1;background:linear-gradient(#fff,#eef2f7);height:20px;font-size:11px}
+.ghost{opacity:.55}
+/* timeline */
+#tl{flex:1;min-height:0;position:relative;cursor:crosshair;user-select:none}
+#tl svg{display:block;width:100%;height:100%}
+#tip{position:fixed;pointer-events:none;background:#ffffe1;border:1px solid #777;padding:2px 5px;font:11px var(--ui);display:none;z-index:2000;max-width:320px;box-shadow:1px 1px 2px rgba(0,0,0,.2)}
+.homeico{font-size:20px;line-height:20px;text-align:center;filter:drop-shadow(0 1px 1px #fff)}
+.picking #map{cursor:crosshair}
+@media (max-width:820px){
+  html,body{overflow:auto}
+  .menubar span:not(.proj){display:none}
+  .main{position:static;display:block;padding:4px}
+  #mappane{height:62vh;margin-bottom:5px} #tlpane{height:170px;margin-bottom:5px} #side{height:60vh}
+  .toolbar .lbl{display:none}
+}
+</style>
+</head>
+<body>
+<div class="menubar">
+  <span>File</span><span>Edit</span><span>Code</span><span>View</span><span>Plots</span><span>Session</span><span>Project</span><span>Tools</span><span>Help</span>
+  <span class="proj"><span class="rlogo">R</span> phd-scout</span>
+</div>
+<div class="toolbar" id="toolbar">
+  <a class="tb" href="./" title="Back to the workspace">◀ <span class="lbl">Workspace</span></a>
+  <span class="sep"></span>
+  <button class="tb" id="b-today" title="Jump to today (T)">⟲ <span class="lbl">Today</span></button>
+  <button class="tb" id="b-prev" title="One day back (←)">◂</button>
+  <button class="tb" id="b-play" title="Play the deadlines forward (space)">▶ <span class="lbl">Play</span></button>
+  <button class="tb" id="b-next" title="One day forward (→)">▸</button>
+  <input type="date" id="dpick" title="View the map as it looks on this date">
+  <span id="vdate"></span>
+  <span class="sep"></span>
+  <label title="Minimum fit">fit ≥ <select id="f-fit"><option>0</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+  <label><input type="checkbox" id="k-pos" checked>positions</label>
+  <label><input type="checkbox" id="k-lab" checked>labs</label>
+  <label title="Positions whose deadline is before the view date, shown grey"><input type="checkbox" id="k-exp">expired</label>
+  <label title="Only my applications"><input type="checkbox" id="k-app"><span class="star">★</span>mine</label>
+  <input type="search" id="q" placeholder="search…" style="width:120px">
+  <span class="sep"></span>
+  <button class="tb" id="b-fit" title="Zoom to everything shown">⤢ <span class="lbl">Fit</span></button>
+  <button class="tb" id="b-home" title="Click, then click the map to set where you live: distances appear everywhere">⌂ <span class="lbl">Home</span></button>
+  <button class="tb" id="b-ics" title="Download the deadlines shown as a calendar file (alarm 7 days before)">📅 <span class="lbl">.ics</span></button>
+  <span id="nextdl"></span>
+</div>
+<div class="main">
+  <div class="pane" id="mappane">
+    <div class="tabs"><span class="tab on">Viewer</span><span class="tab">map.html</span><span class="info" id="mapinfo"></span></div>
+    <div id="map"></div>
+  </div>
+  <div class="pane" id="tlpane">
+    <div class="tabs"><span class="tab on">Deadlines</span><span class="info">drag the blue line to travel in time · dots = deadlines (size = fit) · bars = deadlines per week</span></div>
+    <div id="tl"></div>
+  </div>
+  <div class="pane" id="side">
+    <div class="tabs"><span class="tab on">In view</span><span class="info" id="sideinfo"></span></div>
+    <div class="body" id="list"></div>
+    <div class="legend">
+      days left: <i style="background:var(--u3)"></i>≤3 <i style="background:var(--u7)"></i>≤7 <i style="background:var(--u14)"></i>≤14 <i style="background:var(--u30)"></i>≤30 <i style="background:var(--u99)"></i>&gt;30 <i style="background:#fff;border:2px dashed var(--roll)"></i>rolling<br>
+      <i class="sq" style="background:var(--lab)"></i>lab <i class="sq" style="background:var(--lab);box-shadow:0 0 0 2px #e0b84c"></i>watch lab <i style="background:var(--ghost)"></i>expired · size = fit · <span class="star">★</span> my application
+    </div>
+  </div>
+</div>
+<div id="tip"></div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const bust="?t="+Date.now();
+const get=async(f,d)=>{try{const r=await fetch(f+bust);return r.ok?await r.json():d}catch(e){return d}};
+const DAY=864e5;
+const dn=iso=>iso?Math.floor(Date.parse(iso+"T00:00:00Z")/DAY):null;          // day number
+const iso=n=>new Date(n*DAY).toISOString().slice(0,10);
+const romeToday=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Rome"}).format(new Date());
+const TODAY=dn(romeToday());
+const fmt=n=>new Date(n*DAY).toLocaleDateString("en-GB",{weekday:"short",day:"2-digit",month:"short",year:"numeric",timeZone:"UTC"});
+const URG=d=>d==null?"var(--roll)":d<=3?"var(--u3)":d<=7?"var(--u7)":d<=14?"var(--u14)":d<=30?"var(--u30)":"var(--u99)";
+const CSSV=v=>v.startsWith("var(")?getComputedStyle(document.documentElement).getPropertyValue(v.slice(4,-1)).trim():v;
+const km=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return Math.round(2*R*Math.asin(Math.sqrt(x)))};
+
+let S={v:TODAY,minfit:0,pos:true,lab:true,exp:false,mine:false,q:"",home:null,sel:null};
+let ITEMS=[],GEO={},IMG={institutions:{},people:{}},APPS={},MISSING=[],map,LAYER,HOMEMK,playT=null,T0,T1;
+
+/* ---------- pictures: photo -> logo -> favicon -> initials ---------- */
+function picSrcs(it){
+  const ppl=IMG.people||{}, inst=(IMG.institutions||{})[it.institution]||{};
+  const names=Object.keys(ppl).filter(n=>(it.pi||it.lab||"").includes(n));
+  const s=[it.image,...names.map(n=>ppl[n].photo),inst.logo,inst.domain&&`https://www.google.com/s2/favicons?domain=${inst.domain}&sz=128`].filter(Boolean);
+  return {s,photo:!!(it.image||names.some(n=>ppl[n].photo))};
+}
+function initials(it){return (it.institution||it.title||"?").replace(/\(.*?\)/g,"").split(/[\s/,-]+/).filter(w=>w&&w[0]===w[0].toUpperCase()&&/[A-Z]/.test(w[0])).slice(0,3).map(w=>w[0]).join("")||"?"}
+function pic(it,big){
+  const {s,photo}=picSrcs(it);const ini=`<span class="ini" style="${big?"width:56px;height:56px;font-size:16px":""}">${esc(initials(it))}</span>`;
+  if(!s.length)return ini;
+  return `<img class="av${photo?" ph":""}" loading="lazy" alt="" src="${esc(s[0])}" data-fb="${esc(s.slice(1).join("|"))}" data-ini="${esc(initials(it))}" onerror="picFail(this)">`;
+}
+window.picFail=img=>{const fb=(img.dataset.fb||"").split("|").filter(Boolean);
+  if(fb.length){img.classList.remove("ph");img.src=fb.shift();img.dataset.fb=fb.join("|");return}
+  const sp=document.createElement("span");sp.className="ini";sp.textContent=img.dataset.ini;if(img.width>40){sp.style.cssText="width:56px;height:56px;font-size:16px"}img.replaceWith(sp)};
+
+/* ---------- state at the view date ---------- */
+function stateAt(it,v){
+  if(it.kind==="lab")return{show:true,days:null};
+  const fs=dn(it.first_seen),dl=dn(it.deadline);
+  if(fs!=null&&fs>v)return{show:false};     // not discovered yet at the view date
+  if(dl!=null&&dl<v)return{show:S.exp,expired:true,days:dl-v};
+  return{show:true,days:dl==null?null:dl-v};
+}
+function passes(it){
+  if(it.kind==="lab"&&!S.lab)return false;
+  if(it.kind==="pos"&&!S.pos)return false;
+  if((it.fit||0)<S.minfit)return false;
+  if(S.mine&&!APPS[it.id])return false;
+  if(S.q){const q=S.q.toLowerCase();if(![it.title,it.lab,it.pi,it.institution,it.city,it.country,(it.topics||[]).join(" ")].join(" ").toLowerCase().includes(q))return false}
+  return true;
+}
+function visible(){return ITEMS.filter(it=>it.ll&&passes(it)).map(it=>({it,st:stateAt(it,S.v)})).filter(x=>x.st.show)}
+
+/* ---------- map ---------- */
+function markerFor(x){
+  const it=x.it,st=x.st,r=4+(it.fit||0)*1.05;
+  if(it.kind==="lab"){
+    const watch=it.lifecycle==="watch",sz=Math.round(r*1.6);
+    return L.marker(it.ll,{icon:L.divIcon({className:"",iconSize:[sz,sz],html:`<div style="width:${sz}px;height:${sz}px;background:${CSSV("var(--lab)")};border:1.5px solid #fff;border-radius:3px;box-shadow:0 0 0 ${watch?3:1}px ${watch?"#e0b84c":"#2a5f27"}${it.lifecycle==="dormant"?";opacity:.45":""}"></div>`}),zIndexOffset:-100});
+  }
+  const col=st.expired?CSSV("var(--ghost)"):CSSV(URG(st.days)),mine=APPS[it.id];
+  return L.circleMarker(it.ll,{radius:r,fillColor:st.days==null&&!st.expired?"#fff":col,fillOpacity:st.expired?.5:.9,
+    color:mine?"#000":st.days==null&&!st.expired?CSSV("var(--roll)"):"#fff",weight:mine?3:st.days==null?2:1.5,dashArray:st.days==null&&!st.expired?"3 2":null});
+}
+function popup(it){
+  const st=stateAt(it,S.v),a=APPS[it.id],hd=S.home&&it.ll?` · <b>${km(S.home,it.ll).toLocaleString()} km</b> from home`:"";
+  let h=`<div class="pp">${pic(it,true)}<div style="flex:1;min-width:0">`;
+  if(it.kind==="lab"){
+    h+=`<h4>${esc(it.pi)}</h4><div class="row">${esc(it.lab||"")}</div><div class="row">${esc(it.institution)} · ${esc(it.city)}, ${esc(it.country)}${hd}</div>
+    <div class="row">fit <span class="fit">${it.fit}</span>/10 · track ${esc(it.track||"")} · <span class="tag${it.lifecycle==="watch"?"":""}" style="${it.lifecycle==="watch"?"background:#fff4d6;border-color:#e0b84c":""}">${esc(it.lifecycle||"active")}</span></div>
+    ${it.why?`<div class="row" style="color:#444;font-size:11px;margin-top:3px">${esc(it.why)}</div>`:""}
+    ${it.status?`<div class="row mono" style="margin-top:3px">${esc(it.status)}</div>`:""}
+    ${(it.past_calls||[]).length?`<div class="row" style="margin-top:3px"><b>Past calls:</b> ${it.past_calls.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> (${esc(c.deadline||"?")})`).join("; ")}</div>`:""}
+    <div class="row mono">next check ${esc(it.next_check||"?")}</div>
+    <div class="pbtn">${it.page_url?`<a class="tb" href="${esc(it.page_url)}" target="_blank" rel="noopener">Lab page ↗</a>`:""}${it.openings_page&&it.openings_page!==it.page_url?`<a class="tb" href="${esc(it.openings_page)}" target="_blank" rel="noopener">Openings ↗</a>`:""}</div>`;
+  }else{
+    const d=st.days,when=it.deadline?`${esc(it.deadline)} · <b style="color:${CSSV(st.expired?"var(--ghost)":URG(d))}">${st.expired?"closed":d===0?"today":d+" days left"}</b>${S.v!==TODAY?" (at view date)":""}`:"not stated (rolling)";
+    h+=`<h4><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>${it.lab&&it.lab!==it.institution?`<div class="row">${esc(it.lab)}</div>`:""}
+    <div class="row">${esc(it.institution)} · ${esc(it.city)}, ${esc(it.country)}${hd}</div>
+    <div class="row">fit <span class="fit">${it.fit}</span>/10 · chances ${esc(it.chances||"?")}${a?` · <span class="star">★ ${esc(a.status||"mine")}</span>`:""}${it.archived?" · <i>archived</i>":""}</div>
+    <div class="row mono">deadline ${when}</div><div class="row mono" style="color:#666">first seen ${esc(it.first_seen||"?")} via ${esc(it.source||"?")}</div>
+    <div style="margin-top:3px">${(it.topics||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
+    <div class="pbtn"><a class="tb" href="${esc(it.url)}" target="_blank" rel="noopener">Call ↗</a>${it.deadline?`<button class="tb" onclick="ics(['${esc(it.id)}'])">📅 Add to calendar</button>`:""}</div>`;
+  }
+  return h+"</div></div>";
+}
+let MK={};
+function drawMap(){
+  LAYER.clearLayers();MK={};
+  const vis=visible();
+  // spread items that share a place on a small ring (pixel offsets, recomputed on zoom)
+  const groups={};vis.forEach(x=>{const k=x.it.ll.join();(groups[k]=groups[k]||[]).push(x)});
+  Object.values(groups).forEach(g=>{g.sort((a,b)=>(a.it.kind>b.it.kind)-(a.it.kind<b.it.kind)||(b.it.fit||0)-(a.it.fit||0));
+    const n=g.length,R=n>1?Math.min(10+n*3.2,46):0;g.forEach((x,i)=>{x.off=n>1?[R*Math.cos(2*Math.PI*i/n-Math.PI/2),R*Math.sin(2*Math.PI*i/n-Math.PI/2)]:[0,0]});
+    if(n>1)L.circleMarker(g[0].it.ll,{radius:R,fill:false,color:"#7f95ad",weight:1,dashArray:"2 3",interactive:false}).addTo(LAYER);});
+  // expired below, urgent on top
+  vis.sort((a,b)=>(b.st.expired?1:0)-(a.st.expired?1:0)||(b.it.kind==="lab")-(a.it.kind==="lab")||((b.st.days??999)-(a.st.days??999)));
+  vis.forEach(x=>{const m=markerFor(x);m._base=x.it.ll;m._o=x.off;m.bindPopup(()=>popup(x.it),{maxWidth:380});
+    m.bindTooltip(`${esc(x.it.kind==="lab"?x.it.pi:x.it.title)}`,{direction:"top",offset:[0,-6]});
+    m.on("popupopen",()=>{S.sel=x.it.id;hlList(x.it.id,true)});m.on("popupclose",()=>{S.sel=null});
+    m.addTo(LAYER);MK[x.it.id]=m});
+  place();drawList();
+}
+function place(){Object.values(MK).forEach(m=>{const p=map.latLngToLayerPoint(m._base).add(L.point(m._o));m.setLatLng(map.layerPointToLatLng(p))})}
+
+/* ---------- side list ---------- */
+function drawList(){
+  const b=map.getBounds().pad(.02),vis=visible().filter(x=>b.contains(x.it.ll));
+  const pos=vis.filter(x=>x.it.kind==="pos"&&!x.st.expired).sort((a,b)=>(a.st.days??1e4)-(b.st.days??1e4)||(b.it.fit-a.it.fit));
+  const labs=vis.filter(x=>x.it.kind==="lab").sort((a,b)=>b.it.fit-a.it.fit),exp=vis.filter(x=>x.st.expired);
+  const row=x=>{const it=x.it,d=x.st.days,hd=S.home?` · ${km(S.home,it.ll).toLocaleString()} km`:"";
+    const chip=it.kind==="lab"?`<span class="chip" style="background:${CSSV("var(--lab)")}">${it.lifecycle==="watch"?"watch":"lab"}</span>`:
+      `<span class="chip" style="background:${x.st.expired?CSSV("var(--ghost)"):d==null?CSSV("var(--roll)"):CSSV(URG(d))}">${x.st.expired?"closed":d==null?"roll":d+"d"}</span>`;
+    return `<div class="it" data-id="${esc(it.id)}">${pic(it)}<div style="flex:1;min-width:0"><div class="t">${APPS[it.id]?'<span class="star">★</span> ':""}${esc(it.kind==="lab"?it.pi:it.title)}</div>
+      <div class="m"><span class="fit">${it.fit}</span> · ${esc(it.city)}, ${esc(it.country)}${hd}</div></div>${chip}</div>`};
+  let h="";
+  if(pos.length)h+=`<div class="grp">Positions open on ${iso(S.v)} (${pos.length})</div>`+pos.map(row).join("");
+  if(labs.length)h+=`<div class="grp">Labs (${labs.length})</div>`+labs.map(row).join("");
+  if(exp.length)h+=`<div class="grp">Expired by ${iso(S.v)} (${exp.length})</div>`+exp.map(row).join("");
+  if(MISSING.length)h+=`<div class="grp">Not on the map (${MISSING.length})</div>`+MISSING.map(it=>`<div class="it"><div class="t">${esc(it.title||it.pi)} <span class="m">(${esc(it.city||"?")}, ${esc(it.country||"?")})</span></div></div>`).join("");
+  $("#list").innerHTML=h||'<div style="padding:10px;color:#777;font-style:italic">Nothing here. Zoom out or relax the filters.</div>';
+  $("#sideinfo").textContent=`${vis.length} in view`;
+  const all=visible();$("#mapinfo").textContent=`${all.filter(x=>x.it.kind==="pos"&&!x.st.expired).length} open · ${all.filter(x=>x.it.kind==="lab").length} labs · ${new Set(all.map(x=>x.it.country)).size} countries`;
+}
+function hlList(id,scroll){document.querySelectorAll(".it.hl").forEach(e=>e.classList.remove("hl"));const e=document.querySelector(`.it[data-id="${CSS.escape(id)}"]`);if(e){e.classList.add("hl");if(scroll)e.scrollIntoView({block:"nearest"})}}
+$("#list").addEventListener("click",e=>{const r=e.target.closest(".it[data-id]");if(!r)return;const m=MK[r.dataset.id];if(!m)return;
+  const z=Math.max(map.getZoom(),7);map.flyTo(m._base,z,{duration:.6});map.once("moveend",()=>{place();m.openPopup()})});
+$("#list").addEventListener("mouseover",e=>{const r=e.target.closest(".it[data-id]");const m=r&&MK[r.dataset.id];if(m){m.openTooltip();m.bringToFront&&m.bringToFront()}});
+$("#list").addEventListener("mouseout",e=>{const r=e.target.closest(".it[data-id]");const m=r&&MK[r.dataset.id];if(m)m.closeTooltip()});
+
+/* ---------- timeline ---------- */
+function drawTL(){
+  const box=$("#tl"),W=box.clientWidth,H=box.clientHeight;if(!W)return;
+  const pad=14,X=n=>pad+(n-T0)/(T1-T0)*(W-2*pad),base=H-22;
+  const items=ITEMS.filter(it=>it.kind==="pos"&&it.deadline&&passes(it));
+  // weekly histogram (Monday weeks)
+  const wk={};items.forEach(it=>{const d=dn(it.deadline),w=d-((d+3)%7);wk[w]=(wk[w]||0)+1});const mx=Math.max(1,...Object.values(wk));
+  let s=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" font-family="Lucida Grande,Segoe UI,Tahoma,sans-serif">`;
+  s+=`<rect x="${pad}" y="4" width="${Math.max(0,X(S.v)-pad)}" height="${base-4}" fill="#eef1f5"/>`;
+  Object.entries(wk).forEach(([w,c])=>{const x=X(+w),x2=X(+w+7);s+=`<rect x="${x+1}" y="${base-c/mx*(base-30)}" width="${Math.max(1,x2-x-2)}" height="${c/mx*(base-30)}" fill="#dbe4ef"/><text x="${(x+x2)/2}" y="${base-c/mx*(base-30)-2}" font-size="9" fill="#7f95ad" text-anchor="middle">${c}</text>`});
+  // axis: weeks + months
+  for(let d=T0;d<=T1;d++){const t=new Date(d*DAY),x=X(d);
+    if(t.getUTCDate()===1){s+=`<line x1="${x}" x2="${x}" y1="4" y2="${base+4}" stroke="#b5bfcb"/><text x="${x+3}" y="${H-6}" font-size="10.5" font-weight="bold" fill="#333">${t.toLocaleDateString("en-GB",{month:"short",year:"numeric",timeZone:"UTC"})}</text>`}
+    else if(t.getUTCDay()===1){s+=`<line x1="${x}" x2="${x}" y1="${base}" y2="${base+4}" stroke="#999"/><text x="${x}" y="${H-6}" font-size="9" fill="#888" text-anchor="middle">${t.getUTCDate()}</text>`}}
+  s+=`<line x1="${pad}" x2="${W-pad}" y1="${base}" y2="${base}" stroke="#888"/>`;
+  // dots, stacked per day
+  const stack={};items.sort((a,b)=>b.fit-a.fit).forEach(it=>{const d=dn(it.deadline),k=stack[d]=(stack[d]||0)+1,r=2.5+it.fit*.45,cy=base-6-(k-1)*(r*2+1.5);
+    const days=d-S.v,col=days<0?CSSV("var(--ghost)"):CSSV(URG(days));
+    s+=`<circle class="dot" data-id="${esc(it.id)}" cx="${X(d)}" cy="${cy}" r="${r}" fill="${col}" stroke="${APPS[it.id]?"#000":"#fff"}" stroke-width="${APPS[it.id]?2:1}" style="cursor:pointer"/>`});
+  // today + cursor
+  s+=`<line x1="${X(TODAY)}" x2="${X(TODAY)}" y1="4" y2="${base}" stroke="#c5060b" stroke-dasharray="3 3"/><text x="${X(TODAY)+3}" y="13" font-size="9.5" fill="#c5060b">today</text>`;
+  const cx=X(S.v);s+=`<line x1="${cx}" x2="${cx}" y1="2" y2="${base+2}" stroke="#2f6db5" stroke-width="2"/><path d="M${cx-6} 2h12l-6 7z" fill="#2f6db5"/>`;
+  if(S.v!==TODAY)s+=`<text x="${cx+(cx>W-120?-5:5)}" y="22" font-size="10" fill="#2f6db5" font-weight="bold" text-anchor="${cx>W-120?"end":"start"}">${iso(S.v)}</text>`;
+  box.innerHTML=s+"</svg>";
+  box._X=X;box._inv=x=>Math.round(T0+(x-pad)/(W-2*pad)*(T1-T0));
+}
+(()=>{const box=$("#tl"),tip=$("#tip");let drag=false;
+  const setFromEvt=e=>{const r=box.getBoundingClientRect();setV(Math.max(T0,Math.min(T1,box._inv(e.clientX-r.left))))};
+  box.addEventListener("pointerdown",e=>{const d=e.target.closest(".dot");if(d){const it=ITEMS.find(i=>i.id===d.dataset.id),m=MK[it.id];
+      if(!m){S.pos=true;$("#k-pos").checked=true;if(dn(it.deadline)<S.v)setV(dn(it.deadline));else drawMap()}
+      const mm=MK[it.id];if(mm){map.flyTo(mm._base,Math.max(map.getZoom(),7),{duration:.6});map.once("moveend",()=>{place();mm.openPopup()})}return}
+    drag=true;box.setPointerCapture(e.pointerId);setFromEvt(e)});
+  box.addEventListener("pointermove",e=>{if(drag){setFromEvt(e);return}const d=e.target.closest(".dot");
+    if(d){const it=ITEMS.find(i=>i.id===d.dataset.id);tip.innerHTML=`<b>${esc(it.deadline)}</b> · fit ${it.fit} · ${esc(it.title)} <span style="color:#666">(${esc(it.city)})</span>`;tip.style.display="block";tip.style.left=Math.min(e.clientX+12,innerWidth-330)+"px";tip.style.top=(e.clientY-28)+"px"}
+    else tip.style.display="none"});
+  box.addEventListener("pointerup",()=>drag=false);box.addEventListener("pointerleave",()=>tip.style.display="none");})();
+
+/* ---------- time control ---------- */
+function setV(v,quiet){S.v=v;const d=v-TODAY;
+  $("#vdate").innerHTML=`${fmt(v)} <span style="color:${d===0?"#036a07":"#2f6db5"}">${d===0?"(today)":d>0?`(today + ${d}d)`:`(${-d}d ago)`}</span>`;
+  $("#dpick").value=iso(v);drawMap();drawTL();if(!quiet)saveHash()}
+function play(){if(playT){clearInterval(playT);playT=null;$("#b-play").innerHTML='▶ <span class="lbl">Play</span>';return}
+  if(S.v>=T1)S.v=TODAY;$("#b-play").innerHTML='❚❚ <span class="lbl">Pause</span>';
+  playT=setInterval(()=>{if(S.v>=T1){play();return}setV(S.v+1,true)},160)}
+$("#b-play").onclick=play;$("#b-today").onclick=()=>setV(TODAY);$("#b-prev").onclick=()=>setV(Math.max(T0,S.v-1));$("#b-next").onclick=()=>setV(Math.min(T1,S.v+1));
+$("#dpick").onchange=e=>e.target.value&&setV(dn(e.target.value));
+addEventListener("keydown",e=>{if(e.target.matches("input,select,textarea"))return;
+  if(e.key==="ArrowRight"){setV(Math.min(T1,S.v+(e.shiftKey?7:1)));e.preventDefault()}else if(e.key==="ArrowLeft"){setV(Math.max(T0,S.v-(e.shiftKey?7:1)));e.preventDefault()}
+  else if(e.key===" "){play();e.preventDefault()}else if(e.key==="t"||e.key==="T")setV(TODAY)});
+
+/* ---------- filters + hash ---------- */
+const sync=()=>{S.minfit=+$("#f-fit").value;S.pos=$("#k-pos").checked;S.lab=$("#k-lab").checked;S.exp=$("#k-exp").checked;S.mine=$("#k-app").checked;S.q=$("#q").value.trim();drawMap();drawTL();saveHash()};
+["#f-fit","#k-pos","#k-lab","#k-exp","#k-app"].forEach(s=>$(s).onchange=sync);$("#q").oninput=sync;
+function saveHash(){const p=new URLSearchParams();if(S.v!==TODAY)p.set("d",iso(S.v));if(S.minfit)p.set("fit",S.minfit);if(!S.pos)p.set("pos","0");if(!S.lab)p.set("labs","0");if(S.exp)p.set("exp","1");if(S.mine)p.set("mine","1");if(S.q)p.set("q",S.q);
+  history.replaceState(null,"",p.toString()?"#"+p:location.pathname)}
+function loadHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.get("d"))S.v=dn(p.get("d"));S.minfit=+(p.get("fit")||0);S.pos=p.get("pos")!=="0";S.lab=p.get("labs")!=="0";S.exp=p.get("exp")==="1";S.mine=p.get("mine")==="1";S.q=p.get("q")||"";
+  $("#f-fit").value=String(S.minfit);if($("#f-fit").value!==String(S.minfit)){$("#f-fit").insertAdjacentHTML("beforeend",`<option>${S.minfit}</option>`);$("#f-fit").value=String(S.minfit)}
+  $("#k-pos").checked=S.pos;$("#k-lab").checked=S.lab;$("#k-exp").checked=S.exp;$("#k-app").checked=S.mine;$("#q").value=S.q}
+
+/* ---------- home + fit + calendar ---------- */
+function drawHome(){if(HOMEMK){HOMEMK.remove();HOMEMK=null}if(S.home)HOMEMK=L.marker(S.home,{icon:L.divIcon({className:"homeico",html:"⌂",iconSize:[20,20]}),title:"home (click Home to move, shift-click Home to clear)"}).addTo(map);$("#b-home").classList.toggle("on",!!S.home)}
+$("#b-home").onclick=e=>{if(e.shiftKey){S.home=null;localStorage.removeItem("phdscout.home");drawHome();drawList();return}
+  document.body.classList.add("picking");$("#b-home").classList.add("on");
+  map.once("click",ev=>{S.home=[+ev.latlng.lat.toFixed(4),+ev.latlng.lng.toFixed(4)];localStorage.setItem("phdscout.home",JSON.stringify(S.home));document.body.classList.remove("picking");drawHome();drawList()})};
+function fitAll(){const v=visible();if(v.length)map.fitBounds(L.latLngBounds(v.map(x=>x.it.ll)).pad(.15),{maxZoom:7})}
+$("#b-fit").onclick=fitAll;
+window.ics=ids=>{const list=(ids?ITEMS.filter(i=>ids.includes(i.id)):visible().filter(x=>x.it.kind==="pos"&&!x.st.expired).map(x=>x.it)).filter(i=>i.deadline);
+  if(!list.length){alert("No deadlines in the current view.");return}
+  const e=s=>String(s||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+  const fold=l=>{let o="";while(l.length>73){o+=l.slice(0,73)+"\r\n ";l=l.slice(73)}return o+l};
+  const ymd=s=>s.replace(/-/g,""),stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  const L_=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//phd-scout//map//EN","CALSCALE:GREGORIAN","X-WR-CALNAME:PhD deadlines"];
+  list.forEach(it=>{L_.push("BEGIN:VEVENT",`UID:${it.id}@phd-scout`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${ymd(it.deadline)}`,`DTEND;VALUE=DATE:${ymd(iso(dn(it.deadline)+1))}`,
+    `SUMMARY:${e("PhD deadline: "+it.title)}`,`LOCATION:${e(it.institution+", "+it.city+", "+it.country)}`,`URL:${it.url}`,`DESCRIPTION:${e(`fit ${it.fit}/10, chances ${it.chances||"?"}\n${it.lab||""}\n${it.url}`)}`,
+    "BEGIN:VALARM","TRIGGER:-P7D","ACTION:DISPLAY",`DESCRIPTION:${e("1 week to apply: "+it.title)}`,"END:VALARM","BEGIN:VALARM","TRIGGER:-P1D","ACTION:DISPLAY",`DESCRIPTION:${e("Tomorrow: "+it.title)}`,"END:VALARM","END:VEVENT")});
+  L_.push("END:VCALENDAR");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L_.map(fold).join("\r\n")],{type:"text/calendar"}));a.download=ids&&ids.length===1?ids[0]+".ics":"phd-deadlines.ics";a.click()};
+$("#b-ics").onclick=()=>ics();
+
+/* ---------- load ---------- */
+(async()=>{
+  const fix=()=>document.documentElement.style.setProperty("--top",(document.querySelector(".menubar").offsetHeight+$("#toolbar").offsetHeight)+"px");fix();addEventListener("resize",()=>{fix();drawTL()});
+  const [seen,labs,arch,apps,geo,img]=await Promise.all([get("seen.json",[]),get("labs.json",[]),get("archive.json",[]),get("applications.json",[]),get("geo.json",{}),get("images.json",{})]);
+  GEO=geo;IMG={institutions:{},people:{},...img};APPS=Object.fromEntries(apps.map(a=>[a.id,a]));
+  const ll=x=>{const c=(GEO.cities||{})[`${x.city}, ${x.country}`];if(c)return{ll:c};const k=(GEO.countries||{})[x.country];return k?{ll:k,approx:true}:{}};
+  const ids=new Set(seen.map(s=>s.id));
+  ITEMS=[...seen.map(s=>({...s,kind:"pos",...ll(s)})),...arch.filter(a=>!ids.has(a.id)).map(a=>({...a,kind:"pos",archived:true,...ll(a)})),
+         ...labs.map(l=>({...l,kind:"lab",title:l.pi,...ll(l)}))];
+  MISSING=ITEMS.filter(i=>!i.ll);
+  const dls=ITEMS.filter(i=>i.kind==="pos").flatMap(i=>[dn(i.deadline),dn(i.first_seen)]).filter(n=>n!=null);
+  T0=Math.min(TODAY-7,...dls)-2;T1=Math.max(TODAY+45,...dls)+5;T0-=((T0+3)%7);   // start on a Monday
+  const nx=seen.filter(s=>s.deadline&&dn(s.deadline)>=TODAY).sort((a,b)=>a.deadline.localeCompare(b.deadline))[0];
+  if(nx){const d=dn(nx.deadline)-TODAY;$("#nextdl").innerHTML=`next deadline: <b style="color:${CSSV(URG(d))}">${d===0?"today":d+"d"}</b> ${esc(nx.title.slice(0,48))}${nx.title.length>48?"…":""}`}
+  map=L.map("map",{zoomSnap:.5,worldCopyJump:true}).setView([52,10],4);
+  const osm=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const gray=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"});
+  const topo=L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; <a href="https://opentopomap.org">OpenTopoMap</a>'});
+  L.control.layers({"OpenStreetMap":osm,"Light gray (Esri)":gray,"Terrain (OpenTopoMap)":topo},null,{position:"topright"}).addTo(map);L.control.scale({imperial:false}).addTo(map);
+  LAYER=L.layerGroup().addTo(map);map.on("zoomend viewreset",place);map.on("moveend",drawList);
+  try{S.home=JSON.parse(localStorage.getItem("phdscout.home"))}catch(e){}drawHome();
+  fix();loadHash();setV(Math.max(T0,Math.min(T1,S.v)),true);fitAll();addEventListener("hashchange",()=>{fix();loadHash();setV(S.v,true)});
+})();
+</script>
+</body>
+</html>

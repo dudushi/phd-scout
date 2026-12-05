@@ -254,7 +254,7 @@ chtab="| Channel | Kind | Reachable | Hits (30d) |\n|---|---|---|---|\n"+"".join
 figs=lambda a,b:f'<table><tr><td><img src="figures/{a}.svg" width="100%"></td><td><img src="figures/{b}.svg" width="100%"></td></tr></table>\n'
 rd=f"""# phd-scout: nightly PhD digest for Kevin
 
-**Dashboard:** download [dashboard.html](dashboard.html) (Download raw file) and open it in a browser: same data with tabs, filters and the interactive graph.
+**Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
 **Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: phdfinder Telegram feed. Archived 0, watch 0. Blocked: LinkedIn guest partly 429, jobs.ac.uk 403, EURAXESS, Jobbnorge, academicpositions, findaphd.**
 
@@ -290,11 +290,19 @@ Interactive graph: download graph/graph.html and open it in a browser.
 ## Channels
 {chtab}"""
 open("README.md","w").write(rd)
+# map.html needs coordinates (geo.json) and pictures (images.json): list what is missing so the scout fills it next run.
+_geo=json.load(open("geo.json")) if os.path.exists("geo.json") else {"cities":{}}
+_img=json.load(open("images.json")) if os.path.exists("images.json") else {"institutions":{},"people":{}}
+_all=json.load(open("seen.json"))+json.load(open("labs.json"))
+geo_missing=sorted({f"{x.get('city')}, {x.get('country')}" for x in _all if f"{x.get('city')}, {x.get('country')}" not in _geo.get("cities",{})})
+img_missing=sorted({x.get("institution","") for x in _all if x.get("institution") and x["institution"] not in _img.get("institutions",{})})
+pi_missing=sorted({n.strip() for l in json.load(open("labs.json")) if (l.get("fit") or 0)>=6 for n in (l.get("pi") or "").split("/") if n.strip() and not (_img.get("people",{}).get(n.strip()) or {}).get("photo")})
+if geo_missing or img_missing: print("MAP: missing coordinates",geo_missing,"missing institution pictures",img_missing)
 # site.json feeds index.html (GitHub Pages). Keep it: the website reads it every load.
-W("site.json",dict(updated=TS,status=re.sub(r"\*\*","",[x for x in rd.split("\n") if x.startswith("**Last run")][0]) if "**Last run" in rd else f"Last run {TS}",
+W("site.json",dict(updated=TS,geo_missing=geo_missing,img_missing=img_missing,pi_photo_missing=pi_missing,status=re.sub(r"\*\*","",[x for x in rd.split("\n") if x.startswith("**Last run")][0]) if "**Last run" in rd else f"Last run {TS}",
   digests=sorted(os.listdir("digests"),key=lambda f:(f[:10],int((re.findall(r"run(\d+)",f) or ["1"])[0])),reverse=True),insights=ins))
-# dashboard.html = index.html with every data file inlined: one file that works offline (repo is private, no Pages).
-_emb={f:open(f,encoding="utf-8").read() for f in ["seen.json","labs.json","archive.json","applications.json","sources.json","site.json","graph/metrics.csv","graph/graph.html"]+[f"figures/{x}" for x in os.listdir("figures") if x.endswith(".svg")]+[f"digests/{x}" for x in os.listdir("digests")] if os.path.exists(f)}
+# dashboard.html = index.html with every data file inlined: one file that works offline. The live site is GitHub Pages (index.html, map.html).
+_emb={f:open(f,encoding="utf-8").read() for f in ["seen.json","labs.json","archive.json","applications.json","sources.json","site.json","images.json","graph/metrics.csv","graph/graph.html"]+[f"figures/{x}" for x in os.listdir("figures") if x.endswith(".svg")]+[f"digests/{x}" for x in os.listdir("digests")] if os.path.exists(f)}
 _js="<script>window.EMBED="+json.dumps(_emb,ensure_ascii=False).replace("</","<\\/")+";</script>"
 open("dashboard.html","w",encoding="utf-8").write(open("index.html",encoding="utf-8").read().replace("<!--EMBED-->",_js,1))
 print("built",len(open_pos),len(labs))

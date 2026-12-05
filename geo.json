@@ -1,0 +1,867 @@
+{
+"_note": "City and country coordinates for map.html. Key = 'City, Country' as written in seen.json/labs.json/archive.json. The nightly scout adds any missing city (see site.json geo_missing).",
+"cities": {
+"Stockholm, Sweden": [
+59.3293,
+18.0686
+],
+"Amsterdam, Netherlands": [
+52.3676,
+4.9041
+],
+"Zurich, Switzerland": [
+47.3769,
+8.5417
+],
+"Sophia Antipolis, France": [
+43.6163,
+7.0552
+],
+"Munich, Germany": [
+48.1351,
+11.582
+],
+"Roskilde, Denmark": [
+55.6415,
+12.0803
+],
+"Dublin, Ireland": [
+53.3498,
+-6.2603
+],
+"Copenhagen, Denmark": [
+55.6761,
+12.5683
+],
+"Tampere, Finland": [
+61.4978,
+23.761
+],
+"Lugano, Switzerland": [
+46.0037,
+8.9511
+],
+"Heilbronn, Germany": [
+49.1427,
+9.2109
+],
+"Milan, Italy": [
+45.4642,
+9.19
+],
+"Aarhus, Denmark": [
+56.1629,
+10.2039
+],
+"Jena, Germany": [
+50.9271,
+11.5892
+],
+"Aalborg, Denmark": [
+57.0488,
+9.9217
+],
+"Odense, Denmark": [
+55.4038,
+10.4024
+],
+"Lyngby, Denmark": [
+55.7704,
+12.5038
+],
+"Gothenburg, Sweden": [
+57.7089,
+11.9746
+],
+"Uppsala, Sweden": [
+59.8586,
+17.6389
+],
+"Lund, Sweden": [
+55.7047,
+13.191
+],
+"Linkoping, Sweden": [
+58.4108,
+15.6214
+],
+"Umea, Sweden": [
+63.8258,
+20.263
+],
+"Oslo, Norway": [
+59.9139,
+10.7522
+],
+"Trondheim, Norway": [
+63.4305,
+10.3951
+],
+"Bergen, Norway": [
+60.3913,
+5.3221
+],
+"Tromso, Norway": [
+69.6492,
+18.9553
+],
+"Helsinki, Finland": [
+60.1699,
+24.9384
+],
+"Espoo, Finland": [
+60.2055,
+24.6559
+],
+"Oulu, Finland": [
+65.0121,
+25.4651
+],
+"Turku, Finland": [
+60.4518,
+22.2666
+],
+"Tallinn, Estonia": [
+59.437,
+24.7536
+],
+"Tartu, Estonia": [
+58.378,
+26.729
+],
+"Riga, Latvia": [
+56.9496,
+24.1052
+],
+"Vilnius, Lithuania": [
+54.6872,
+25.2797
+],
+"Delft, Netherlands": [
+52.0116,
+4.3571
+],
+"Eindhoven, Netherlands": [
+51.4416,
+5.4697
+],
+"Utrecht, Netherlands": [
+52.0907,
+5.1214
+],
+"Leiden, Netherlands": [
+52.1601,
+4.497
+],
+"Rotterdam, Netherlands": [
+51.9244,
+4.4777
+],
+"Groningen, Netherlands": [
+53.2194,
+6.5665
+],
+"Nijmegen, Netherlands": [
+51.8126,
+5.8372
+],
+"Enschede, Netherlands": [
+52.2215,
+6.8937
+],
+"Wageningen, Netherlands": [
+51.9692,
+5.6654
+],
+"Maastricht, Netherlands": [
+50.8514,
+5.691
+],
+"Tilburg, Netherlands": [
+51.5555,
+5.0913
+],
+"Leuven, Belgium": [
+50.8798,
+4.7005
+],
+"Ghent, Belgium": [
+51.0543,
+3.7174
+],
+"Brussels, Belgium": [
+50.8503,
+4.3517
+],
+"Antwerp, Belgium": [
+51.2194,
+4.4025
+],
+"Louvain-la-Neuve, Belgium": [
+50.6681,
+4.6118
+],
+"Liege, Belgium": [
+50.6326,
+5.5797
+],
+"Luxembourg, Luxembourg": [
+49.6116,
+6.1319
+],
+"Esch-sur-Alzette, Luxembourg": [
+49.4958,
+5.9806
+],
+"Berlin, Germany": [
+52.52,
+13.405
+],
+"Potsdam, Germany": [
+52.3906,
+13.0645
+],
+"Hamburg, Germany": [
+53.5511,
+9.9937
+],
+"Bremen, Germany": [
+53.0793,
+8.8017
+],
+"Hannover, Germany": [
+52.3759,
+9.732
+],
+"Gottingen, Germany": [
+51.5413,
+9.9158
+],
+"Leipzig, Germany": [
+51.3397,
+12.3731
+],
+"Dresden, Germany": [
+51.0504,
+13.7373
+],
+"Bonn, Germany": [
+50.7374,
+7.0982
+],
+"Cologne, Germany": [
+50.9375,
+6.9603
+],
+"Aachen, Germany": [
+50.7753,
+6.0839
+],
+"Julich, Germany": [
+50.922,
+6.3611
+],
+"Dusseldorf, Germany": [
+51.2277,
+6.7735
+],
+"Dortmund, Germany": [
+51.5136,
+7.4653
+],
+"Bochum, Germany": [
+51.4818,
+7.2162
+],
+"Munster, Germany": [
+51.9607,
+7.6261
+],
+"Frankfurt, Germany": [
+50.1109,
+8.6821
+],
+"Darmstadt, Germany": [
+49.8728,
+8.6512
+],
+"Mainz, Germany": [
+49.9929,
+8.2473
+],
+"Mannheim, Germany": [
+49.4875,
+8.466
+],
+"Heidelberg, Germany": [
+49.3988,
+8.6724
+],
+"Karlsruhe, Germany": [
+49.0069,
+8.4037
+],
+"Stuttgart, Germany": [
+48.7758,
+9.1829
+],
+"Tubingen, Germany": [
+48.5216,
+9.0576
+],
+"Freiburg, Germany": [
+47.999,
+7.8421
+],
+"Konstanz, Germany": [
+47.6779,
+9.1732
+],
+"Ulm, Germany": [
+48.4011,
+9.9876
+],
+"Augsburg, Germany": [
+48.3705,
+10.8978
+],
+"Erlangen, Germany": [
+49.5897,
+11.004
+],
+"Nuremberg, Germany": [
+49.4521,
+11.0767
+],
+"Wurzburg, Germany": [
+49.7913,
+9.9534
+],
+"Saarbrucken, Germany": [
+49.2402,
+6.9969
+],
+"Kaiserslautern, Germany": [
+49.4401,
+7.7491
+],
+"Oldenburg, Germany": [
+53.1435,
+8.2146
+],
+"Kiel, Germany": [
+54.3233,
+10.1228
+],
+"Oberpfaffenhofen, Germany": [
+48.0833,
+11.2833
+],
+"Vienna, Austria": [
+48.2082,
+16.3738
+],
+"Klosterneuburg, Austria": [
+48.309,
+16.2577
+],
+"Graz, Austria": [
+47.0707,
+15.4395
+],
+"Linz, Austria": [
+48.3069,
+14.2858
+],
+"Innsbruck, Austria": [
+47.2692,
+11.4041
+],
+"Salzburg, Austria": [
+47.8095,
+13.055
+],
+"Lausanne, Switzerland": [
+46.5197,
+6.6323
+],
+"Geneva, Switzerland": [
+46.2044,
+6.1432
+],
+"Bern, Switzerland": [
+46.948,
+7.4474
+],
+"Basel, Switzerland": [
+47.5596,
+7.5886
+],
+"Martigny, Switzerland": [
+46.1028,
+7.0727
+],
+"Neuchatel, Switzerland": [
+46.99,
+6.9293
+],
+"Dubendorf, Switzerland": [
+47.3972,
+8.6181
+],
+"St. Gallen, Switzerland": [
+47.4245,
+9.3767
+],
+"Paris, France": [
+48.8566,
+2.3522
+],
+"Saclay, France": [
+48.7316,
+2.1691
+],
+"Palaiseau, France": [
+48.7145,
+2.2457
+],
+"Grenoble, France": [
+45.1885,
+5.7245
+],
+"Lyon, France": [
+45.764,
+4.8357
+],
+"Toulouse, France": [
+43.6047,
+1.4442
+],
+"Montpellier, France": [
+43.6108,
+3.8767
+],
+"Marseille, France": [
+43.2965,
+5.3698
+],
+"Nice, France": [
+43.7102,
+7.262
+],
+"Rennes, France": [
+48.1173,
+-1.6778
+],
+"Nantes, France": [
+47.2184,
+-1.5536
+],
+"Bordeaux, France": [
+44.8378,
+-0.5792
+],
+"Lille, France": [
+50.6292,
+3.0573
+],
+"Nancy, France": [
+48.6921,
+6.1844
+],
+"Strasbourg, France": [
+48.5734,
+7.7521
+],
+"Sophia-Antipolis, France": [
+43.6163,
+7.0552
+],
+"Turin, Italy": [
+45.0703,
+7.6869
+],
+"Genoa, Italy": [
+44.4056,
+8.9463
+],
+"Bologna, Italy": [
+44.4949,
+11.3426
+],
+"Padua, Italy": [
+45.4064,
+11.8768
+],
+"Trento, Italy": [
+46.0748,
+11.1217
+],
+"Pisa, Italy": [
+43.7228,
+10.4017
+],
+"Florence, Italy": [
+43.7696,
+11.2558
+],
+"Rome, Italy": [
+41.9028,
+12.4964
+],
+"Naples, Italy": [
+40.8518,
+14.2681
+],
+"Venice, Italy": [
+45.4408,
+12.3155
+],
+"Trieste, Italy": [
+45.6495,
+13.7768
+],
+"Modena, Italy": [
+44.6471,
+10.9252
+],
+"Pavia, Italy": [
+45.1847,
+9.1582
+],
+"Lucca, Italy": [
+43.8429,
+10.5027
+],
+"Ispra, Italy": [
+45.8137,
+8.611
+],
+"Frascati, Italy": [
+41.8086,
+12.679
+],
+"Barcelona, Spain": [
+41.3874,
+2.1686
+],
+"Madrid, Spain": [
+40.4168,
+-3.7038
+],
+"Valencia, Spain": [
+39.4699,
+-0.3763
+],
+"Granada, Spain": [
+37.1773,
+-3.5986
+],
+"Seville, Spain": [
+37.3891,
+-5.9845
+],
+"Bilbao, Spain": [
+43.263,
+-2.935
+],
+"San Sebastian, Spain": [
+43.3183,
+-1.9812
+],
+"Santiago de Compostela, Spain": [
+42.8782,
+-8.5448
+],
+"Lisbon, Portugal": [
+38.7223,
+-9.1393
+],
+"Porto, Portugal": [
+41.1579,
+-8.6291
+],
+"Coimbra, Portugal": [
+40.2033,
+-8.4103
+],
+"Braga, Portugal": [
+41.5454,
+-8.4265
+],
+"London, United Kingdom": [
+51.5072,
+-0.1276
+],
+"Cambridge, United Kingdom": [
+52.2053,
+0.1218
+],
+"Oxford, United Kingdom": [
+51.752,
+-1.2577
+],
+"Edinburgh, United Kingdom": [
+55.9533,
+-3.1883
+],
+"Glasgow, United Kingdom": [
+55.8642,
+-4.2518
+],
+"Manchester, United Kingdom": [
+53.4808,
+-2.2426
+],
+"Bristol, United Kingdom": [
+51.4545,
+-2.5879
+],
+"Southampton, United Kingdom": [
+50.9097,
+-1.4044
+],
+"Sheffield, United Kingdom": [
+53.3811,
+-1.4701
+],
+"Leeds, United Kingdom": [
+53.8008,
+-1.5491
+],
+"Warwick, United Kingdom": [
+52.2852,
+-1.5201
+],
+"Bath, United Kingdom": [
+51.3811,
+-2.359
+],
+"Cork, Ireland": [
+51.8985,
+-8.4756
+],
+"Galway, Ireland": [
+53.2707,
+-9.0568
+],
+"Maynooth, Ireland": [
+53.3815,
+-6.591
+],
+"Prague, Czechia": [
+50.0755,
+14.4378
+],
+"Brno, Czechia": [
+49.1951,
+16.6068
+],
+"Warsaw, Poland": [
+52.2297,
+21.0122
+],
+"Krakow, Poland": [
+50.0647,
+19.945
+],
+"Poznan, Poland": [
+52.4064,
+16.9252
+],
+"Wroclaw, Poland": [
+51.1079,
+17.0385
+],
+"Budapest, Hungary": [
+47.4979,
+19.0402
+],
+"Bratislava, Slovakia": [
+48.1486,
+17.1077
+],
+"Ljubljana, Slovenia": [
+46.0569,
+14.5058
+],
+"Zagreb, Croatia": [
+45.815,
+15.9819
+],
+"Athens, Greece": [
+37.9838,
+23.7275
+],
+"Heraklion, Greece": [
+35.3387,
+25.1442
+],
+"Thessaloniki, Greece": [
+40.6401,
+22.9444
+],
+"Nicosia, Cyprus": [
+35.1856,
+33.3823
+],
+"Bucharest, Romania": [
+44.4268,
+26.1025
+],
+"Sofia, Bulgaria": [
+42.6977,
+23.3219
+],
+"Reykjavik, Iceland": [
+64.1466,
+-21.9426
+],
+"Valletta, Malta": [
+35.8989,
+14.5146
+],
+"Belgrade, Serbia": [
+44.7866,
+20.4489
+]
+},
+"countries": {
+"Sweden": [
+62.0,
+15.0
+],
+"Denmark": [
+56.0,
+9.5
+],
+"Norway": [
+61.0,
+9.0
+],
+"Finland": [
+62.5,
+26.0
+],
+"Netherlands": [
+52.2,
+5.5
+],
+"Belgium": [
+50.6,
+4.6
+],
+"Germany": [
+51.0,
+10.3
+],
+"France": [
+46.6,
+2.4
+],
+"Switzerland": [
+46.8,
+8.2
+],
+"Austria": [
+47.6,
+14.1
+],
+"Italy": [
+42.8,
+12.5
+],
+"Spain": [
+40.2,
+-3.6
+],
+"Portugal": [
+39.6,
+-8.0
+],
+"United Kingdom": [
+53.0,
+-1.8
+],
+"UK": [
+53.0,
+-1.8
+],
+"Ireland": [
+53.2,
+-8.0
+],
+"Luxembourg": [
+49.8,
+6.1
+],
+"Czechia": [
+49.8,
+15.5
+],
+"Czech Republic": [
+49.8,
+15.5
+],
+"Poland": [
+52.0,
+19.4
+],
+"Hungary": [
+47.2,
+19.4
+],
+"Slovakia": [
+48.7,
+19.7
+],
+"Slovenia": [
+46.1,
+14.8
+],
+"Croatia": [
+45.2,
+15.5
+],
+"Greece": [
+39.3,
+22.0
+],
+"Cyprus": [
+35.1,
+33.2
+],
+"Romania": [
+45.9,
+24.9
+],
+"Bulgaria": [
+42.7,
+25.3
+],
+"Estonia": [
+58.6,
+25.0
+],
+"Latvia": [
+56.9,
+24.6
+],
+"Lithuania": [
+55.2,
+23.9
+],
+"Iceland": [
+64.9,
+-18.6
+],
+"Malta": [
+35.9,
+14.4
+],
+"Serbia": [
+44.0,
+20.9
+]
+}
+}

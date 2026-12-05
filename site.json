@@ -8,5 +8,21 @@
   "2026-12-04-run2.md",
   "2026-12-04.md"
  ],
- "insights": "**Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**\n1. University of Amsterdam (position, PPR 0.020)\n2. Evangelos Kanoulas (piA, PPR 0.020)\n3. Munich Center for Machin (position, PPR 0.015)\n4. Andrea Nascetti (piA, PPR 0.012)\n5. KTH Royal Institute of T (position, PPR 0.012)\n6. Christoph Stadtfeld (piA, PPR 0.011)\n7. ETH Zurich (position, PPR 0.011)\n8. Xiaoxiang Zhu (piA, PPR 0.011)\n9. Milad Asgarimehr / Ehsan Forootan (piB, PPR 0.011)\n10. Aalborg University (position, PPR 0.011)\n\n**Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**\n- Christian Reimers / Markus Reichstein (0.053)\n- Xiaoxiang Zhu (0.053)\n- Evangelos Kanoulas (0.023)\n- Pedro Carvalho / Julian Merder (0.020)\n- Milad Asgarimehr / Ehsan Forootan (0.020)\n\n**Communities:**\n- C0: topics Bayesian ML; members: Aarhus University (Roski, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, Pedro Carvalho / Julian Merder, SUPSI, Politecnico di Milano, Martin Trapp\n- C1: topics time series; members: Shervin Bagheri, KTH Royal Institute of T, KTH Royal Institute of T, Aarhus University, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T\n- C2: topics -; members: Inria Centre at Universi, Francois Bremond\n- C3: topics computer vision, learning-to-rank; members: University of Amsterdam, Tampere University / ELL, Evangelos Kanoulas\n- C4: topics -; members: ETH Zurich, Christoph Stadtfeld, Julia Vogt, ETH Zurich\n- C5: topics remote sensing; members: Aalborg University, University College Dubli, KTH Royal Institute of T, Milad Asgarimehr / Ehsan Forootan, Andrea Nascetti, Alexis Hrysiewicz, Xiaoxiang Zhu\n- C6: topics graph ML; members: Reza Mohammadi, University of Amsterdam, University of Amsterdam, DFKI, Munich Center for Machin, SAP Labs France\n\n**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Tampere University / ELL\n"
+ "insights": "**Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**\n1. University of Amsterdam (position, PPR 0.020)\n2. Evangelos Kanoulas (piA, PPR 0.020)\n3. Munich Center for Machin (position, PPR 0.015)\n4. Andrea Nascetti (piA, PPR 0.012)\n5. KTH Royal Institute of T (position, PPR 0.012)\n6. Christoph Stadtfeld (piA, PPR 0.011)\n7. ETH Zurich (position, PPR 0.011)\n8. Xiaoxiang Zhu (piA, PPR 0.011)\n9. Milad Asgarimehr / Ehsan Forootan (piB, PPR 0.011)\n10. Aalborg University (position, PPR 0.011)\n\n**Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**\n- Christian Reimers / Markus Reichstein (0.053)\n- Xiaoxiang Zhu (0.053)\n- Evangelos Kanoulas (0.023)\n- Pedro Carvalho / Julian Merder (0.020)\n- Milad Asgarimehr / Ehsan Forootan (0.020)\n\n**Communities:**\n- C0: topics Bayesian ML; members: Aarhus University (Roski, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, Pedro Carvalho / Julian Merder, SUPSI, Politecnico di Milano, Martin Trapp\n- C1: topics time series; members: Shervin Bagheri, KTH Royal Institute of T, KTH Royal Institute of T, Aarhus University, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T\n- C2: topics -; members: Inria Centre at Universi, Francois Bremond\n- C3: topics computer vision, learning-to-rank; members: University of Amsterdam, Tampere University / ELL, Evangelos Kanoulas\n- C4: topics -; members: ETH Zurich, Christoph Stadtfeld, Julia Vogt, ETH Zurich\n- C5: topics remote sensing; members: Aalborg University, University College Dubli, KTH Royal Institute of T, Milad Asgarimehr / Ehsan Forootan, Andrea Nascetti, Alexis Hrysiewicz, Xiaoxiang Zhu\n- C6: topics graph ML; members: Reza Mohammadi, University of Amsterdam, University of Amsterdam, DFKI, Munich Center for Machin, SAP Labs France\n\n**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Tampere University / ELL\n",
+ "geo_missing": [],
+ "img_missing": [],
+ "pi_photo_missing": [
+  "Andrea Nascetti",
+  "Christian Reimers",
+  "Ehsan Forootan",
+  "Evangelos Kanoulas",
+  "Julia Vogt",
+  "Markus Reichstein",
+  "Martin Trapp",
+  "Milad Asgarimehr",
+  "Reza Mohammadi",
+  "Shervin Bagheri",
+  "Tony Lindeberg",
+  "Xiaoxiang Zhu"
+ ]
 }

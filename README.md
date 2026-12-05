@@ -1,6 +1,6 @@
 # phd-scout: nightly PhD digest for Kevin
 
-**Dashboard:** download [dashboard.html](dashboard.html) (Download raw file) and open it in a browser: same data with tabs, filters and the interactive graph.
+**Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
 **Last run 2026-12-05: 2 new positions, 2 new labs, new channel: phdfinder Telegram feed. Archived 0, watch 0. Blocked: LinkedIn guest partly 429, jobs.ac.uk 403, EURAXESS, Jobbnorge, academicpositions, findaphd.**
 
