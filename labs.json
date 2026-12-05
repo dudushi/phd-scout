@@ -310,5 +310,55 @@
   "city": "Zurich",
   "lifecycle": "active",
   "next_check": "2026-12-18"
+ },
+ {
+  "id": "mohammadi-reza-uva",
+  "pi": "Reza Mohammadi",
+  "lab": "Business Analytics section (Bayesian graphical models)",
+  "institution": "University of Amsterdam",
+  "country": "Netherlands",
+  "track": "A",
+  "fit": 7,
+  "why": "Author of BDgraph (Bayesian structure learning in graphical models, JSS 2019, with E. Wit) and supervisor of the open UvA Bayesian-statistics + deep-learning PhD (tracked). Graph structure learning plus Bayesian inference overlaps Kevin's MCMC and graph skills.",
+  "recent_papers": [
+   "BDgraph: An R Package for Bayesian Structure Learning in Graphical Models (2019, JSS)"
+  ],
+  "page_url": "https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691",
+  "openings_page": "https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691",
+  "last_checked": "2026-12-05",
+  "status": "recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified)",
+  "topics": [
+   "bayesian ml",
+   "graph ml"
+  ],
+  "hook": "Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.",
+  "city": "Amsterdam",
+  "lifecycle": "active",
+  "first_seen": "2026-12-05"
+ },
+ {
+  "id": "asgarimehr-forootan-aau",
+  "pi": "Milad Asgarimehr / Ehsan Forootan",
+  "lab": "ERC FROND, Dept. of Sustainability and Planning",
+  "institution": "Aalborg University",
+  "country": "Denmark",
+  "track": "B",
+  "fit": 6,
+  "why": "Lead the GNSS-R forest drought project (ESA HydroGNSS, NASA CYGNSS); posting verified tonight. Transfer: Kevin's large-scale EO time-series and deployment-minded ML is an edge over typical geodesy applicants; GNSS-R is a new sensing modality.",
+  "recent_papers": [
+   "titles not verified tonight"
+  ],
+  "page_url": "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",
+  "openings_page": "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",
+  "last_checked": "2026-12-05",
+  "status": "recruiting: PhD closes 2026-12-11 (verified)",
+  "topics": [
+   "remote sensing",
+   "time series"
+  ],
+  "hook": "Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.",
+  "city": "Copenhagen",
+  "lifecycle": "active",
+  "first_seen": "2026-12-05"
  }
 ]

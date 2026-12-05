@@ -5,7 +5,7 @@
   "url": "https://www.linkedin.com/jobs-guest/",
   "kind": "LinkedIn job",
   "added": "2026-12-04",
-  "last_used": "2026-12-04",
+  "last_used": "2026-12-05",
   "reachable": true,
   "hits_total": 6,
   "hits_last_30d": 6
@@ -60,7 +60,7 @@
   "url": "",
   "kind": "search",
   "added": "2026-12-04",
-  "last_used": "2026-12-04",
+  "last_used": "2026-12-05",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -174,5 +174,16 @@
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
+ },
+ {
+  "id": "phdfinder-telegram",
+  "name": "phdfinder Telegram feed (NEW 2026-12-05)",
+  "url": "https://t.me/s/phdfinder",
+  "kind": "social feed",
+  "added": "2026-12-05",
+  "last_used": "2026-12-05",
+  "reachable": true,
+  "hits_total": 1,
+  "hits_last_30d": 1
  }
 ]
