@@ -15,23 +15,15 @@ def W(f,o): json.dump(o,open(f,"w"),indent=1,ensure_ascii=False)
 D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
-NEW=[
-dict(id="aau-phd-forest-drought-gnss-r-frond",title="PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)",lab="Dept. of Sustainability and Planning; Asst. Prof. M. Asgarimehr, Prof. E. Forootan",institution="Aalborg University",country="Denmark",city="Copenhagen",url="https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",deadline="2026-12-11",fit=7,chances="Medium",source="other (phdfinder Telegram -> official AAU page)",topics=["remote sensing","time series"],
- topic="Build a global satellite dataset of vegetation water content from GNSS reflectometry (ESA HydroGNSS, NASA CYGNSS) and indicators of forest water stress. 3 years, fully funded (ERC StG), start 1 March 2027, Copenhagen campus. Salary not stated.",
- why=["EO data processing, large geospatial datasets, Python/ML and the first-author JSTARS/ISPRS papers match the stated requirements (data science MSc explicitly accepted).","GNSS-R / microwave physics is new (listed only as an advantage); the topic is dataset-building rather than dense-prediction methods.","Closes in 6 days and needs a 2-page project plan plus letter: tight but feasible."],emph="Large-scale EO time-series pipelines and uncertainty-aware forecasting (L2R4D); propose ML retrieval of vegetation water content."),
-dict(id="uva-amlab-symmetries-deep-learning",title="Multiple PhD Positions in Symmetries and their Breaking in Deep Learning",lab="AMLab; Dr. N. Iqbal (Simons Foundation grant)",institution="University of Amsterdam",country="Netherlands",city="Amsterdam",url="https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/",deadline="2026-12-08",fit=4,chances="Low",source="other (AcademicTransfer)",topics=["graph ml"],
- topic="Physics-inspired deep learning: symmetry breaking in architectures and generative models / non-reciprocal thermodynamics. Start as early as possible, no later than Fall 2027, EUR 3,204-4,051 gross per month.",
- why=["Strong ML/PyTorch and maths background is relevant, but physics familiarity (preferred) and theory orientation do not match Kevin's applied EO/GNN profile.","Closes in 3 days; AMLab is highly competitive."],emph="Mathematical rigour (Bayesian inference, MCMC) and geometric/graph deep learning experience."),
-]
+NEW=[]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
 
 LABS_NEW=[
-dict(id="mohammadi-reza-uva",pi="Reza Mohammadi",lab="Business Analytics section (Bayesian graphical models)",institution="University of Amsterdam",country="Netherlands",track="A",fit=7,why="Author of BDgraph (Bayesian structure learning in graphical models, JSS 2019, with E. Wit) and supervisor of the open UvA Bayesian-statistics + deep-learning PhD (tracked). Graph structure learning plus Bayesian inference overlaps Kevin's MCMC and graph skills.",recent_papers=["BDgraph: An R Package for Bayesian Structure Learning in Graphical Models (2019, JSS)"],page_url="https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691",openings_page="https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691",last_checked=TS,status="recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified)",topics=["bayesian ml","graph ml"],hook="Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.",city="Amsterdam",lifecycle="active"),
-dict(id="asgarimehr-forootan-aau",pi="Milad Asgarimehr / Ehsan Forootan",lab="ERC FROND, Dept. of Sustainability and Planning",institution="Aalborg University",country="Denmark",track="B",fit=6,why="Lead the GNSS-R forest drought project (ESA HydroGNSS, NASA CYGNSS); posting verified tonight. Transfer: Kevin's large-scale EO time-series and deployment-minded ML is an edge over typical geodesy applicants; GNSS-R is a new sensing modality.",recent_papers=["titles not verified tonight"],page_url="https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",openings_page="https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",last_checked=TS,status="recruiting: PhD closes 2026-12-11 (verified)",topics=["remote sensing","time series"],hook="Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.",city="Copenhagen",lifecycle="active"),
+dict(id="kriege-nils-univie",pi="Nils M. Kriege",lab="Kriege Group (graph learning, FWF-funded GNN project)",institution="University of Vienna",country="Austria",track="A",fit=7,why="Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci.",recent_papers=["recent paper titles not verified tonight; see group page"],page_url="https://kriegegroup.univie.ac.at/open-phd-position/",openings_page="https://kriegegroup.univie.ac.at/open-phd-position/",last_checked=TS,status="call seen closed (20 Nov 2026); watch for next call",topics=["graph ml"],hook="Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.",city="Vienna",lifecycle="active"),
 ]
 
-CITY={"Aalborg University":"Copenhagen","TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis"}
+CITY={"Aalborg University":"Copenhagen","TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis","University of Vienna":"Vienna"}
 
 # ---------------- persist state ----------------
 seen=J("seen.json",[]); sid={s["id"] for s in seen}|{a["id"] for a in J("archive.json",[])}  # archived ids are never re-added
@@ -74,10 +66,11 @@ if not any(c["id"]=="inria-jobs" for c in src): src.append(S("inria-jobs","Inria
 if not any(c["id"]=="ethz-jobs" for c in src): src.append(S("ethz-jobs","ETH Zurich job portal","https://www.jobs.ethz.ch","university portal",True,2))
 if not any(c["id"]=="ml-news" for c in src): src.append(S("ml-news","ML-news mailing list archive (NEW run 4)","https://groups.google.com/g/ml-news","mailing list",True,0))
 if not any(c["id"]=="phdfinder-telegram" for c in src): src.append(S("phdfinder-telegram","phdfinder Telegram feed (NEW 2026-12-05)","https://t.me/s/phdfinder","social feed",True,1))
+if not any(c["id"]=="mastodon-phdposition" for c in src): src.append(S("mastodon-phdposition","Mastodon #phdposition RSS (NEW 2026-12-06)","https://mastodon.social/tags/phdposition.rss","social feed",True,0))
 if not any(c["id"]=="egu-jobs" for c in src):
     src.append(S("egu-jobs","EGU jobs board (NEW tonight)","https://www.egu.eu/jobs/","society job board",True,2))
 for c in src:
-    if c["id"] in("linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij"): c["last_used"]=TS
+    if c["id"] in("linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij","mastodon-phdposition","ellis-jobs"): c["last_used"]=TS
 W("sources.json",src)
 open_pos=[s for s in seen if not s["deadline"] or D(s["deadline"])>=TODAY]
 open_pos.sort(key=lambda s:(-s["fit"],s["deadline"] or "9999"))
@@ -185,7 +178,9 @@ for n,d in G.nodes(data=True):
     nodes.append(dict(id=n,label=d["label"],color=dict(background=COL[d["type"]],border=CPAL[cid[n]%7]),borderWidth=3,size=8+260*pr[n]**.8 if d["type"]!="kevin" else 30,title=f"{d['title']}\ntype: {d['type']}  community: {cid[n]}\nPPR {pr[n]:.4f}  betweenness {bt[n]:.3f}  degree {G.degree(n)}",url=d["url"],shape="star" if d["type"]=="kevin" else ("box" if d["type"]=="position" else "dot"),font=dict(face="serif",size=11)))
 for a,b,d in G.edges(data=True): edges.append(dict(from_=a,to=b,value=d["weight"]))
 W("graph/graph.json",dict(nodes=nodes,edges=[{"from":e["from_"],"to":e["to"],"weight":e["value"]} for e in edges]))
-vis=open("/tmp/vis.js").read()
+import glob
+_v=[p for p in ["/tmp/vis.js"]+sorted(glob.glob("/usr/local/lib/python3*/dist-packages/pyvis/lib/vis-*/vis-network.min.js")+glob.glob("/usr/lib/python3*/site-packages/pyvis/lib/vis-*/vis-network.min.js")) if os.path.exists(p)]
+vis=open(_v[0]).read()
 gj=json.dumps(dict(nodes=nodes,edges=[dict(**{"from":e["from_"]},to=e["to"],width=e["value"]) for e in edges]))
 open("graph/graph.html","w").write(f"""<!doctype html><html><head><meta charset="utf-8"><title>PhD scout graph {TS}</title><style>body{{margin:0;font-family:Georgia,serif;background:#0d1117;color:#e6edf3}}#g{{height:100vh}}#lg{{position:fixed;top:8px;left:8px;background:#161b22;color:#e6edf3;padding:6px 10px;font-size:12px;border:1px solid #30363d}}i{{display:inline-block;width:10px;height:10px;margin-right:4px}}</style></head><body><div id="lg"><b>PhD scout graph {TS}</b> (click node = open URL; border = community)<br>{''.join(f'<i style="background:{c}"></i>{n} ' for n,c in [("Kevin",COL["kevin"]),("topic",COL["topic"]),("paper",COL["paper"]),("institution",COL["institution"]),("position",COL["position"]),("PI Track A",COL["piA"]),("PI Track B",COL["piB"])])}<br>size = personalised PageRank from Kevin</div><div id="g"></div><script>{vis}</script><script>var d={gj};var net=new vis.Network(document.getElementById('g'),{{nodes:new vis.DataSet(d.nodes),edges:new vis.DataSet(d.edges)}},{{physics:{{stabilization:{{iterations:250}},barnesHut:{{gravitationalConstant:-6000,springLength:110}}}},nodes:{{font:{{color:'#e6edf3',size:11}}}},edges:{{color:{{color:'#8b949e'}},smooth:false}},interaction:{{hover:true}}}});net.on('click',function(p){{if(p.nodes.length){{var n=d.nodes.find(x=>x.id==p.nodes[0]);if(n&&n.url)window.open(n.url,'_blank')}}}});</script></body></html>""")
 # static graphs
@@ -225,23 +220,23 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: phdfinder Telegram feed (t.me/s/phdfinder). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 6 of 24 queries (rest OK), jobs.ac.uk 403, EGU ad removed, EURAXESS/Jobbnorge/academicpositions/findaphd carried over unreachable.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
+dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 6 of 12 queries and job-detail authwall, EGU ads removed (page gone), helmholtz.de 404, aau/au.dk pages 404, EURAXESS/Jobbnorge/academicpositions/findaphd not retried.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
 dig+="## New labs on your path (Track A)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsA)+"\n## New directions to consider (Track B)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsB)
 dig+="""
 ## New channel tonight
-phdfinder Telegram feed (t.me/s/phdfinder, mirrors phdfinder.com): reachable, daily European PhD posts without deadlines; 1 verified new hit (AAU FROND remote-sensing PhD, closing 11 Dec) and several already-tracked ones (UvA Bayesian). Some mirror links return HTTP 410.
+Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss): reachable, 20 recent posts, but all outside ML/CV/EO (chemistry, life sciences, education). 0 useful hits; mostly science.hr / lifescience.net reposts. Will go inactive if still 0 after 30 days.
 
 ## Unverified leads (not in the table)
-- AI4I Turin (Dr. L. Rozo, PHI Lab): PhD on geometric cross-embodiment policies (robotics, low fit); only a preliminary expression of interest on LinkedIn, formal call to be published via University of Genoa / DRIM.
-- AAU Copenhagen: "PhD in Marine Vision and AI" (phdfinder, 4 Dec): official page not opened.
-- CTU Prague multimodal similarity learning, JKU neurosymbolic AI, KTH efficient ML / learning dynamics: phdfinder titles only, no deadlines verified.
-- Julich / Helmholtz AI+HPC EO foundation-model PhD: official page not found (404 on mirror).
-- UCL/Exeter CS+EO forest PhD (jobs.ac.uk 403), Antwerp continual graph learning PhD: snippets only.
-- Italian XLII-cycle calls (Unitn, ISPRA environmental AI, Sapienza AI): deadlines not seen.
-- SUPSI-IDSIA causal/multi-agent PhD (tracked): an aggregator gives 22 Nov 2026 as the deadline, i.e. probably closed; official page unconfirmed.
+- KIT "PhD Position (w/m/d) Intelligent & Responsible Information Systems" (LinkedIn job 4496284396): detail page blocked by authwall; official page not opened.
+- Chalmers doctoral student in Neuro-Symbolic AI for Molecular Discovery (LinkedIn): low fit, not opened.
+- DTU PhD scholarship AI-supported product architecture / logistics (LinkedIn): low fit, not opened.
+- Exeter / UCL funded PhD "ML with Earth observation for forest applications" (jobs.ac.uk DSF287; Exeter award page has no details; start window 1 Nov 2026 - 1 Apr 2027): deadline and official page not verified, worth a manual check (fit would be ~8).
+- Umeå ML for graph transformations PhD (deadline 30 Nov 2026) and Vienna Kriege GNN PhDs (deadline 20 Nov 2026): closed.
+- ELLIS Institute Finland / Tampere multimodal PhD (31 Dec) already tracked; ELLIS also lists PhDs in online learning / game theory (tracked) and cognitive AI (low fit).
+- TU Delft landslide deep-learning PhD (rolling): snippet only.
 
 ## Searches done
-LinkedIn guest search: 24 requests (8 keywords x 3 locations, 18 OK / 6 rate-limited 429); 8 WebSearch queries; fetches of UvA, AcademicTransfer, AAU, phdfinder, GFZ, WASP. LinkedIn company-page check and PI-post search not done tonight.
+LinkedIn guest search: 12 requests (6 keywords x 2 locations; 8 OK, 4 rate-limited), all hits already tracked or low fit; 5 WebSearch queries (EO/remote sensing, GNN, ESA Phi-lab, plus ELLIS board regex scan); fetches of ELLIS jobs board and posting, TUM SiPEO jobs (no openings listed), EGU, Exeter, Mastodon RSS, Bluesky search (JS only). LinkedIn company-page check and PI-post search not done tonight. Fewer than 25 requests were possible; no new verified position surfaced.
 
 """
 open(f"digests/{TS}.md","w").write(dig)
@@ -256,7 +251,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: phdfinder Telegram feed. Archived 0, watch 0. Blocked: LinkedIn guest partly 429, jobs.ac.uk 403, EURAXESS, Jobbnorge, academicpositions, findaphd.**
+**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Mastodon #phdposition RSS. Archived 0, watch 0. Blocked: LinkedIn guest partly 429 + job-detail authwall, helmholtz.de 404, EGU ads gone.**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""

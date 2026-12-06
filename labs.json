@@ -334,7 +334,8 @@
   "hook": "Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.",
   "city": "Amsterdam",
   "lifecycle": "active",
-  "first_seen": "2026-12-05"
+  "first_seen": "2026-12-05",
+  "next_check": "2026-12-19"
  },
  {
   "id": "asgarimehr-forootan-aau",
@@ -359,6 +360,31 @@
   "hook": "Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.",
   "city": "Copenhagen",
   "lifecycle": "active",
-  "first_seen": "2026-12-05"
+  "first_seen": "2026-12-05",
+  "next_check": "2026-12-19"
+ },
+ {
+  "id": "kriege-nils-univie",
+  "pi": "Nils M. Kriege",
+  "lab": "Kriege Group (graph learning, FWF-funded GNN project)",
+  "institution": "University of Vienna",
+  "country": "Austria",
+  "track": "A",
+  "fit": 7,
+  "why": "Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci.",
+  "recent_papers": [
+   "recent paper titles not verified tonight; see group page"
+  ],
+  "page_url": "https://kriegegroup.univie.ac.at/open-phd-position/",
+  "openings_page": "https://kriegegroup.univie.ac.at/open-phd-position/",
+  "last_checked": "2026-12-06",
+  "status": "call seen closed (20 Nov 2026); watch for next call",
+  "topics": [
+   "graph ml"
+  ],
+  "hook": "Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.",
+  "city": "Vienna",
+  "lifecycle": "active",
+  "first_seen": "2026-12-06"
  }
 ]

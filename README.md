@@ -2,12 +2,12 @@
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run 2026-12-05: 2 new positions, 2 new labs, new channel: phdfinder Telegram feed. Archived 0, watch 0. Blocked: LinkedIn guest partly 429, jobs.ac.uk 403, EURAXESS, Jobbnorge, academicpositions, findaphd.**
+**Last run 2026-12-06: 0 new positions, 1 new labs, new channel: Mastodon #phdposition RSS. Archived 0, watch 0. Blocked: LinkedIn guest partly 429 + job-detail authwall, helmholtz.de 404, EGU ads gone.**
 
 ## Closing soon (<=14 days)
-- **2026-12-07** (2 d): [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) (Munich Center for Machine Learning (TUM + LMU)), fit 8, chances Low
-- **2026-12-08** (3 d): [Multiple PhD Positions in Symmetries and their Breaking in Deep Learning](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) (University of Amsterdam), fit 4, chances Low
-- **2026-12-11** (6 d): [PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)](https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469) (Aalborg University), fit 7, chances Medium
+- **2026-12-07** (1 d): [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) (Munich Center for Machine Learning (TUM + LMU)), fit 8, chances Low
+- **2026-12-08** (2 d): [Multiple PhD Positions in Symmetries and their Breaking in Deep Learning](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) (University of Amsterdam), fit 4, chances Low
+- **2026-12-11** (5 d): [PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)](https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469) (Aalborg University), fit 7, chances Medium
 
 ## My applications
 | Status | Position | Institution | Deadline | Date | Notes |
@@ -50,10 +50,10 @@
 4. **Andrea Nascetti** (KTH Royal Institute of Technology, fit 7): Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.
 5. **Christian Reimers / Markus Reichstein** (Max Planck Institute for Biogeochemistry, Jena, fit 7): Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.
 6. **Reza Mohammadi** (University of Amsterdam, fit 7): Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.
-7. **Shervin Bagheri** (KTH Royal Institute of Technology, fit 6): Ranking-based experimental design (which sensors to place) for sparse flow measurements.
-8. **Tony Lindeberg** (KTH Royal Institute of Technology, fit 6): Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.
-9. **Julia Vogt** (ETH Zurich, fit 6): Patch/non-uniform tokenisation of irregular clinical time series for foundation models.
-10. **Milad Asgarimehr / Ehsan Forootan** (Aalborg University, fit 6): Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.
+7. **Nils M. Kriege** (University of Vienna, fit 7): Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.
+8. **Shervin Bagheri** (KTH Royal Institute of Technology, fit 6): Ranking-based experimental design (which sensors to place) for sparse flow measurements.
+9. **Tony Lindeberg** (KTH Royal Institute of Technology, fit 6): Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.
+10. **Julia Vogt** (ETH Zurich, fit 6): Patch/non-uniform tokenisation of irregular clinical time series for foundation models.
 
 ### Track A: on my path
 | Fit | PI | Lab | Institution | City | Country | Why | Recruiting? | Cold-email hook |
@@ -64,6 +64,7 @@
 | 7 | [Andrea Nascetti](https://www.kth.se/lediga-jobb/992477?l=en) | Geoinformatics / Geodesy | KTH Royal Institute of Technology | Stockholm | Sweden | Supervises the railway-monitoring licentiate (verified tonight); works on EO foundation-model themes at KTH per search hits (not verified). | recruiting (licentiate, 2026-12-24) | Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation. |
 | 7 | [Christian Reimers / Markus Reichstein](https://www.bgc-jena.mpg.de/en/bgi/amles) | Adapting Machine Learning for the Earth System (Dept. Biogeochemical Integration); ELLIS Unit Jena | Max Planck Institute for Biogeochemistry, Jena | Jena | Germany | ELLIS Unit Jena (MPI-BGC, Uni Jena, DLR) targets AI for climate and Earth system science. Reimers' group works on ML for the Earth system, e.g. 'Atmospheric transport modeling of CO2 with neural networks' (JAMES 2025), and hybrid hydrology-carbon models (GMD 2026). Spatio-temporal dense prediction and uncertainty overlap Kevin's EO and Bayesian skills. | no opening verified tonight | Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks. |
 | 7 | [Reza Mohammadi](https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691) | Business Analytics section (Bayesian graphical models) | University of Amsterdam | Amsterdam | Netherlands | Author of BDgraph (Bayesian structure learning in graphical models, JSS 2019, with E. Wit) and supervisor of the open UvA Bayesian-statistics + deep-learning PhD (tracked). Graph structure learning plus Bayesian inference overlaps Kevin's MCMC and graph skills. | recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified) | Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores. |
+| 7 | [Nils M. Kriege](https://kriegegroup.univie.ac.at/open-phd-position/) | Kriege Group (graph learning, FWF-funded GNN project) | University of Vienna | Vienna | Austria | Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci. | call seen closed (20 Nov 2026); watch for next call | Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement. |
 | 5 | [Christoph Stadtfeld](https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza) | Social Networks Lab | ETH Zurich | Zurich | Switzerland | Statistical models for networks (relational event / stochastic actor-oriented style); ties to Kevin's network-dynamics project and Bayesian skills. Recruiting tonight (posting verified). | recruiting (reviews from 2026-12-14, until filled) | Bayesian inference for dynamics on temporal contact networks combining SIR/opinion models with GNN surrogates. |
 | 4 | [Alexis Hrysiewicz](https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/) | Remote sensing and modelling team (peatlands, volcanoes, landslides) | University College Dublin | Dublin | Ireland | SAR/InSAR remote sensing PI recruiting a PhD (verified tonight); modelling-heavy, light on ML. | recruiting (open until filled) | Learned InSAR time-series displacement forecasting with uncertainty. |
 
@@ -79,34 +80,34 @@
 
 ## Network insights
 **Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**
-1. University of Amsterdam (position, PPR 0.020)
-2. Evangelos Kanoulas (piA, PPR 0.020)
-3. Munich Center for Machin (position, PPR 0.015)
+1. Evangelos Kanoulas (piA, PPR 0.020)
+2. University of Amsterdam (position, PPR 0.020)
+3. Munich Center for Machin (position, PPR 0.014)
 4. Andrea Nascetti (piA, PPR 0.012)
 5. KTH Royal Institute of T (position, PPR 0.012)
-6. Christoph Stadtfeld (piA, PPR 0.011)
-7. ETH Zurich (position, PPR 0.011)
-8. Xiaoxiang Zhu (piA, PPR 0.011)
+6. Xiaoxiang Zhu (piA, PPR 0.011)
+7. Christoph Stadtfeld (piA, PPR 0.011)
+8. ETH Zurich (position, PPR 0.011)
 9. Milad Asgarimehr / Ehsan Forootan (piB, PPR 0.011)
 10. Aalborg University (position, PPR 0.011)
 
 **Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**
-- Christian Reimers / Markus Reichstein (0.053)
-- Xiaoxiang Zhu (0.053)
-- Evangelos Kanoulas (0.023)
-- Pedro Carvalho / Julian Merder (0.020)
-- Milad Asgarimehr / Ehsan Forootan (0.020)
+- Christian Reimers / Markus Reichstein (0.051)
+- Xiaoxiang Zhu (0.051)
+- Nils M. Kriege (0.032)
+- Evangelos Kanoulas (0.021)
+- Reza Mohammadi (0.019)
 
 **Communities:**
-- C0: topics Bayesian ML; members: Aarhus University (Roski, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, Pedro Carvalho / Julian Merder, SUPSI, Politecnico di Milano, Martin Trapp
-- C1: topics time series; members: Shervin Bagheri, KTH Royal Institute of T, KTH Royal Institute of T, Aarhus University, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T
-- C2: topics -; members: Inria Centre at Universi, Francois Bremond
-- C3: topics computer vision, learning-to-rank; members: University of Amsterdam, Tampere University / ELL, Evangelos Kanoulas
-- C4: topics -; members: ETH Zurich, Christoph Stadtfeld, Julia Vogt, ETH Zurich
-- C5: topics remote sensing; members: Aalborg University, University College Dubli, KTH Royal Institute of T, Milad Asgarimehr / Ehsan Forootan, Andrea Nascetti, Alexis Hrysiewicz, Xiaoxiang Zhu
-- C6: topics graph ML; members: Reza Mohammadi, University of Amsterdam, University of Amsterdam, DFKI, Munich Center for Machin, SAP Labs France
+- C0: topics computer vision, learning-to-rank, remote sensing; members: Munich Center for Machin, Xiaoxiang Zhu, Andrea Nascetti, Tampere University / ELL, KTH Royal Institute of T
+- C1: topics -; members: KTH Royal Institute of T, KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T
+- C2: topics time series; members: Aalborg University, Milad Asgarimehr / Ehsan Forootan, Aarhus University, Shervin Bagheri, KTH Royal Institute of T, Christian Reimers / Markus Reichstein
+- C3: topics graph ML; members: SAP Labs France, Evangelos Kanoulas, Nils M. Kriege, University of Amsterdam, DFKI, University of Amsterdam, Reza Mohammadi, University of Amsterdam
+- C4: topics Bayesian ML; members: Christoph Stadtfeld, Martin Trapp, Aarhus University (Roski, ETH Zurich, SUPSI, Pedro Carvalho / Julian Merder, KTH Royal Institute of T, ETH Zurich
+- C5: topics -; members: Inria Centre at Universi, Francois Bremond
+- C6: topics -; members: Alexis Hrysiewicz, University College Dubli
 
-**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Tampere University / ELL
+**Positions whose lab sits in Kevin's own community:** Munich Center for Machin, KTH Royal Institute of T, Tampere University / ELL
 
 ![](figures/proposals_graph.svg)
 
@@ -118,53 +119,33 @@ Interactive graph: download graph/graph.html and open it in a browser.
 <img src="figures/kevin_graph.svg" width="60%">
 
 ## Tonight's digest
-**2 new verified positions, 2 new labs. New channel: phdfinder Telegram feed (t.me/s/phdfinder). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 6 of 24 queries (rest OK), jobs.ac.uk 403, EGU ad removed, EURAXESS/Jobbnorge/academicpositions/findaphd carried over unreachable.**
+**0 new verified positions, 1 new labs. New channel: Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 6 of 12 queries and job-detail authwall, EGU ads removed (page gone), helmholtz.de 404, aau/au.dk pages 404, EURAXESS/Jobbnorge/academicpositions/findaphd not retried.**
 
 ## Closing soon (<=14 days)
-- **2026-12-07** (2 d): MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) (Munich Center for Machine Learning (TUM + LMU), Munich) fit 8, https://mcml.ai/opportunities/
-- **2026-12-08** (3 d): Multiple PhD Positions in Symmetries and their Breaking in Deep Learning (University of Amsterdam, Amsterdam) fit 4, https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/
-- **2026-12-11** (6 d): PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND) (Aalborg University, Copenhagen) fit 7, https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469
+- **2026-12-07** (1 d): MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) (Munich Center for Machine Learning (TUM + LMU), Munich) fit 8, https://mcml.ai/opportunities/
+- **2026-12-08** (2 d): Multiple PhD Positions in Symmetries and their Breaking in Deep Learning (University of Amsterdam, Amsterdam) fit 4, https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/
+- **2026-12-11** (5 d): PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND) (Aalborg University, Copenhagen) fit 7, https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469
 
 ## New positions (by fit)
-### PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)
-- **Lab / PI:** Dept. of Sustainability and Planning; Asst. Prof. M. Asgarimehr, Prof. E. Forootan; Aalborg University, Copenhagen, Denmark
-- **Link:** https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469 | **Deadline:** 2026-12-11 | **Source:** other (phdfinder Telegram -> official AAU page)
-- **Topic:** Build a global satellite dataset of vegetation water content from GNSS reflectometry (ESA HydroGNSS, NASA CYGNSS) and indicators of forest water stress. 3 years, fully funded (ERC StG), start 1 March 2027, Copenhagen campus. Salary not stated.
-- **Fit 7/10, chances Medium:**
-  - EO data processing, large geospatial datasets, Python/ML and the first-author JSTARS/ISPRS papers match the stated requirements (data science MSc explicitly accepted).
-  - GNSS-R / microwave physics is new (listed only as an advantage); the topic is dataset-building rather than dense-prediction methods.
-  - Closes in 6 days and needs a 2-page project plan plus letter: tight but feasible.
-- **Emphasise:** Large-scale EO time-series pipelines and uncertainty-aware forecasting (L2R4D); propose ML retrieval of vegetation water content.
-
-### Multiple PhD Positions in Symmetries and their Breaking in Deep Learning
-- **Lab / PI:** AMLab; Dr. N. Iqbal (Simons Foundation grant); University of Amsterdam, Amsterdam, Netherlands
-- **Link:** https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/ | **Deadline:** 2026-12-08 | **Source:** other (AcademicTransfer)
-- **Topic:** Physics-inspired deep learning: symmetry breaking in architectures and generative models / non-reciprocal thermodynamics. Start as early as possible, no later than Fall 2027, EUR 3,204-4,051 gross per month.
-- **Fit 4/10, chances Low:**
-  - Strong ML/PyTorch and maths background is relevant, but physics familiarity (preferred) and theory orientation do not match Kevin's applied EO/GNN profile.
-  - Closes in 3 days; AMLab is highly competitive.
-- **Emphasise:** Mathematical rigour (Bayesian inference, MCMC) and geometric/graph deep learning experience.
-
 ## New labs on your path (Track A)
-- **Reza Mohammadi** (University of Amsterdam, Amsterdam, fit 7): Author of BDgraph (Bayesian structure learning in graphical models, JSS 2019, with E. Wit) and supervisor of the open UvA Bayesian-statistics + deep-learning PhD (tracked). Graph structure learning plus Bayesian inference overlaps Kevin's MCMC and graph skills. Hook: Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.
+- **Nils M. Kriege** (University of Vienna, Vienna, fit 7): Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci. Hook: Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.
 
 ## New directions to consider (Track B)
-- **Milad Asgarimehr / Ehsan Forootan** (Aalborg University, Copenhagen, fit 6): Lead the GNSS-R forest drought project (ESA HydroGNSS, NASA CYGNSS); posting verified tonight. Transfer: Kevin's large-scale EO time-series and deployment-minded ML is an edge over typical geodesy applicants; GNSS-R is a new sensing modality. Hook: Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.
 
 ## New channel tonight
-phdfinder Telegram feed (t.me/s/phdfinder, mirrors phdfinder.com): reachable, daily European PhD posts without deadlines; 1 verified new hit (AAU FROND remote-sensing PhD, closing 11 Dec) and several already-tracked ones (UvA Bayesian). Some mirror links return HTTP 410.
+Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss): reachable, 20 recent posts, but all outside ML/CV/EO (chemistry, life sciences, education). 0 useful hits; mostly science.hr / lifescience.net reposts. Will go inactive if still 0 after 30 days.
 
 ## Unverified leads (not in the table)
-- AI4I Turin (Dr. L. Rozo, PHI Lab): PhD on geometric cross-embodiment policies (robotics, low fit); only a preliminary expression of interest on LinkedIn, formal call to be published via University of Genoa / DRIM.
-- AAU Copenhagen: "PhD in Marine Vision and AI" (phdfinder, 4 Dec): official page not opened.
-- CTU Prague multimodal similarity learning, JKU neurosymbolic AI, KTH efficient ML / learning dynamics: phdfinder titles only, no deadlines verified.
-- Julich / Helmholtz AI+HPC EO foundation-model PhD: official page not found (404 on mirror).
-- UCL/Exeter CS+EO forest PhD (jobs.ac.uk 403), Antwerp continual graph learning PhD: snippets only.
-- Italian XLII-cycle calls (Unitn, ISPRA environmental AI, Sapienza AI): deadlines not seen.
-- SUPSI-IDSIA causal/multi-agent PhD (tracked): an aggregator gives 22 Nov 2026 as the deadline, i.e. probably closed; official page unconfirmed.
+- KIT "PhD Position (w/m/d) Intelligent & Responsible Information Systems" (LinkedIn job 4496284396): detail page blocked by authwall; official page not opened.
+- Chalmers doctoral student in Neuro-Symbolic AI for Molecular Discovery (LinkedIn): low fit, not opened.
+- DTU PhD scholarship AI-supported product architecture / logistics (LinkedIn): low fit, not opened.
+- Exeter / UCL funded PhD "ML with Earth observation for forest applications" (jobs.ac.uk DSF287; Exeter award page has no details; start window 1 Nov 2026 - 1 Apr 2027): deadline and official page not verified, worth a manual check (fit would be ~8).
+- Umeå ML for graph transformations PhD (deadline 30 Nov 2026) and Vienna Kriege GNN PhDs (deadline 20 Nov 2026): closed.
+- ELLIS Institute Finland / Tampere multimodal PhD (31 Dec) already tracked; ELLIS also lists PhDs in online learning / game theory (tracked) and cognitive AI (low fit).
+- TU Delft landslide deep-learning PhD (rolling): snippet only.
 
 ## Searches done
-LinkedIn guest search: 24 requests (8 keywords x 3 locations, 18 OK / 6 rate-limited 429); 8 WebSearch queries; fetches of UvA, AcademicTransfer, AAU, phdfinder, GFZ, WASP. LinkedIn company-page check and PI-post search not done tonight.
+LinkedIn guest search: 12 requests (6 keywords x 2 locations; 8 OK, 4 rate-limited), all hits already tracked or low fit; 5 WebSearch queries (EO/remote sensing, GNN, ESA Phi-lab, plus ELLIS board regex scan); fetches of ELLIS jobs board and posting, TUM SiPEO jobs (no openings listed), EGU, Exeter, Mastodon RSS, Bluesky search (JS only). LinkedIn company-page check and PI-post search not done tonight. Fewer than 25 requests were possible; no new verified position surfaced.
 
 
 ## Archive
@@ -172,6 +153,7 @@ LinkedIn guest search: 24 requests (8 keywords x 3 locations, 18 OK / 6 rate-lim
 
 
 ## Past digests
+- [2026-12-06](digests/2026-12-06.md)
 - [2026-12-05](digests/2026-12-05.md)
 - [2026-12-04](digests/2026-12-04.md)
 - [2026-12-04-run4](digests/2026-12-04-run4.md)
@@ -198,3 +180,4 @@ LinkedIn guest search: 24 requests (8 keywords x 3 locations, 18 OK / 6 rate-lim
 | ETH Zurich job portal | university portal | yes | 2 |
 | ML-news mailing list archive (NEW run 4) | mailing list | yes | 0 |
 | phdfinder Telegram feed (NEW 2026-12-05) | social feed | yes | 1 |
+| Mastodon #phdposition RSS (NEW 2026-12-06) | social feed | yes | 0 |

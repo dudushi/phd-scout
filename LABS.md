@@ -1,4 +1,4 @@
-# Labs and professors (updated 2026-12-05)
+# Labs and professors (updated 2026-12-06)
 
 ## Top 10 to email this month
 1. **Xiaoxiang Zhu** (TU Munich, fit 9): Ranking-based prioritisation (L2R4D) as a loss for foundation-model fine-tuning on multimodal Sentinel stacks.
@@ -7,10 +7,10 @@
 4. **Andrea Nascetti** (KTH Royal Institute of Technology, fit 7): Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.
 5. **Christian Reimers / Markus Reichstein** (Max Planck Institute for Biogeochemistry, Jena, fit 7): Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.
 6. **Reza Mohammadi** (University of Amsterdam, fit 7): Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.
-7. **Shervin Bagheri** (KTH Royal Institute of Technology, fit 6): Ranking-based experimental design (which sensors to place) for sparse flow measurements.
-8. **Tony Lindeberg** (KTH Royal Institute of Technology, fit 6): Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.
-9. **Julia Vogt** (ETH Zurich, fit 6): Patch/non-uniform tokenisation of irregular clinical time series for foundation models.
-10. **Milad Asgarimehr / Ehsan Forootan** (Aalborg University, fit 6): Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.
+7. **Nils M. Kriege** (University of Vienna, fit 7): Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.
+8. **Shervin Bagheri** (KTH Royal Institute of Technology, fit 6): Ranking-based experimental design (which sensors to place) for sparse flow measurements.
+9. **Tony Lindeberg** (KTH Royal Institute of Technology, fit 6): Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark.
+10. **Julia Vogt** (ETH Zurich, fit 6): Patch/non-uniform tokenisation of irregular clinical time series for foundation models.
 
 ## Track A: on my path
 | Fit | PI | Lab | Institution | City | Country | Why | Recruiting? | Cold-email hook |
@@ -21,6 +21,7 @@
 | 7 | [Andrea Nascetti](https://www.kth.se/lediga-jobb/992477?l=en) | Geoinformatics / Geodesy | KTH Royal Institute of Technology | Stockholm | Sweden | Supervises the railway-monitoring licentiate (verified tonight); works on EO foundation-model themes at KTH per search hits (not verified). | recruiting (licentiate, 2026-12-24) | Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation. |
 | 7 | [Christian Reimers / Markus Reichstein](https://www.bgc-jena.mpg.de/en/bgi/amles) | Adapting Machine Learning for the Earth System (Dept. Biogeochemical Integration); ELLIS Unit Jena | Max Planck Institute for Biogeochemistry, Jena | Jena | Germany | ELLIS Unit Jena (MPI-BGC, Uni Jena, DLR) targets AI for climate and Earth system science. Reimers' group works on ML for the Earth system, e.g. 'Atmospheric transport modeling of CO2 with neural networks' (JAMES 2025), and hybrid hydrology-carbon models (GMD 2026). Spatio-temporal dense prediction and uncertainty overlap Kevin's EO and Bayesian skills. | no opening verified tonight | Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks. |
 | 7 | [Reza Mohammadi](https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691) | Business Analytics section (Bayesian graphical models) | University of Amsterdam | Amsterdam | Netherlands | Author of BDgraph (Bayesian structure learning in graphical models, JSS 2019, with E. Wit) and supervisor of the open UvA Bayesian-statistics + deep-learning PhD (tracked). Graph structure learning plus Bayesian inference overlaps Kevin's MCMC and graph skills. | recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified) | Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores. |
+| 7 | [Nils M. Kriege](https://kriegegroup.univie.ac.at/open-phd-position/) | Kriege Group (graph learning, FWF-funded GNN project) | University of Vienna | Vienna | Austria | Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci. | call seen closed (20 Nov 2026); watch for next call | Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement. |
 | 5 | [Christoph Stadtfeld](https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza) | Social Networks Lab | ETH Zurich | Zurich | Switzerland | Statistical models for networks (relational event / stochastic actor-oriented style); ties to Kevin's network-dynamics project and Bayesian skills. Recruiting tonight (posting verified). | recruiting (reviews from 2026-12-14, until filled) | Bayesian inference for dynamics on temporal contact networks combining SIR/opinion models with GNN surrogates. |
 | 4 | [Alexis Hrysiewicz](https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/) | Remote sensing and modelling team (peatlands, volcanoes, landslides) | University College Dublin | Dublin | Ireland | SAR/InSAR remote sensing PI recruiting a PhD (verified tonight); modelling-heavy, light on ML. | recruiting (open until filled) | Learned InSAR time-series displacement forecasting with uncertainty. |
 
