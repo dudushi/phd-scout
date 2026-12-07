@@ -34,14 +34,38 @@
  },
  {
   "id": "sap-cifre-phd-agentic-kg",
-  "status": "planned",
-  "date": "2026-12-04",
-  "notes": "CIFRE, SAP Labs France. Letter drafted."
+  "status": "applied",
+  "date": "2026-12-07",
+  "notes": "CIFRE, SAP Labs France. Letter drafted.",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "status": "planned"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "applied"
+   }
+  ],
+  "kind": "position",
+  "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years)"
  },
  {
   "id": "polimi-phd-online-learning-game-theory",
-  "status": "planned",
-  "date": "2026-12-04",
-  "notes": "Email to Prof. Marchesi drafted (Italian)."
+  "status": "applied",
+  "date": "2026-12-07",
+  "notes": "Email to Prof. Marchesi drafted (Italian).",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "status": "planned"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "applied"
+   }
+  ],
+  "kind": "position",
+  "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)"
  }
 ]
