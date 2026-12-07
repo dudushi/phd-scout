@@ -16,9 +16,21 @@
  },
  {
   "id": "mcml-phd-matchmaking-2027",
-  "status": "planned",
-  "date": "2026-12-04",
-  "notes": "Target: Prof. Busam group (TUM). Letter drafted. Already in contact with the group."
+  "status": "applied",
+  "date": "2026-12-07",
+  "notes": "Target: Prof. Busam group (TUM). Letter drafted. Already in contact with the group.",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "status": "planned"
+   },
+   {
+    "date": "2026-12-07",
+    "status": "applied"
+   }
+  ],
+  "kind": "position",
+  "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)"
  },
  {
   "id": "sap-cifre-phd-agentic-kg",
