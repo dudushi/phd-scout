@@ -67,6 +67,7 @@ if not any(c["id"]=="ethz-jobs" for c in src): src.append(S("ethz-jobs","ETH Zur
 if not any(c["id"]=="ml-news" for c in src): src.append(S("ml-news","ML-news mailing list archive (NEW run 4)","https://groups.google.com/g/ml-news","mailing list",True,0))
 if not any(c["id"]=="phdfinder-telegram" for c in src): src.append(S("phdfinder-telegram","phdfinder Telegram feed (NEW 2026-12-05)","https://t.me/s/phdfinder","social feed",True,1))
 if not any(c["id"]=="mastodon-phdposition" for c in src): src.append(S("mastodon-phdposition","Mastodon #phdposition RSS (NEW 2026-12-06)","https://mastodon.social/tags/phdposition.rss","social feed",True,0))
+if not any(c["id"]=="phd-ai-it" for c in src): src.append(S("phd-ai-it","Italian National PhD in AI portal (NEW 2026-12-07)","https://www.phd-ai.it","national portal",True,0))
 if not any(c["id"]=="egu-jobs" for c in src):
     src.append(S("egu-jobs","EGU jobs board (NEW tonight)","https://www.egu.eu/jobs/","society job board",True,2))
 for c in src:
@@ -220,11 +221,11 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 6 of 12 queries and job-detail authwall, EGU ads removed (page gone), helmholtz.de 404, aau/au.dk pages 404, EURAXESS/Jobbnorge/academicpositions/findaphd not retried.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
+dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: Italian National PhD in AI portal (phd-ai.it). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 5 of 8 queries (job-detail not retried), phd.tech.au.dk page 404 (read via jobindex copy), ecmwf.int lists no PhDs.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
 dig+="## New labs on your path (Track A)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsA)+"\n## New directions to consider (Track B)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsB)
 dig+="""
 ## New channel tonight
-Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss): reachable, 20 recent posts, but all outside ML/CV/EO (chemistry, life sciences, education). 0 useful hits; mostly science.hr / lifescience.net reposts. Will go inactive if still 0 after 30 days.
+Italian National PhD in AI portal (phd-ai.it): reachable, but only lists the 2026/27 (42nd cycle) calls, all closed (deadlines Jun-Sep 2026); 43rd-cycle calls not yet published. 0 useful hits tonight; re-check around Spring 2027. Also checked ECMWF careers page (no PhD listings).
 
 ## Unverified leads (not in the table)
 - KIT "PhD Position (w/m/d) Intelligent & Responsible Information Systems" (LinkedIn job 4496284396): detail page blocked by authwall; official page not opened.
@@ -236,7 +237,7 @@ Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss): reachable, 20 
 - TU Delft landslide deep-learning PhD (rolling): snippet only.
 
 ## Searches done
-LinkedIn guest search: 12 requests (6 keywords x 2 locations; 8 OK, 4 rate-limited), all hits already tracked or low fit; 5 WebSearch queries (EO/remote sensing, GNN, ESA Phi-lab, plus ELLIS board regex scan); fetches of ELLIS jobs board and posting, TUM SiPEO jobs (no openings listed), EGU, Exeter, Mastodon RSS, Bluesky search (JS only). LinkedIn company-page check and PI-post search not done tonight. Fewer than 25 requests were possible; no new verified position surfaced.
+LinkedIn guest search: 8 requests (4 keywords x 2 locations; 3 OK, 5 rate-limited), all hits already tracked or low fit (UvA Bayesian PhD, Aalto, KIT, DTU, KU Leuven, Twente); 6 WebSearch queries (remote sensing, GNN, EO foundation models, Italian dottorato, UvA Bayesian); fetches of the Aarhus hydrothermal-drought ad (via jobindex; deadline conflict: ad says 10 Jan 2027, jobindex 30 Dec 2026, tracker keeps 30 Dec), ECMWF careers, phd-ai.it. Italian national AI PhD 42nd cycle all closed. LinkedIn company-page check and PI-post search not done tonight. No new verified position surfaced; fewer than 25 requests were possible.
 
 """
 open(f"digests/{TS}.md","w").write(dig)
@@ -251,7 +252,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Mastodon #phdposition RSS. Archived 0, watch 0. Blocked: LinkedIn guest partly 429 + job-detail authwall, helmholtz.de 404, EGU ads gone.**
+**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Italian National PhD in AI portal (phd-ai.it). Archived 0, watch 0. Blocked: LinkedIn guest partly 429, phd.tech.au.dk 404.**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""
