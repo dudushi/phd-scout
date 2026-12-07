@@ -2,12 +2,13 @@
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run 2026-12-06: 0 new positions, 1 new labs, new channel: Mastodon #phdposition RSS. Archived 0, watch 0. Blocked: LinkedIn guest partly 429 + job-detail authwall, helmholtz.de 404, EGU ads gone.**
+**Last run 2026-12-07: 0 new positions, 1 new labs, new channel: Italian National PhD in AI portal (phd-ai.it). Archived 0, watch 0. Blocked: LinkedIn guest partly 429, phd.tech.au.dk 404.**
 
 ## Closing soon (<=14 days)
-- **2026-12-07** (1 d): [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) (Munich Center for Machine Learning (TUM + LMU)), fit 8, chances Low
-- **2026-12-08** (2 d): [Multiple PhD Positions in Symmetries and their Breaking in Deep Learning](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) (University of Amsterdam), fit 4, chances Low
-- **2026-12-11** (5 d): [PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)](https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469) (Aalborg University), fit 7, chances Medium
+- **2026-12-07** (0 d): [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) (Munich Center for Machine Learning (TUM + LMU)), fit 8, chances Low
+- **2026-12-08** (1 d): [Multiple PhD Positions in Symmetries and their Breaking in Deep Learning](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) (University of Amsterdam), fit 4, chances Low
+- **2026-12-11** (4 d): [PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)](https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469) (Aalborg University), fit 7, chances Medium
+- **2026-12-21** (14 d): [Doctoral student in probabilistic machine learning for fluid mechanics](https://www.kth.se/lediga-jobb/982870?l=en) (KTH Royal Institute of Technology), fit 6, chances Medium
 
 ## My applications
 | Status | Position | Institution | Deadline | Date | Notes |
@@ -99,13 +100,13 @@
 - Reza Mohammadi (0.019)
 
 **Communities:**
-- C0: topics computer vision, learning-to-rank, remote sensing; members: Munich Center for Machin, Xiaoxiang Zhu, Andrea Nascetti, Tampere University / ELL, KTH Royal Institute of T
-- C1: topics -; members: KTH Royal Institute of T, KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T
-- C2: topics time series; members: Aalborg University, Milad Asgarimehr / Ehsan Forootan, Aarhus University, Shervin Bagheri, KTH Royal Institute of T, Christian Reimers / Markus Reichstein
-- C3: topics graph ML; members: SAP Labs France, Evangelos Kanoulas, Nils M. Kriege, University of Amsterdam, DFKI, University of Amsterdam, Reza Mohammadi, University of Amsterdam
-- C4: topics Bayesian ML; members: Christoph Stadtfeld, Martin Trapp, Aarhus University (Roski, ETH Zurich, SUPSI, Pedro Carvalho / Julian Merder, KTH Royal Institute of T, ETH Zurich
-- C5: topics -; members: Inria Centre at Universi, Francois Bremond
-- C6: topics -; members: Alexis Hrysiewicz, University College Dubli
+- C0: topics computer vision, learning-to-rank, remote sensing; members: Tampere University / ELL, Xiaoxiang Zhu, KTH Royal Institute of T, Andrea Nascetti, Munich Center for Machin
+- C1: topics -; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T
+- C2: topics time series; members: Christian Reimers / Markus Reichstein, Shervin Bagheri, KTH Royal Institute of T, Aalborg University, Milad Asgarimehr / Ehsan Forootan, Aarhus University
+- C3: topics graph ML; members: Evangelos Kanoulas, Reza Mohammadi, University of Amsterdam, Nils M. Kriege, University of Amsterdam, SAP Labs France, University of Amsterdam, DFKI
+- C4: topics Bayesian ML; members: Politecnico di Milano, SUPSI, ETH Zurich, Aarhus University (Roski, Christoph Stadtfeld, KTH Royal Institute of T, ETH Zurich, Martin Trapp
+- C5: topics -; members: Francois Bremond, Inria Centre at Universi
+- C6: topics -; members: University College Dubli, Alexis Hrysiewicz
 
 **Positions whose lab sits in Kevin's own community:** Munich Center for Machin, KTH Royal Institute of T, Tampere University / ELL
 
@@ -119,12 +120,13 @@ Interactive graph: download graph/graph.html and open it in a browser.
 <img src="figures/kevin_graph.svg" width="60%">
 
 ## Tonight's digest
-**0 new verified positions, 1 new labs. New channel: Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 6 of 12 queries and job-detail authwall, EGU ads removed (page gone), helmholtz.de 404, aau/au.dk pages 404, EURAXESS/Jobbnorge/academicpositions/findaphd not retried.**
+**0 new verified positions, 1 new labs. New channel: Italian National PhD in AI portal (phd-ai.it). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 5 of 8 queries (job-detail not retried), phd.tech.au.dk page 404 (read via jobindex copy), ecmwf.int lists no PhDs.**
 
 ## Closing soon (<=14 days)
-- **2026-12-07** (1 d): MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) (Munich Center for Machine Learning (TUM + LMU), Munich) fit 8, https://mcml.ai/opportunities/
-- **2026-12-08** (2 d): Multiple PhD Positions in Symmetries and their Breaking in Deep Learning (University of Amsterdam, Amsterdam) fit 4, https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/
-- **2026-12-11** (5 d): PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND) (Aalborg University, Copenhagen) fit 7, https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469
+- **2026-12-07** (0 d): MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) (Munich Center for Machine Learning (TUM + LMU), Munich) fit 8, https://mcml.ai/opportunities/
+- **2026-12-08** (1 d): Multiple PhD Positions in Symmetries and their Breaking in Deep Learning (University of Amsterdam, Amsterdam) fit 4, https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/
+- **2026-12-11** (4 d): PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND) (Aalborg University, Copenhagen) fit 7, https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469
+- **2026-12-21** (14 d): Doctoral student in probabilistic machine learning for fluid mechanics (KTH Royal Institute of Technology, Stockholm) fit 6, https://www.kth.se/lediga-jobb/982870?l=en
 
 ## New positions (by fit)
 ## New labs on your path (Track A)
@@ -133,7 +135,7 @@ Interactive graph: download graph/graph.html and open it in a browser.
 ## New directions to consider (Track B)
 
 ## New channel tonight
-Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss): reachable, 20 recent posts, but all outside ML/CV/EO (chemistry, life sciences, education). 0 useful hits; mostly science.hr / lifescience.net reposts. Will go inactive if still 0 after 30 days.
+Italian National PhD in AI portal (phd-ai.it): reachable, but only lists the 2026/27 (42nd cycle) calls, all closed (deadlines Jun-Sep 2026); 43rd-cycle calls not yet published. 0 useful hits tonight; re-check around Spring 2027. Also checked ECMWF careers page (no PhD listings).
 
 ## Unverified leads (not in the table)
 - KIT "PhD Position (w/m/d) Intelligent & Responsible Information Systems" (LinkedIn job 4496284396): detail page blocked by authwall; official page not opened.
@@ -145,7 +147,7 @@ Mastodon #phdposition RSS (mastodon.social/tags/phdposition.rss): reachable, 20 
 - TU Delft landslide deep-learning PhD (rolling): snippet only.
 
 ## Searches done
-LinkedIn guest search: 12 requests (6 keywords x 2 locations; 8 OK, 4 rate-limited), all hits already tracked or low fit; 5 WebSearch queries (EO/remote sensing, GNN, ESA Phi-lab, plus ELLIS board regex scan); fetches of ELLIS jobs board and posting, TUM SiPEO jobs (no openings listed), EGU, Exeter, Mastodon RSS, Bluesky search (JS only). LinkedIn company-page check and PI-post search not done tonight. Fewer than 25 requests were possible; no new verified position surfaced.
+LinkedIn guest search: 8 requests (4 keywords x 2 locations; 3 OK, 5 rate-limited), all hits already tracked or low fit (UvA Bayesian PhD, Aalto, KIT, DTU, KU Leuven, Twente); 6 WebSearch queries (remote sensing, GNN, EO foundation models, Italian dottorato, UvA Bayesian); fetches of the Aarhus hydrothermal-drought ad (via jobindex; deadline conflict: ad says 10 Jan 2027, jobindex 30 Dec 2026, tracker keeps 30 Dec), ECMWF careers, phd-ai.it. Italian national AI PhD 42nd cycle all closed. LinkedIn company-page check and PI-post search not done tonight. No new verified position surfaced; fewer than 25 requests were possible.
 
 
 ## Archive
@@ -153,6 +155,7 @@ LinkedIn guest search: 12 requests (6 keywords x 2 locations; 8 OK, 4 rate-limit
 
 
 ## Past digests
+- [2026-12-07](digests/2026-12-07.md)
 - [2026-12-06](digests/2026-12-06.md)
 - [2026-12-05](digests/2026-12-05.md)
 - [2026-12-04](digests/2026-12-04.md)
@@ -181,3 +184,4 @@ LinkedIn guest search: 12 requests (6 keywords x 2 locations; 8 OK, 4 rate-limit
 | ML-news mailing list archive (NEW run 4) | mailing list | yes | 0 |
 | phdfinder Telegram feed (NEW 2026-12-05) | social feed | yes | 1 |
 | Mastodon #phdposition RSS (NEW 2026-12-06) | social feed | yes | 0 |
+| Italian National PhD in AI portal (NEW 2026-12-07) | national portal | yes | 0 |
