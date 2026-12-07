@@ -1,0 +1,39 @@
+name: Applications from the website
+# Kevin selects positions/labs on the site -> "Send to scout" opens a prefilled issue "[apps] ...".
+# This workflow applies it to applications.json, comments, closes the issue and redeploys Pages.
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: applications
+  cancel-in-progress: false
+jobs:
+  apply:
+    # only the repo owner can change applications (the repo is public: anyone can open issues)
+    if: startsWith(github.event.issue.title, '[apps]') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply the issue to applications.json
+        id: apply
+        run: |
+          python3 tools/apply_issue.py > summary.md || true
+          cat summary.md
+      - name: Commit
+        run: |
+          git config user.name "Kevin Elezi"
+          git config user.email "noreply@users.noreply.github.com"
+          git add applications.json
+          git diff --cached --quiet && echo "no change" || git commit -m "applications: ${{ github.event.issue.title }} (#${{ github.event.issue.number }})"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Comment, close, redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body-file summary.md
+          gh issue close ${{ github.event.issue.number }}
+          gh workflow run pages.yml --ref main

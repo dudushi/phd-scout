@@ -241,8 +241,11 @@ LinkedIn guest search: 8 requests (4 keywords x 2 locations; 3 OK, 5 rate-limite
 
 """
 open(f"digests/{TS}.md","w").write(dig)
-apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}
-apptab="| Status | Position | Institution | Deadline | Date | Notes |\n|---|---|---|---|---|---|\n"+"".join(f"| **{a.get('status','')}** | {allpos.get(a.get('id'),{}).get('title',a.get('title',''))} | {allpos.get(a.get('id'),{}).get('institution',a.get('institution',''))} | {allpos.get(a.get('id'),{}).get('deadline') or a.get('deadline') or ''} | {a.get('date','')} | {a.get('notes','')} |\n" for a in apps) if apps else "_None yet. Add entries to applications.json (status: planned / applied / interview / rejected / offer / withdrawn)._\n"
+apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}
+def _ap(a): return allpos.get(a.get("id")) or alllabs.get(a.get("id")) or {}
+apptab=("| Status | Position / lab | Institution | Deadline | Date | Notes | Scout: next step |\n|---|---|---|---|---|---|---|\n"+"".join(
+  f"| **{a.get('status','')}** | {_ap(a).get('title') or _ap(a).get('pi') or a.get('title','')} | {_ap(a).get('institution',a.get('institution',''))} | {_ap(a).get('deadline') or a.get('deadline') or ''} | {a.get('date','')} | {a.get('notes','')} | {(a.get('scout') or {}).get('next_action','')}{' (follow up '+a['scout']['follow_up']+')' if (a.get('scout') or {}).get('follow_up') else ''} |\n" for a in apps)
+  +"\nChange a status from the website: tick it in Positions / Labs / Applications and press **Send to scout**.\n") if apps else "_None yet. On the website tick a position or lab and press **Send to scout**._\n"
 arch=J("archive.json",[]); recent=sorted(arch,key=lambda a:a.get("archived_on",""),reverse=True)[:8]
 archblk=f"{len(arch)} archived positions ([ARCHIVE.md](ARCHIVE.md)). Strong-fit calls (fit >= 7) keep their lab on the watch list.\n\n"+"".join(f"- {a.get('archived_on')}: {a['title']} ({a.get('institution','')}, fit {a.get('fit')}), {a.get('archive_reason')}{' -> lab on watch' if a.get('lab_kept') else ''}\n" for a in recent)
 past="\n".join(f"- [{f[:-3]}](digests/{f})" for f in sorted(os.listdir("digests"),reverse=True))

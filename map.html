@@ -206,7 +206,7 @@ function popup(it){
     ${it.status?`<div class="row mono" style="margin-top:3px">${esc(it.status)}</div>`:""}
     ${(it.past_calls||[]).length?`<div class="row" style="margin-top:3px"><b>Past calls:</b> ${it.past_calls.map(c=>`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> (${esc(c.deadline||"?")})`).join("; ")}</div>`:""}
     <div class="row mono">next check ${esc(it.next_check||"?")}</div>
-    <div class="pbtn">${it.page_url?`<a class="tb" href="${esc(it.page_url)}" target="_blank" rel="noopener">Lab page ↗</a>`:""}${it.openings_page&&it.openings_page!==it.page_url?`<a class="tb" href="${esc(it.openings_page)}" target="_blank" rel="noopener">Openings ↗</a>`:""}</div>`;
+    <div class="pbtn"><button class="tb" onclick="track('${esc(it.id)}')">✉ ${APPS[it.id]?"Update status":"I wrote to them"}</button>${it.page_url?`<a class="tb" href="${esc(it.page_url)}" target="_blank" rel="noopener">Lab page ↗</a>`:""}${it.openings_page&&it.openings_page!==it.page_url?`<a class="tb" href="${esc(it.openings_page)}" target="_blank" rel="noopener">Openings ↗</a>`:""}</div>`;
   }else{
     const d=st.days,when=it.deadline?`${esc(it.deadline)} · <b style="color:${CSSV(st.expired?"var(--ghost)":URG(d))}">${st.expired?"closed":d===0?"today":d+" days left"}</b>${S.v!==TODAY?" (at view date)":""}`:"not stated (rolling)";
     h+=`<h4><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>${it.lab&&it.lab!==it.institution?`<div class="row">${esc(it.lab)}</div>`:""}
@@ -214,7 +214,7 @@ function popup(it){
     <div class="row">fit <span class="fit">${it.fit}</span>/10 · chances ${esc(it.chances||"?")}${a?` · <span class="star">★ ${esc(a.status||"mine")}</span>`:""}${it.archived?" · <i>archived</i>":""}</div>
     <div class="row mono">deadline ${when}</div><div class="row mono" style="color:#666">first seen ${esc(it.first_seen||"?")} via ${esc(it.source||"?")}</div>
     <div style="margin-top:3px">${(it.topics||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
-    <div class="pbtn"><a class="tb" href="${esc(it.url)}" target="_blank" rel="noopener">Call ↗</a>${it.deadline?`<button class="tb" onclick="ics(['${esc(it.id)}'])">📅 Add to calendar</button>`:""}</div>`;
+    <div class="pbtn"><a class="tb" href="${esc(it.url)}" target="_blank" rel="noopener">Call ↗</a><button class="tb" onclick="track('${esc(it.id)}')" title="Select it and open the Send to scout dialog">✉ ${APPS[it.id]?"Update status":"I'm applying"}</button>${it.deadline?`<button class="tb" onclick="ics(['${esc(it.id)}'])">📅 Add to calendar</button>`:""}</div>`;
   }
   return h+"</div></div>";
 }
@@ -341,6 +341,7 @@ window.ics=ids=>{const list=(ids?ITEMS.filter(i=>ids.includes(i.id)):visible().f
   const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L_.map(fold).join("\r\n")],{type:"text/calendar"}));a.download=ids&&ids.length===1?ids[0]+".ics":"phd-deadlines.ics";a.click()};
 $("#b-ics").onclick=()=>ics();
 
+window.track=id=>{const k="phdscout.sel",s=new Set(JSON.parse(localStorage.getItem(k)||"[]"));s.add(id);localStorage.setItem(k,JSON.stringify([...s]));location.href="./#send"};
 /* ---------- load ---------- */
 (async()=>{
   const fix=()=>document.documentElement.style.setProperty("--top",(document.querySelector(".menubar").offsetHeight+$("#toolbar").offsetHeight)+"px");fix();addEventListener("resize",()=>{fix();drawTL()});

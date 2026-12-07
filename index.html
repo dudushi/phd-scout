@@ -101,6 +101,22 @@ iframe.g{width:100%;height:100%;border:0;filter:invert(1) hue-rotate(180deg)}
 .help code{font-family:var(--mono);background:#f3f3f3;padding:0 3px;color:var(--blue)}
 /* ---------- status ---------- */
 .empty{color:#777;padding:10px;font-style:italic}
+.pick{margin:0;cursor:pointer;vertical-align:-2px}
+.dv td.ck{text-align:center;width:24px}
+.st{display:inline-block;font:bold 10px/14px var(--ui);padding:0 4px;border-radius:2px;margin-left:4px;color:#fff;background:#7f95ad;white-space:nowrap}
+.st.applied,.st.emailed{background:#2f6db5}.st.interview{background:#8e44ad}.st.offer,.st.accepted{background:#036a07}.st.rejected,.st.withdrawn{background:#999}.st.planned{background:#c99b2c}
+#sendbtn{border-color:#c99b2c;background:linear-gradient(#fffbe9,#f6e3b5);font-weight:bold}
+#sendbtn[disabled]{opacity:.45;cursor:default;font-weight:normal}
+.dlgbg{position:fixed;inset:0;background:rgba(40,50,60,.35);z-index:50;display:flex;align-items:center;justify-content:center}
+.dlg{background:#f4f6f9;border:1px solid #6d7f94;border-radius:5px;box-shadow:0 6px 24px rgba(0,0,0,.35);width:min(720px,94vw);max-height:86vh;display:flex;flex-direction:column}
+.dlg .ttl{background:linear-gradient(#eef1f4,#cfd7e1);border-bottom:1px solid #a6b1be;padding:5px 10px;font-weight:bold;display:flex;border-radius:5px 5px 0 0}
+.dlg .ttl span{margin-left:auto;cursor:pointer;color:#666}
+.dlg .bd{padding:10px 12px;overflow:auto}
+.dlg table{width:100%;border-collapse:collapse;font-size:11.5px}.dlg td{padding:3px 4px;border-bottom:1px solid #dde2e8;vertical-align:middle}
+.dlg select,.dlg input[type=text]{font:11.5px var(--ui);height:21px;border:1px solid #9aa7b5;border-radius:2px;width:100%}
+.dlg .ft{padding:8px 12px;border-top:1px solid #c3cbd5;display:flex;gap:6px;align-items:center}
+.dlg .ft .tb{border-color:#9fb0c4;background:linear-gradient(#fff,#e3e9f1)}
+.dlg .ft .go{background:linear-gradient(#5d97d3,#2f6db5);color:#fff;border-color:#2a5f9e;font-weight:bold}
 .av{width:18px;height:18px;border-radius:3px;object-fit:contain;vertical-align:-4px;margin-right:5px;border:1px solid #d3d9e1;background:#fff}
 .av.ph{object-fit:cover;border-radius:50%}
 .ini{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:3px;vertical-align:-4px;margin-right:5px;font:bold 8px var(--ui);color:#fff;background:#7f95ad}
@@ -182,6 +198,45 @@ const pad=(s,n)=>{s=String(s??"NA");return s.length>n?s.slice(0,n-1)+"…":s.pad
 
 let D={}, S={tabs:[], cur:null, filt:{q:"",country:"",minfit:0}};
 
+/* ================= SELECTION -> "Send to scout" (GitHub issue -> Action -> applications.json) ================= */
+const REPO="dudushi/phd-scout";
+const STATUSES=[["planned","planned: I will apply"],["emailed","emailed: wrote to the PI"],["applied","applied"],["interview","interview"],["offer","offer"],["accepted","accepted"],["rejected","rejected"],["withdrawn","withdrawn"],["remove","remove from my list"]];
+let SEL=new Set(JSON.parse(localStorage.getItem("phdscout.sel")||"[]"));
+const saveSel=()=>{localStorage.setItem("phdscout.sel",JSON.stringify([...SEL]));const b=$("#sendbtn");if(b){b.disabled=!SEL.size;b.textContent=`✉ Send to scout (${SEL.size}) ▸`}};
+const appOf=id=>(D.apps||[]).find(a=>a.id===id);
+const stTag=id=>{const a=appOf(id);return a?`<span class="st ${esc(a.status)}" title="${esc(a.notes||"")}">${esc(a.status)}</span>`:""};
+const ckCol={h:'<input type="checkbox" class="pick" data-all="1" title="select all shown">',k:r=>SEL.has(r.id)?0:1,v:r=>`<input type="checkbox" class="pick" data-id="${esc(r.id)}" ${SEL.has(r.id)?"checked":""}>`,cls:"ck"};
+const sendBtn=()=>`<span class="sep"></span><button class="tb" id="sendbtn" ${SEL.size?"":"disabled"} title="Tell the scout which ones you are applying / writing to">✉ Send to scout (${SEL.size}) ▸</button>`;
+function itemOf(id){return D.byId[id]||(D.labs||[]).find(l=>l.id===id)||{id,title:id}}
+function sendDialog(){
+  const ids=[...SEL];if(!ids.length)return;
+  const def=id=>{const a=appOf(id);if(a)return a.status==="planned"?"applied":a.status;return (D.labs||[]).some(l=>l.id===id)?"emailed":"planned"};
+  const bg=document.createElement("div");bg.className="dlgbg";
+  bg.innerHTML=`<div class="dlg"><div class="ttl">Send to scout: my applications<span id="dx">✕</span></div><div class="bd">
+   <p style="margin:0 0 8px;color:#333">Choose what you did for each one. <b>Open GitHub issue</b> opens a pre-filled issue: press <i>Submit new issue</i> there.
+   A GitHub Action updates <code>applications.json</code>, redeploys the site and closes the issue. The nightly scout then acts on it.</p>
+   <table>${ids.map(id=>{const it=itemOf(id);return `<tr><td style="width:48%">${pic(it)}${esc(it.title||it.pi||id)} ${stTag(id)}<div style="color:#777;font-size:10.5px">${esc(it.institution||"")}${it.deadline?" · deadline "+esc(it.deadline):""}</div></td>
+     <td style="width:20%"><select data-id="${esc(id)}" class="dst">${STATUSES.map(([v,l])=>`<option value="${v}" ${v===def(id)?"selected":""}>${l}</option>`).join("")}</select></td>
+     <td><input type="text" class="dnt" data-id="${esc(id)}" placeholder="note (optional)"></td></tr>`}).join("")}</table></div>
+   <div class="ft"><button class="tb" id="dclr">Clear selection</button><span style="margin-left:auto"></span><button class="tb" id="dcancel">Cancel</button><button class="tb go" id="dgo">Open GitHub issue ▸</button></div></div>`;
+  document.body.appendChild(bg);const close=()=>bg.remove();
+  bg.querySelector("#dx").onclick=close;bg.querySelector("#dcancel").onclick=close;bg.onclick=e=>{if(e.target===bg)close()};
+  bg.querySelector("#dclr").onclick=()=>{SEL.clear();saveSel();close();drawSource(true)};
+  bg.querySelector("#dgo").onclick=()=>{
+    const list=ids.map(id=>({id,status:bg.querySelector(`.dst[data-id="${CSS.escape(id)}"]`).value,notes:bg.querySelector(`.dnt[data-id="${CSS.escape(id)}"]`).value.trim()}));
+    const first=itemOf(list[0].id),stats=[...new Set(list.map(x=>x.status))].join("/");
+    const title=`[apps] ${stats}: ${(first.title||first.pi||first.id).slice(0,70)}${list.length>1?` (+${list.length-1} more)`:""}`;
+    const body="Sent from the PhD scout site. Press **Submit new issue**: a GitHub Action applies it to `applications.json`.\n\n"+
+      list.map(x=>`- ${x.status}: ${itemOf(x.id).title||itemOf(x.id).pi||x.id}`).join("\n")+"\n\n```json\n"+JSON.stringify({applications:list},null,1)+"\n```\n";
+    window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,"_blank","noopener");
+    SEL.clear();saveSel();close();drawSource(true);
+    out(`<span class="ms">Sent ${list.length} to the scout via a GitHub issue (${esc(stats)}). Submit it on GitHub; the site updates about a minute later.</span>`)};
+}
+document.addEventListener("change",e=>{const c=e.target.closest(".pick");if(!c)return;
+  if(c.dataset.all){document.querySelectorAll("#sbody .pick[data-id]").forEach(x=>{x.checked=c.checked;c.checked?SEL.add(x.dataset.id):SEL.delete(x.dataset.id)})}
+  else c.checked?SEL.add(c.dataset.id):SEL.delete(c.dataset.id);saveSel()});
+document.addEventListener("click",e=>{if(e.target.closest(".pick"))e.stopPropagation();if(e.target.id==="sendbtn")sendDialog()},true);
+
 /* ================= SOURCE PANE ================= */
 const VIEWS={
  positions:{title:"positions",kind:"data"}, labs:{title:"labs",kind:"data"}, applications:{title:"applications",kind:"data"},
@@ -195,7 +250,7 @@ function drawTabs(){
 }
 $("#stabs").onclick=e=>{const x=e.target.closest("[data-x]");if(x){e.stopPropagation();closeTab(x.dataset.x);return}const t=e.target.closest("[data-t]");if(t){S.cur=t.dataset.t;drawTabs();drawSource()}};
 
-let sortSt={positions:{k:0,d:-1},labs:{k:0,d:-1},archive:{k:0,d:-1},channels:{k:3,d:-1}};
+let sortSt={positions:{k:1,d:-1},labs:{k:1,d:-1},applications:{k:null,d:1},archive:{k:0,d:-1},channels:{k:3,d:-1}};
 /* pictures: PI photo -> institution logo -> favicon -> initials (images.json) */
 function picSrcs(it){const I=D.img||{},ppl=I.people||{},inst=(I.institutions||{})[it.institution]||{};
   const names=Object.keys(ppl).filter(n=>(it.pi||it.lab||"").includes(n));
@@ -217,7 +272,7 @@ function filterBar(withCountry){
   const cs=[...new Set(D.open.map(s=>s.country))].sort();
   $("#stools").innerHTML=`<input type="search" id="fq" placeholder="Filter…" value="${esc(S.filt.q)}">`+
    (withCountry?`<select id="fc"><option value="">all countries</option>${cs.map(c=>`<option ${c===S.filt.country?"selected":""}>${esc(c)}</option>`).join("")}</select>
-   <select id="ff">${[0,5,6,7,8].map(f=>`<option value="${f}" ${f==S.filt.minfit?"selected":""}>${f?"fit >= "+f:"any fit"}</option>`).join("")}</select>`:"")+`<span class="info"></span>`;
+   <select id="ff">${[0,5,6,7,8].map(f=>`<option value="${f}" ${f==S.filt.minfit?"selected":""}>${f?"fit >= "+f:"any fit"}</option>`).join("")}</select>`:"")+sendBtn()+`<span class="info"></span>`;
   const upd=()=>{S.filt.q=$("#fq").value;if(withCountry){S.filt.country=$("#fc").value;S.filt.minfit=+$("#ff").value}const p=$("#fq").selectionStart;drawSource(true);const q=$("#fq");q.focus();q.setSelectionRange(p,p)};
   $("#fq").oninput=upd; if(withCountry){$("#fc").onchange=upd;$("#ff").onchange=upd}
 }
@@ -226,23 +281,23 @@ function drawSource(keepTools){
   const id=S.cur; if(!id){$("#stools").innerHTML="";$("#sbody").innerHTML='<div class="empty">No documents open. Click an object in the Workspace.</div>';return}
   if(id==="positions"){ if(!keepTools)filterBar(true);
     const r=D.open.filter(s=>(!S.filt.country||s.country===S.filt.country)&&(s.fit||0)>=S.filt.minfit&&match(s,S.filt.q));
-    dataView(id,[{h:"fit",k:s=>s.fit,v:s=>fit(s.fit),desc:1},{h:"chances",k:s=>({High:3,Medium:2,Low:1})[s.chances],v:s=>`<span class="${s.chances}">${esc(s.chances)}</span>`,desc:1},
-      {h:"title",k:s=>s.title,v:s=>pic(s)+lnk(s.url,s.title)+(s.first_seen===D.site.updated?' <span class="tag new">new</span>':""),cls:"w"},
+    dataView(id,[ckCol,{h:"fit",k:s=>s.fit,v:s=>fit(s.fit),desc:1},{h:"chances",k:s=>({High:3,Medium:2,Low:1})[s.chances],v:s=>`<span class="${s.chances}">${esc(s.chances)}</span>`,desc:1},
+      {h:"title",k:s=>s.title,v:s=>pic(s)+lnk(s.url,s.title)+stTag(s.id)+(s.first_seen===D.site.updated?' <span class="tag new">new</span>':""),cls:"w"},
       {h:"lab",k:s=>s.lab,v:s=>esc(s.lab)},{h:"city",k:s=>s.city,v:s=>esc(s.city)},{h:"country",k:s=>s.country,v:s=>esc(s.country)},
       {h:"deadline",k:s=>s.deadline||"9999",v:s=>dd(s.deadline)},{h:"topics",k:s=>(s.topics||[]).join(),v:s=>(s.topics||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join(""),cls:"tp"},
-      {h:"source",k:s=>s.source,v:s=>`<span style="font-size:11px">${esc(s.source)}</span>`},{h:"first_seen",k:s=>s.first_seen,v:s=>`<span class="dd">${esc(s.first_seen)}</span>`,desc:1}],r,`${r.length} obs. of 10 variables (${D.open.length} open)`);
+      {h:"source",k:s=>s.source,v:s=>`<span style="font-size:11px">${esc(s.source)}</span>`},{h:"first_seen",k:s=>s.first_seen,v:s=>`<span class="dd">${esc(s.first_seen)}</span>`,desc:1}],r,`${r.length} obs. of 10 variables (${D.open.length} open) · tick the ones you apply to`);
     return}
   if(id==="labs"){ if(!keepTools)filterBar(false);
     const r=D.labs.filter(l=>match(l,S.filt.q));
-    dataView(id,[{h:"fit",k:l=>l.fit,v:l=>fit(l.fit),desc:1},{h:"track",k:l=>l.track,v:l=>`<span class="tag">${l.track}</span>`+(l.lifecycle&&l.lifecycle!=="active"?`<span class="tag ${l.lifecycle==="watch"?"watch":""}">${l.lifecycle}</span>`:"")},
-      {h:"pi",k:l=>l.pi,v:l=>pic(l)+lnk(l.page_url,l.pi)},{h:"institution",k:l=>l.institution,v:l=>esc(l.institution)},{h:"city",k:l=>l.city,v:l=>esc(l.city)},
+    dataView(id,[ckCol,{h:"fit",k:l=>l.fit,v:l=>fit(l.fit),desc:1},{h:"track",k:l=>l.track,v:l=>`<span class="tag">${l.track}</span>`+(l.lifecycle&&l.lifecycle!=="active"?`<span class="tag ${l.lifecycle==="watch"?"watch":""}">${l.lifecycle}</span>`:"")},
+      {h:"pi",k:l=>l.pi,v:l=>pic(l)+lnk(l.page_url,l.pi)+stTag(l.id)},{h:"institution",k:l=>l.institution,v:l=>esc(l.institution)},{h:"city",k:l=>l.city,v:l=>esc(l.city)},
       {h:"why",k:l=>l.why,v:l=>esc(l.why),cls:"ww"},{h:"recruiting",k:l=>l.status,v:l=>(l.past_calls||[]).map(c=>`<div>past: ${lnk(c.url,c.title)} (${esc(c.deadline)})</div>`).join("")+esc(l.status)+(l.openings_page?` ${lnk(l.openings_page,"[openings]")}`:""),cls:"ww"},
       {h:"hook",k:l=>l.hook,v:l=>esc(l.hook),cls:"ww"},{h:"next_check",k:l=>l.next_check,v:l=>`<span class="dd">${esc(l.next_check||"")}</span>`}],r);
     return}
-  if(id==="applications"){ $("#stools").innerHTML='<span style="color:#555">applications.json: edit it in the repo (status: planned / applied / interview / rejected / offer / withdrawn)</span><span class="info"></span>';
-    dataView(id,[{h:"status",k:a=>a.status,v:a=>`<b>${esc(a.status)}</b>`},{h:"position",k:a=>a.p.title,v:a=>lnk(a.p.url,a.p.title||a.title||a.id),cls:"w"},
+  if(id==="applications"){ $("#stools").innerHTML='<span style="color:#555">Tick rows and press Send to scout to change a status (also from the positions / labs tables)</span>'+sendBtn()+'<span class="info"></span>';
+    dataView(id,[ckCol,{h:"status",k:a=>a.status,v:a=>`<span class="st ${esc(a.status)}">${esc(a.status)}</span>`},{h:"position / lab",k:a=>a.p.title||a.p.pi,v:a=>pic({...a.p,...a})+lnk(a.p.url||a.p.page_url,a.p.title||a.p.pi||a.title||a.id),cls:"w"},
       {h:"institution",k:a=>a.p.institution,v:a=>esc(a.p.institution||a.institution||"")},{h:"deadline",k:a=>a.p.deadline||"9999",v:a=>dd(a.p.deadline||a.deadline)},
-      {h:"date",k:a=>a.date,v:a=>`<span class="dd">${esc(a.date||"")}</span>`},{h:"notes",k:a=>a.notes,v:a=>esc(a.notes||""),cls:"ww"}],D.apps.map(a=>({...a,p:D.byId[a.id]||{}})));
+      {h:"date",k:a=>a.date,v:a=>`<span class="dd">${esc(a.date||"")}</span>`},{h:"notes",k:a=>a.notes,v:a=>esc(a.notes||""),cls:"ww"},{h:"scout: next step",k:a=>(a.scout||{}).next_action,v:a=>esc((a.scout||{}).next_action||"")+((a.scout||{}).follow_up?` <span class="dd">(follow up ${esc(a.scout.follow_up)})</span>`:""),cls:"ww"}],D.apps.map(a=>({...a,p:D.byId[a.id]||(D.labs||[]).find(l=>l.id===a.id)||{}})));
     return}
   if(id==="archive"){ if(!keepTools)filterBar(false);
     dataView(id,[{h:"archived_on",k:a=>a.archived_on,v:a=>`<span class="dd">${esc(a.archived_on)}</span>`,desc:1},{h:"fit",k:a=>a.fit,v:a=>fit(a.fit),desc:1},{h:"title",k:a=>a.title,v:a=>lnk(a.url,a.title),cls:"w"},
@@ -314,7 +369,7 @@ $("#ptabs").onclick=e=>{const t=e.target.closest("[data-p]");if(t)showP(t.datase
 function drawFiles(){
   const F=[["dir","digests/","History tab",null],["dir","figures/","Plots tab",null],["dir","graph/","Graph tab",null],
     ["f","README.md","nightly README","README.md"],["f","TRACKER.md","open positions table","TRACKER.md"],["f","LABS.md","labs and professors","LABS.md"],["f","ARCHIVE.md","archived positions","ARCHIVE.md"],
-    ["f","profile.md","your profile (edit to change scoring)","profile.md"],["f","applications.json","your applications (edit by hand)","applications.json"],
+    ["f","profile.md","your profile (edit to change scoring)","profile.md"],["f","applications.json","your applications (set from the site: Send to scout)","applications.json"],
     ["f","seen.json","positions data","seen.json"],["f","labs.json","labs data","labs.json"],["f","dashboard.html","offline copy of this page","dashboard.html"],["f","build.py","generator","build.py"],["f","lifecycle.py","archive + watch rules","lifecycle.py"]];
   const gh="https://github.com/dudushi/phd-scout/blob/main/";
   $("#p-files").innerHTML=`<table class="ws files"><tr class="grp"><td></td><td>Name</td><td>Description</td></tr>`+F.map(([k,n,d,u])=>`<tr><td><span class="fico ${k==="dir"?"dir":""}"></span></td><td style="font-family:var(--ui)">${u?lnk(gh+u,n):`<b>${n}</b>`}</td><td style="color:#555">${d}</td></tr>`).join("")+"</table>";
@@ -395,6 +450,8 @@ $("#darkbtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkbtn .l
   drawWS();drawFiles();drawPkgs();drawHelp();initConsole();
   S.tabs=["positions","labs"];if(site.digests[0])S.tabs.push("digest:"+site.digests[0]);S.cur="positions";drawTabs();drawSource();
   showP("plots");
+  const fromMap=()=>{if(location.hash!=="#send")return;history.replaceState(null,"",location.pathname);SEL=new Set(JSON.parse(localStorage.getItem("phdscout.sel")||"[]"));saveSel();drawSource(true);if(SEL.size)sendDialog()};
+  fromMap();addEventListener("hashchange",fromMap);
 })();
 </script>
 </body>
