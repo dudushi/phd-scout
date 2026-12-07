@@ -1,0 +1,306 @@
+{
+ "mcml-phd-matchmaking-2027": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "uva-evelyn-2-phds-ai-for-science": {
+  "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "uva-phd-bayesian-statistics-deep-learning": {
+  "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-phd-probabilistic-ml-fluid-mechanics": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-phd-scalable-ml": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-licentiate-ai-multisensor-railway": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-licentiate-ai-spatial-planning": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-licentiate-compound-climate-risks": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "ellis-tampere-multimodal-phd": {
+  "hub": "Helsinki",
+  "km": 161,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "supsi-idsia-phd-causal-multi-agent": {
+  "hub": "Milan",
+  "km": 63,
+  "where": "near",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "dfki-nexbite-3-phds-heilbronn": {
+  "hub": "Zurich",
+  "km": 202,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "polimi-phd-online-learning-game-theory": {
+  "hub": "Milan",
+  "km": 0,
+  "where": "in",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-phd-probabilistic-ml-trapp": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-phd-ml-lindeberg-covariant-networks": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "aarhus-phd-distributional-regression-env-risk": {
+  "hub": "Copenhagen",
+  "km": 31,
+  "where": "near",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "ucd-phd-peatland-insar": {
+  "hub": "Dublin",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "sap-cifre-phd-agentic-kg": {
+  "hub": "Turin",
+  "km": 169,
+  "where": "far",
+  "tier": 0,
+  "industrial": true,
+  "pref": true
+ },
+ "inria-stars-phd-plant-insect-foundation": {
+  "hub": "Turin",
+  "km": 169,
+  "where": "far",
+  "tier": 0,
+  "industrial": false,
+  "pref": false
+ },
+ "ethz-phd-statistical-network-modeling-stadtfeld": {
+  "hub": "Zurich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "ethz-phd-ml-medical-data-science-vogt": {
+  "hub": "Zurich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "aarhus-phd-hydrothermal-drought-rs": {
+  "hub": "Copenhagen",
+  "km": 157,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "aau-phd-forest-drought-gnss-r-frond": {
+  "hub": "Copenhagen",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "uva-amlab-symmetries-deep-learning": {
+  "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "zhu-xiaoxiang": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kanoulas-evangelos": {
+  "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "trapp-martin": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "nascetti-andrea": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "bagheri-shervin": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "reimers-reichstein-jena": {
+  "hub": "Berlin",
+  "km": 217,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "lindeberg-tony": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "carvalho-pedro": {
+  "hub": "Copenhagen",
+  "km": 31,
+  "where": "near",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "hrysiewicz-alexis": {
+  "hub": "Dublin",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "bremond-francois": {
+  "hub": "Turin",
+  "km": 169,
+  "where": "far",
+  "tier": 0,
+  "industrial": false,
+  "pref": false
+ },
+ "stadtfeld-christoph": {
+  "hub": "Zurich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "vogt-julia": {
+  "hub": "Zurich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "mohammadi-reza-uva": {
+  "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "asgarimehr-forootan-aau": {
+  "hub": "Copenhagen",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "kriege-nils-univie": {
+  "hub": "Vienna",
+  "km": 0,
+  "where": "in",
+  "tier": 3,
+  "industrial": false,
+  "pref": true
+ }
+}

@@ -66,6 +66,7 @@ table.dv{border-collapse:collapse;font:11.5px var(--ui);min-width:100%}
 .soon{color:var(--err);font-weight:bold}
 .tag{display:inline-block;white-space:nowrap;border:1px solid #b7c3d1;background:#eef2f7;border-radius:2px;padding:0 4px;margin:1px 2px 1px 0;font-size:10.5px;color:#333}
 .tag.watch{background:#fff4d6;border-color:#e0b84c} .tag.new{background:#dff3df;border-color:#76b776}
+.tag.hub{background:#e3f0ff;border-color:#7fa5cf} .tag.ind{background:#f3e6ff;border-color:#a77fcf} .tag.far{background:none;border-color:#ddd;color:#888}
 /* ---------- source text ---------- */
 .code{display:flex;font:12px/1.5 var(--mono);min-height:100%}
 .gut{background:#f0f0f0;color:#999;text-align:right;padding:4px 6px 4px 10px;border-right:1px solid #ddd;user-select:none;white-space:pre}
@@ -198,7 +199,7 @@ const fit=f=>`<span class="fit f${f}">${f??"NA"}</span>`;
 const dd=d=>{const n=daysTo(d);return d?`<span class="dd ${n!=null&&n<=14?"soon":""}">${d}</span> <span class="dd" style="color:#777">(${n<0?"closed":n+"d"})</span>`:'<span class="dd" style="color:#999">NA</span>'};
 const pad=(s,n)=>{s=String(s??"NA");return s.length>n?s.slice(0,n-1)+"…":s.padEnd(n)};
 
-let D={}, S={tabs:[], cur:null, filt:{q:"",country:"",minfit:0}};
+let D={}, S={tabs:[], cur:null, filt:{q:"",country:"",minfit:0,place:""}};
 
 /* ================= SELECTION -> "Send to scout" (GitHub issue -> Action -> applications.json) ================= */
 const REPO="dudushi/phd-scout";
@@ -209,6 +210,9 @@ const appOf=id=>(D.apps||[]).find(a=>a.id===id);
 const stTag=id=>{const a=appOf(id);return a?`<span class="st ${esc(a.status)}" title="${esc(a.notes||"")}">${esc(a.status)}</span>`:""};
 const ckCol={h:'<input type="checkbox" class="pick" data-all="1" title="select all shown">',k:r=>SEL.has(r.id)?0:1,v:r=>`<input type="checkbox" class="pick" data-id="${esc(r.id)}" ${SEL.has(r.id)?"checked":""}>`,cls:"ck"};
 const sendBtn=()=>`<span class="sep"></span><button class="tb" id="sendbtn" ${SEL.size?"":"disabled"} title="Tell the scout which ones you are applying / writing to">✉ Send to scout (${SEL.size}) ▸</button>`;
+const PF=id=>(D.pref||{})[id];
+const whereTag=x=>{const p=PF(x.id);if(!p)return"";const w=p.where==="in"?`<span class="tag hub" title="in ${esc(p.hub)} (tier ${p.tier}${p.tier===0?": best option":""})">${p.tier===0?"★ ":""}🏙 ${esc(p.hub)}</span>`:p.where==="near"?`<span class="tag hub" title="about ${p.km} km from ${esc(p.hub)} (tier ${p.tier})">${p.tier===0?"★ ":""}🏙 ~${p.km} km ${esc(p.hub)}</span>`:p.where==="far"?`<span class="tag far" title="nearest hub: ${esc(p.hub)}">${p.km} km to ${esc(p.hub)}</span>`:"";return w+(p.industrial?'<span class="tag ind" title="industrial PhD (company-funded / CIFRE)">🏭 industrial</span>':"")};
+const placeOk=x=>{const f=S.filt.place,p=PF(x.id)||{};return !f||(f==="hub"?["in","near"].includes(p.where):f==="ind"?p.industrial:f==="pref"?p.pref:true)};
 function itemOf(id){return D.byId[id]||(D.labs||[]).find(l=>l.id===id)||{id,title:id}}
 function sendDialog(){
   const ids=[...SEL];if(!ids.length)return;
@@ -274,25 +278,27 @@ function filterBar(withCountry){
   const cs=[...new Set(D.open.map(s=>s.country))].sort();
   $("#stools").innerHTML=`<input type="search" id="fq" placeholder="Filter…" value="${esc(S.filt.q)}">`+
    (withCountry?`<select id="fc"><option value="">all countries</option>${cs.map(c=>`<option ${c===S.filt.country?"selected":""}>${esc(c)}</option>`).join("")}</select>
-   <select id="ff">${[0,5,6,7,8].map(f=>`<option value="${f}" ${f==S.filt.minfit?"selected":""}>${f?"fit >= "+f:"any fit"}</option>`).join("")}</select>`:"")+sendBtn()+`<span class="info"></span>`;
-  const upd=()=>{S.filt.q=$("#fq").value;if(withCountry){S.filt.country=$("#fc").value;S.filt.minfit=+$("#ff").value}const p=$("#fq").selectionStart;drawSource(true);const q=$("#fq");q.focus();q.setSelectionRange(p,p)};
-  $("#fq").oninput=upd; if(withCountry){$("#fc").onchange=upd;$("#ff").onchange=upd}
+   <select id="ff">${[0,5,6,7,8].map(f=>`<option value="${f}" ${f==S.filt.minfit?"selected":""}>${f?"fit >= "+f:"any fit"}</option>`).join("")}</select>`:"")+
+   `<select id="fp" title="city hub / industrial preference (only filters the view)">${[["","all places"],["pref","🏙 hub or 🏭 ind."],["hub","🏙 hub only"],["ind","🏭 industrial"]].map(([v,l])=>`<option value="${v}" ${v===S.filt.place?"selected":""}>${l}</option>`).join("")}</select>`+sendBtn()+`<span class="info"></span>`;
+  const upd=()=>{S.filt.q=$("#fq").value;if(withCountry){S.filt.country=$("#fc").value;S.filt.minfit=+$("#ff").value}S.filt.place=$("#fp").value;const p=$("#fq").selectionStart;drawSource(true);const q=$("#fq");q.focus();q.setSelectionRange(p,p)};
+  $("#fq").oninput=upd; if(withCountry){$("#fc").onchange=upd;$("#ff").onchange=upd}$("#fp").onchange=upd;
 }
 const match=(o,q)=>!q||JSON.stringify(o).toLowerCase().includes(q.toLowerCase());
 function drawSource(keepTools){
   const id=S.cur; if(!id){$("#stools").innerHTML="";$("#sbody").innerHTML='<div class="empty">No documents open. Click an object in the Workspace.</div>';return}
   if(id==="positions"){ if(!keepTools)filterBar(true);
-    const r=D.open.filter(s=>(!S.filt.country||s.country===S.filt.country)&&(s.fit||0)>=S.filt.minfit&&match(s,S.filt.q));
+    const r=D.open.filter(s=>(!S.filt.country||s.country===S.filt.country)&&(s.fit||0)>=S.filt.minfit&&placeOk(s)&&match(s,S.filt.q));
     dataView(id,[ckCol,{h:"fit",k:s=>s.fit,v:s=>fit(s.fit),desc:1},{h:"chances",k:s=>({High:3,Medium:2,Low:1})[s.chances],v:s=>`<span class="${s.chances}">${esc(s.chances)}</span>`,desc:1},
       {h:"title",k:s=>s.title,v:s=>pic(s)+lnk(s.url,s.title)+stTag(s.id)+(s.first_seen===D.site.updated?' <span class="tag new">new</span>':""),cls:"w"},
       {h:"lab",k:s=>s.lab,v:s=>esc(s.lab)},{h:"city",k:s=>s.city,v:s=>esc(s.city)},{h:"country",k:s=>s.country,v:s=>esc(s.country)},
+      {h:"where / type",k:s=>{const p=PF(s.id)||{},h=["in","near"].includes(p.where);return (p.pref?0:1)*1e6+(h?p.tier:9)*1e4+(p.km??9999)},v:whereTag},
       {h:"deadline",k:s=>s.deadline||"9999",v:s=>dd(s.deadline)},{h:"topics",k:s=>(s.topics||[]).join(),v:s=>(s.topics||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join(""),cls:"tp"},
-      {h:"source",k:s=>s.source,v:s=>`<span style="font-size:11px">${esc(s.source)}</span>`},{h:"first_seen",k:s=>s.first_seen,v:s=>`<span class="dd">${esc(s.first_seen)}</span>`,desc:1}],r,`${r.length} obs. of 10 variables (${D.open.length} open) · tick the ones you apply to`);
+      {h:"source",k:s=>s.source,v:s=>`<span style="font-size:11px">${esc(s.source)}</span>`},{h:"first_seen",k:s=>s.first_seen,v:s=>`<span class="dd">${esc(s.first_seen)}</span>`,desc:1}],r,`${r.length} obs. of 11 variables (${D.open.length} open, ${D.open.filter(s=>(PF(s.id)||{}).pref).length} hub/industrial) · tick the ones you apply to`);
     return}
   if(id==="labs"){ if(!keepTools)filterBar(false);
-    const r=D.labs.filter(l=>match(l,S.filt.q));
+    const r=D.labs.filter(l=>placeOk(l)&&match(l,S.filt.q));
     dataView(id,[ckCol,{h:"fit",k:l=>l.fit,v:l=>fit(l.fit),desc:1},{h:"track",k:l=>l.track,v:l=>`<span class="tag">${l.track}</span>`+(l.lifecycle&&l.lifecycle!=="active"?`<span class="tag ${l.lifecycle==="watch"?"watch":""}">${l.lifecycle}</span>`:"")},
-      {h:"pi",k:l=>l.pi,v:l=>pic(l)+lnk(l.page_url,l.pi)+stTag(l.id)},{h:"institution",k:l=>l.institution,v:l=>esc(l.institution)},{h:"city",k:l=>l.city,v:l=>esc(l.city)},
+      {h:"pi",k:l=>l.pi,v:l=>pic(l)+lnk(l.page_url,l.pi)+stTag(l.id)},{h:"institution",k:l=>l.institution,v:l=>esc(l.institution)},{h:"city",k:l=>l.city,v:l=>esc(l.city)},{h:"where",k:l=>{const p=PF(l.id)||{},h=["in","near"].includes(p.where);return (p.pref?0:1)*1e6+(h?p.tier:9)*1e4+(p.km??9999)},v:whereTag},
       {h:"why",k:l=>l.why,v:l=>esc(l.why),cls:"ww"},{h:"recruiting",k:l=>l.status,v:l=>(l.past_calls||[]).map(c=>`<div>past: ${lnk(c.url,c.title)} (${esc(c.deadline)})</div>`).join("")+esc(l.status)+(l.openings_page?` ${lnk(l.openings_page,"[openings]")}`:""),cls:"ww"},
       {h:"hook",k:l=>l.hook,v:l=>esc(l.hook),cls:"ww"},{h:"next_check",k:l=>l.next_check,v:l=>`<span class="dd">${esc(l.next_check||"")}</span>`}],r);
     return}
@@ -377,7 +383,7 @@ function monthTicks(t0,t1,xs,y,T){let o="";const span=(t1-t0)/DAY,tk=(t,l)=>{con
   for(;+d<=t1;d.setMonth(d.getMonth()+step))tk(+d,d.toLocaleDateString("en-GB",{month:"short"})+(d.getMonth()===0?" "+d.getFullYear():""));return o}
 const svgOpen=(W,H,T)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Lucida Grande,Segoe UI,Tahoma,sans-serif" style="display:block;background:${T.bg}"><rect width="${W}" height="${H}" fill="${T.bg}"/>`;
 const itemTip=(it,extra="")=>{const a=appOf(it.id);return `<div style="display:flex;gap:7px">${pic(it)}<div><b>${esc(it.title||it.pi)}</b><div style="color:#666">${esc(it.institution||"")}${it.city?" · "+esc(it.city):""}</div>
-  ${it.deadline?`<div>deadline <b>${esc(it.deadline)}</b> (${daysTo(it.deadline)}d)</div>`:""}<div>fit <b>${it.fit}</b>${it.chances?" · chances "+esc(it.chances):""}${it.track?" · Track "+esc(it.track):""}</div>${a?`<div>my status: ${stTag(it.id)}</div>`:""}${extra}<div style="color:#888;font-size:10.5px;margin-top:2px">click: open link</div></div></div>`};
+  ${it.deadline?`<div>deadline <b>${esc(it.deadline)}</b> (${daysTo(it.deadline)}d)</div>`:""}<div>fit <b>${it.fit}</b>${it.chances?" · chances "+esc(it.chances):""}${it.track?" · Track "+esc(it.track):""}</div>${a?`<div>my status: ${stTag(it.id)}</div>`:""}<div>${whereTag(it)}</div>${extra}<div style="color:#888;font-size:10.5px;margin-top:2px">click: open link</div></div></div>`};
 
 const CHARTS={
 deadlines(W,H,T){
@@ -556,12 +562,12 @@ $("#darkbtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkbtn .l
 
 /* ================= LOAD ================= */
 (async()=>{
-  const [seen,labs,arch,apps,src,site,metrics,img]=await Promise.all([get("seen.json",[]),get("labs.json",[]),get("archive.json",[]),
-    get("applications.json",[]),get("sources.json",[]),get("site.json",{}),get("graph/metrics.csv",""),get("images.json",{})]);
+  const [seen,labs,arch,apps,src,site,metrics,img,pref]=await Promise.all([get("seen.json",[]),get("labs.json",[]),get("archive.json",[]),
+    get("applications.json",[]),get("sources.json",[]),get("site.json",{}),get("graph/metrics.csv",""),get("images.json",{}),get("prefs.json",{})]);
   site.digests=site.digests||[];
   let M=[];if(metrics){const [h,...rs]=metrics.trim().split("\n");const H=h.split(",");
     M=rs.map(r=>{const v=r.split(",");return Object.fromEntries(H.map((k,i)=>[k,v[i]===""||isNaN(+v[i])?v[i]:+v[i]]))}).filter(m=>m.type!=="kevin"&&m.type!=="topic")}
-  D={seen,labs,arch,apps,src,site,metrics:M,img,open:seen.filter(s=>{const n=daysTo(s.deadline);return n==null||n>=0}),byId:Object.fromEntries([...arch,...seen].map(x=>[x.id,x]))};
+  D={seen,labs,arch,apps,src,site,metrics:M,img,pref,open:seen.filter(s=>{const n=daysTo(s.deadline);return n==null||n>=0}),byId:Object.fromEntries([...arch,...seen].map(x=>[x.id,x]))};
   $("#tbinfo").textContent=`last run ${site.updated||"?"}`;
   drawWS();drawFiles();drawPkgs();drawHelp();initConsole();
   S.tabs=["positions","labs"];if(site.digests[0])S.tabs.push("digest:"+site.digests[0]);S.cur="positions";drawTabs();drawSource();

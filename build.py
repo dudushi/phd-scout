@@ -76,12 +76,18 @@ W("sources.json",src)
 open_pos=[s for s in seen if not s["deadline"] or D(s["deadline"])>=TODAY]
 open_pos.sort(key=lambda s:(-s["fit"],s["deadline"] or "9999"))
 def dl(s): return s["deadline"] or "not stated"
+# Kevin's place/type preference (hubs.json): ordering and highlighting only, never changes fit, never hides a position.
+import sys; sys.path.insert(0,os.path.join(R,"tools")); import prefs as _pf
+PREF=_pf.compute(seen+J("archive.json",[])+labs,J("geo.json",{"cities":{}}),J("hubs.json",{"hubs":{},"in_km":25,"near_km":70}))
+json.dump(PREF,open("prefs.json","w"),indent=1,ensure_ascii=False)
+def where(x): return _pf.label(PREF.get(x["id"]))
+preferred=[s for s in open_pos if PREF.get(s["id"],{}).get("pref")]
 def days(s): return (D(s["deadline"])-TODAY).days if s["deadline"] else None
 closing=[s for s in open_pos if s["deadline"] and days(s)<=14]; closing.sort(key=lambda s:s["deadline"])
 def link(s): return f"[link]({s['url']})"
 def ptable(rows):
-    o="| Fit | Chances | Title | Lab / PI | City | Country | Deadline | Source | Link |\n|---|---|---|---|---|---|---|---|---|\n"
-    for s in rows: o+=f"| {s['fit']} | {s['chances']} | {s['title']} | {s['lab']} | {s.get('city','')} | {s['country']} | {dl(s)} | {s['source']} | {link(s)} |\n"
+    o="| Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |\n|---|---|---|---|---|---|---|---|---|---|\n"
+    for s in rows: o+=f"| {s['fit']} | {s['chances']} | {s['title']} | {s['lab']} | {s.get('city','')} | {s['country']} | {where(s)} | {dl(s)} | {s['source']} | {link(s)} |\n"
     return o
 live=[l for l in labs if l.get("lifecycle")!="dormant"]; dormant=[l for l in labs if l.get("lifecycle")=="dormant"]
 labsA=sorted([l for l in live if l["track"]=="A"],key=lambda l:-l["fit"]); labsB=sorted([l for l in live if l["track"]=="B"],key=lambda l:-l["fit"])
@@ -261,7 +267,11 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""
 ## My applications
 {apptab}
-## Open positions
+## Preferred: in or near a city hub, or industrial ({len(preferred)} of {len(open_pos)})
+Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; every fit is still listed below.
+
+{ptable(preferred)}
+## All open positions (every fit)
 {ptable(open_pos)}
 ## Top 10 to email this month
 {top10}
@@ -301,7 +311,7 @@ if geo_missing or img_missing: print("MAP: missing coordinates",geo_missing,"mis
 W("site.json",dict(updated=TS,geo_missing=geo_missing,img_missing=img_missing,pi_photo_missing=pi_missing,status=re.sub(r"\*\*","",[x for x in rd.split("\n") if x.startswith("**Last run")][0]) if "**Last run" in rd else f"Last run {TS}",
   digests=sorted(os.listdir("digests"),key=lambda f:(f[:10],int((re.findall(r"run(\d+)",f) or ["1"])[0])),reverse=True),insights=ins))
 # dashboard.html = index.html with every data file inlined: one file that works offline. The live site is GitHub Pages (index.html, map.html).
-_emb={f:open(f,encoding="utf-8").read() for f in ["seen.json","labs.json","archive.json","applications.json","sources.json","site.json","images.json","graph/metrics.csv","graph/graph.html"]+[f"digests/{x}" for x in os.listdir("digests")] if os.path.exists(f)}
+_emb={f:open(f,encoding="utf-8").read() for f in ["seen.json","labs.json","archive.json","applications.json","sources.json","site.json","images.json","hubs.json","prefs.json","graph/metrics.csv","graph/graph.html"]+[f"digests/{x}" for x in os.listdir("digests")] if os.path.exists(f)}
 _js="<script>window.EMBED="+json.dumps(_emb,ensure_ascii=False).replace("</","<\\/")+";</script>"
 open("dashboard.html","w",encoding="utf-8").write(open("index.html",encoding="utf-8").read().replace("<!--EMBED-->",_js,1))
 print("built",len(open_pos),len(labs))

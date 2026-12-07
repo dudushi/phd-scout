@@ -84,6 +84,7 @@ a{color:#0645ad}
   #mappane{height:62vh;margin-bottom:5px} #tlpane{height:170px;margin-bottom:5px} #side{height:60vh}
   .toolbar .lbl{display:none}
 }
+.hublbl span{position:absolute;font:10.5px var(--ui,sans-serif);color:#2f5f95;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff;pointer-events:none;transform:translate(-50%,-150%)}
 </style>
 </head>
 <body>
@@ -106,6 +107,8 @@ a{color:#0645ad}
   <label><input type="checkbox" id="k-lab" checked>labs</label>
   <label title="Positions whose deadline is before the view date, shown grey"><input type="checkbox" id="k-exp">expired</label>
   <label title="Only my applications"><input type="checkbox" id="k-app"><span class="star">★</span>mine</label>
+  <label title="Only places in or near a big city hub (hubs.json), or industrial PhDs"><input type="checkbox" id="k-pref">🏙/🏭 only</label>
+  <label title="Show the city hubs and their ~1 h commute ring"><input type="checkbox" id="k-hubs" checked>hubs</label>
   <input type="search" id="q" placeholder="search…" style="width:120px">
   <span class="sep"></span>
   <button class="tb" id="b-fit" title="Zoom to everything shown">⤢ <span class="lbl">Fit</span></button>
@@ -127,7 +130,7 @@ a{color:#0645ad}
     <div class="body" id="list"></div>
     <div class="legend">
       days left: <i style="background:var(--u3)"></i>≤3 <i style="background:var(--u7)"></i>≤7 <i style="background:var(--u14)"></i>≤14 <i style="background:var(--u30)"></i>≤30 <i style="background:var(--u99)"></i>&gt;30 <i style="background:#fff;border:2px dashed var(--roll)"></i>rolling<br>
-      <i class="sq" style="background:var(--lab)"></i>lab <i class="sq" style="background:var(--lab);box-shadow:0 0 0 2px #e0b84c"></i>watch lab <i style="background:var(--ghost)"></i>expired · size = fit · <span class="star">★</span> my application
+      <i class="sq" style="background:var(--lab)"></i>lab <i class="sq" style="background:var(--lab);box-shadow:0 0 0 2px #e0b84c"></i>watch lab <i style="background:var(--ghost)"></i>expired · size = fit · <span class="star">★</span> my application · 🏙 dashed ring ≈ 1 h from a city hub
     </div>
   </div>
 </div>
@@ -147,8 +150,8 @@ const URG=d=>d==null?"var(--roll)":d<=3?"var(--u3)":d<=7?"var(--u7)":d<=14?"var(
 const CSSV=v=>v.startsWith("var(")?getComputedStyle(document.documentElement).getPropertyValue(v.slice(4,-1)).trim():v;
 const km=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return Math.round(2*R*Math.asin(Math.sqrt(x)))};
 
-let S={v:TODAY,minfit:0,pos:true,lab:true,exp:false,mine:false,q:"",home:null,sel:null};
-let ITEMS=[],GEO={},IMG={institutions:{},people:{}},APPS={},MISSING=[],map,LAYER,HOMEMK,playT=null,T0,T1;
+let S={v:TODAY,minfit:0,pos:true,lab:true,exp:false,mine:false,pref:false,hubs:true,q:"",home:null,sel:null};
+let PREF={},HUBS=null,HUBL=null,ITEMS=[],GEO={},IMG={institutions:{},people:{}},APPS={},MISSING=[],map,LAYER,HOMEMK,playT=null,T0,T1;
 
 /* ---------- pictures: photo -> logo -> favicon -> initials ---------- */
 function picSrcs(it){
@@ -180,6 +183,7 @@ function passes(it){
   if(it.kind==="pos"&&!S.pos)return false;
   if((it.fit||0)<S.minfit)return false;
   if(S.mine&&!APPS[it.id])return false;
+  if(S.pref&&!(PREF[it.id]||{}).pref)return false;
   if(S.q){const q=S.q.toLowerCase();if(![it.title,it.lab,it.pi,it.institution,it.city,it.country,(it.topics||[]).join(" ")].join(" ").toLowerCase().includes(q))return false}
   return true;
 }
@@ -200,7 +204,7 @@ function popup(it){
   const st=stateAt(it,S.v),a=APPS[it.id],hd=S.home&&it.ll?` · <b>${km(S.home,it.ll).toLocaleString()} km</b> from home`:"";
   let h=`<div class="pp">${pic(it,true)}<div style="flex:1;min-width:0">`;
   if(it.kind==="lab"){
-    h+=`<h4>${esc(it.pi)}</h4><div class="row">${esc(it.lab||"")}</div><div class="row">${esc(it.institution)} · ${esc(it.city)}, ${esc(it.country)}${hd}</div>
+    h+=`<h4>${esc(it.pi)}</h4><div class="row">${esc(it.lab||"")}</div><div class="row">${esc(it.institution)} · ${esc(it.city)}, ${esc(it.country)}${hd}</div>${(()=>{const p=PREF[it.id];if(!p)return"";const w=p.where==="in"?`🏙 in ${esc(p.hub)}`:p.where==="near"?`🏙 ~${p.km} km from ${esc(p.hub)}`:p.where==="far"?`${p.km} km to the nearest hub (${esc(p.hub)})`:"";return `<div class="row">${w}${p.industrial?" · 🏭 industrial PhD":""}</div>`})()}
     <div class="row">fit <span class="fit">${it.fit}</span>/10 · track ${esc(it.track||"")} · <span class="tag${it.lifecycle==="watch"?"":""}" style="${it.lifecycle==="watch"?"background:#fff4d6;border-color:#e0b84c":""}">${esc(it.lifecycle||"active")}</span></div>
     ${it.why?`<div class="row" style="color:#444;font-size:11px;margin-top:3px">${esc(it.why)}</div>`:""}
     ${it.status?`<div class="row mono" style="margin-top:3px">${esc(it.status)}</div>`:""}
@@ -210,7 +214,7 @@ function popup(it){
   }else{
     const d=st.days,when=it.deadline?`${esc(it.deadline)} · <b style="color:${CSSV(st.expired?"var(--ghost)":URG(d))}">${st.expired?"closed":d===0?"today":d+" days left"}</b>${S.v!==TODAY?" (at view date)":""}`:"not stated (rolling)";
     h+=`<h4><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h4>${it.lab&&it.lab!==it.institution?`<div class="row">${esc(it.lab)}</div>`:""}
-    <div class="row">${esc(it.institution)} · ${esc(it.city)}, ${esc(it.country)}${hd}</div>
+    <div class="row">${esc(it.institution)} · ${esc(it.city)}, ${esc(it.country)}${hd}</div>${(()=>{const p=PREF[it.id];if(!p)return"";const w=p.where==="in"?`🏙 in ${esc(p.hub)}`:p.where==="near"?`🏙 ~${p.km} km from ${esc(p.hub)}`:p.where==="far"?`${p.km} km to the nearest hub (${esc(p.hub)})`:"";return `<div class="row">${w}${p.industrial?" · 🏭 industrial PhD":""}</div>`})()}
     <div class="row">fit <span class="fit">${it.fit}</span>/10 · chances ${esc(it.chances||"?")}${a?` · <span class="star">★ ${esc(a.status||"mine")}</span>`:""}${it.archived?" · <i>archived</i>":""}</div>
     <div class="row mono">deadline ${when}</div><div class="row mono" style="color:#666">first seen ${esc(it.first_seen||"?")} via ${esc(it.source||"?")}</div>
     <div style="margin-top:3px">${(it.topics||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
@@ -313,13 +317,22 @@ addEventListener("keydown",e=>{if(e.target.matches("input,select,textarea"))retu
   else if(e.key===" "){play();e.preventDefault()}else if(e.key==="t"||e.key==="T")setV(TODAY)});
 
 /* ---------- filters + hash ---------- */
-const sync=()=>{S.minfit=+$("#f-fit").value;S.pos=$("#k-pos").checked;S.lab=$("#k-lab").checked;S.exp=$("#k-exp").checked;S.mine=$("#k-app").checked;S.q=$("#q").value.trim();drawMap();drawTL();saveHash()};
-["#f-fit","#k-pos","#k-lab","#k-exp","#k-app"].forEach(s=>$(s).onchange=sync);$("#q").oninput=sync;
-function saveHash(){const p=new URLSearchParams();if(S.v!==TODAY)p.set("d",iso(S.v));if(S.minfit)p.set("fit",S.minfit);if(!S.pos)p.set("pos","0");if(!S.lab)p.set("labs","0");if(S.exp)p.set("exp","1");if(S.mine)p.set("mine","1");if(S.q)p.set("q",S.q);
+const sync=()=>{S.minfit=+$("#f-fit").value;S.pos=$("#k-pos").checked;S.lab=$("#k-lab").checked;S.exp=$("#k-exp").checked;S.mine=$("#k-app").checked;S.pref=$("#k-pref").checked;S.hubs=$("#k-hubs").checked;drawHubs();S.q=$("#q").value.trim();drawMap();drawTL();saveHash()};
+["#f-fit","#k-pos","#k-lab","#k-exp","#k-app","#k-pref","#k-hubs"].forEach(s=>$(s).onchange=sync);$("#q").oninput=sync;
+function saveHash(){const p=new URLSearchParams();if(S.v!==TODAY)p.set("d",iso(S.v));if(S.minfit)p.set("fit",S.minfit);if(!S.pos)p.set("pos","0");if(!S.lab)p.set("labs","0");if(S.exp)p.set("exp","1");if(S.mine)p.set("mine","1");if(S.pref)p.set("pref","1");if(!S.hubs)p.set("hubs","0");if(S.q)p.set("q",S.q);
   history.replaceState(null,"",p.toString()?"#"+p:location.pathname)}
-function loadHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.get("d"))S.v=dn(p.get("d"));S.minfit=+(p.get("fit")||0);S.pos=p.get("pos")!=="0";S.lab=p.get("labs")!=="0";S.exp=p.get("exp")==="1";S.mine=p.get("mine")==="1";S.q=p.get("q")||"";
+function loadHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.get("d"))S.v=dn(p.get("d"));S.minfit=+(p.get("fit")||0);S.pos=p.get("pos")!=="0";S.lab=p.get("labs")!=="0";S.exp=p.get("exp")==="1";S.mine=p.get("mine")==="1";S.pref=p.get("pref")==="1";S.hubs=p.get("hubs")!=="0";S.q=p.get("q")||"";
   $("#f-fit").value=String(S.minfit);if($("#f-fit").value!==String(S.minfit)){$("#f-fit").insertAdjacentHTML("beforeend",`<option>${S.minfit}</option>`);$("#f-fit").value=String(S.minfit)}
-  $("#k-pos").checked=S.pos;$("#k-lab").checked=S.lab;$("#k-exp").checked=S.exp;$("#k-app").checked=S.mine;$("#q").value=S.q}
+  $("#k-pos").checked=S.pos;$("#k-lab").checked=S.lab;$("#k-exp").checked=S.exp;$("#k-app").checked=S.mine;$("#k-pref").checked=S.pref;$("#k-hubs").checked=S.hubs;$("#q").value=S.q;drawHubs()}
+
+/* ---------- city hubs (hubs.json): ring = near_km, about 1 h commute ---------- */
+function drawHubs(){if(!map||!HUBS)return;if(HUBL){HUBL.remove();HUBL=null}if(!S.hubs)return;HUBL=L.layerGroup().addTo(map);
+  const C={0:"#c0392b",1:"#2f6fb0",2:"#4a8fd0",3:"#8fb3d9"};
+  for(const [n,h] of Object.entries(HUBS.hubs||{})){
+    L.circle(h.latlon,{radius:HUBS.near_km*1000,color:C[h.tier],weight:1,dashArray:"4 4",fill:true,fillOpacity:.04,interactive:false}).addTo(HUBL);
+    L.circle(h.latlon,{radius:HUBS.in_km*1000,color:C[h.tier],weight:1,fillOpacity:.07,interactive:false}).addTo(HUBL);
+    L.marker(h.latlon,{interactive:false,icon:L.divIcon({className:"hublbl",html:`<span>🏙 ${esc(n)}</span>`,iconSize:[0,0]})}).addTo(HUBL)}
+  HUBL.eachLayer(l=>l.bringToBack&&l.bringToBack())}
 
 /* ---------- home + fit + calendar ---------- */
 function drawHome(){if(HOMEMK){HOMEMK.remove();HOMEMK=null}if(S.home)HOMEMK=L.marker(S.home,{icon:L.divIcon({className:"homeico",html:"⌂",iconSize:[20,20]}),title:"home (click Home to move, shift-click Home to clear)"}).addTo(map);$("#b-home").classList.toggle("on",!!S.home)}
@@ -345,8 +358,8 @@ window.track=id=>{const k="phdscout.sel",s=new Set(JSON.parse(localStorage.getIt
 /* ---------- load ---------- */
 (async()=>{
   const fix=()=>document.documentElement.style.setProperty("--top",(document.querySelector(".menubar").offsetHeight+$("#toolbar").offsetHeight)+"px");fix();addEventListener("resize",()=>{fix();drawTL()});
-  const [seen,labs,arch,apps,geo,img]=await Promise.all([get("seen.json",[]),get("labs.json",[]),get("archive.json",[]),get("applications.json",[]),get("geo.json",{}),get("images.json",{})]);
-  GEO=geo;IMG={institutions:{},people:{},...img};APPS=Object.fromEntries(apps.map(a=>[a.id,a]));
+  const [seen,labs,arch,apps,geo,img,pref,hubs]=await Promise.all([get("seen.json",[]),get("labs.json",[]),get("archive.json",[]),get("applications.json",[]),get("geo.json",{}),get("images.json",{}),get("prefs.json",{}),get("hubs.json",null)]);
+  PREF=pref||{};HUBS=hubs;GEO=geo;IMG={institutions:{},people:{},...img};APPS=Object.fromEntries(apps.map(a=>[a.id,a]));
   const ll=x=>{const c=(GEO.cities||{})[`${x.city}, ${x.country}`];if(c)return{ll:c};const k=(GEO.countries||{})[x.country];return k?{ll:k,approx:true}:{}};
   const ids=new Set(seen.map(s=>s.id));
   ITEMS=[...seen.map(s=>({...s,kind:"pos",...ll(s)})),...arch.filter(a=>!ids.has(a.id)).map(a=>({...a,kind:"pos",archived:true,...ll(a)})),
@@ -361,7 +374,7 @@ window.track=id=>{const k="phdscout.sel",s=new Set(JSON.parse(localStorage.getIt
   const gray=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"});
   const topo=L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; <a href="https://opentopomap.org">OpenTopoMap</a>'});
   L.control.layers({"OpenStreetMap":osm,"Light gray (Esri)":gray,"Terrain (OpenTopoMap)":topo},null,{position:"topright"}).addTo(map);L.control.scale({imperial:false}).addTo(map);
-  LAYER=L.layerGroup().addTo(map);map.on("zoomend viewreset",place);map.on("moveend",drawList);
+  drawHubs();LAYER=L.layerGroup().addTo(map);map.on("zoomend viewreset",place);map.on("moveend",drawList);
   try{S.home=JSON.parse(localStorage.getItem("phdscout.home"))}catch(e){}drawHome();
   fix();loadHash();setV(Math.max(T0,Math.min(T1,S.v)),true);fitAll();addEventListener("hashchange",()=>{fix();loadHash();setV(S.v,true)});
 })();

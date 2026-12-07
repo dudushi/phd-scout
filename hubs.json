@@ -1,0 +1,159 @@
+{
+ "_note": "Kevin's place preference: big European cities with an English-friendly job market (tech / UX). A position counts as 'in' a hub within in_km of its centre and 'near' within near_km (about 1 h by train). This is a preference for ordering and highlighting only: it never changes fit and never hides a position. tier 0 = home (Turin, where Kevin lives now) and Milan: the best options; tier 1 = best abroad, 2 = good, 3 = acceptable.",
+ "in_km": 25,
+ "near_km": 70,
+ "hubs": {
+  "Turin": {
+   "country": "Italy",
+   "latlon": [
+    45.0703,
+    7.6869
+   ],
+   "tier": 0
+  },
+  "Milan": {
+   "country": "Italy",
+   "latlon": [
+    45.4642,
+    9.19
+   ],
+   "tier": 0
+  },
+  "Amsterdam": {
+   "country": "Netherlands",
+   "latlon": [
+    52.3676,
+    4.9041
+   ],
+   "tier": 1
+  },
+  "Berlin": {
+   "country": "Germany",
+   "latlon": [
+    52.52,
+    13.405
+   ],
+   "tier": 1
+  },
+  "Copenhagen": {
+   "country": "Denmark",
+   "latlon": [
+    55.6761,
+    12.5683
+   ],
+   "tier": 1
+  },
+  "Munich": {
+   "country": "Germany",
+   "latlon": [
+    48.1351,
+    11.582
+   ],
+   "tier": 2
+  },
+  "Stockholm": {
+   "country": "Sweden",
+   "latlon": [
+    59.3293,
+    18.0686
+   ],
+   "tier": 2
+  },
+  "Barcelona": {
+   "country": "Spain",
+   "latlon": [
+    41.3874,
+    2.1686
+   ],
+   "tier": 2
+  },
+  "Dublin": {
+   "country": "Ireland",
+   "latlon": [
+    53.3498,
+    -6.2603
+   ],
+   "tier": 2
+  },
+  "Zurich": {
+   "country": "Switzerland",
+   "latlon": [
+    47.3769,
+    8.5417
+   ],
+   "tier": 2
+  },
+  "Paris": {
+   "country": "France",
+   "latlon": [
+    48.8566,
+    2.3522
+   ],
+   "tier": 2
+  },
+  "Lisbon": {
+   "country": "Portugal",
+   "latlon": [
+    38.7223,
+    -9.1393
+   ],
+   "tier": 2
+  },
+  "Helsinki": {
+   "country": "Finland",
+   "latlon": [
+    60.1699,
+    24.9384
+   ],
+   "tier": 2
+  },
+  "London": {
+   "country": "United Kingdom",
+   "latlon": [
+    51.5072,
+    -0.1276
+   ],
+   "tier": 3
+  },
+  "Vienna": {
+   "country": "Austria",
+   "latlon": [
+    48.2082,
+    16.3738
+   ],
+   "tier": 3
+  },
+  "Madrid": {
+   "country": "Spain",
+   "latlon": [
+    40.4168,
+    -3.7038
+   ],
+   "tier": 3
+  },
+  "Brussels": {
+   "country": "Belgium",
+   "latlon": [
+    50.8503,
+    4.3517
+   ],
+   "tier": 3
+  },
+  "Hamburg": {
+   "country": "Germany",
+   "latlon": [
+    53.5511,
+    9.9937
+   ],
+   "tier": 3
+  },
+  "Oslo": {
+   "country": "Norway",
+   "latlon": [
+    59.9139,
+    10.7522
+   ],
+   "tier": 3
+  }
+ }
+}
