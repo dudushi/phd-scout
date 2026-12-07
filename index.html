@@ -90,9 +90,11 @@ table.dv{border-collapse:collapse;font:11.5px var(--ui);min-width:100%}
 .hist div{font:12px/1.6 var(--mono);padding:0 8px;cursor:pointer;color:var(--blue);border-bottom:1px solid #f2f2f2}
 .hist div:hover{background:var(--sel)}
 /* ---------- plots / files / packages / help ---------- */
-.plot{height:100%;display:flex;align-items:center;justify-content:center;background:#fff;padding:6px}
-.plot img{max-width:100%;max-height:100%;filter:invert(1) hue-rotate(180deg) contrast(.95)}
-.dark .plot img,.dark iframe{filter:none}
+.plot{height:100%;background:#fff;overflow:hidden;user-select:none}
+.dark .plot{background:#0d1117}
+.dark iframe{filter:none}
+#ctip{position:fixed;display:none;pointer-events:none;z-index:60;background:#fff;color:#111;border:1px solid #9aa7b5;border-radius:3px;box-shadow:0 2px 8px rgba(0,0,0,.25);padding:5px 8px;font:11.5px/1.4 var(--ui);max-width:340px}
+#ctip .av,#ctip .ini{flex:none}
 iframe.g{width:100%;height:100%;border:0;filter:invert(1) hue-rotate(180deg)}
 .files td:first-child{width:22px}
 .fico{display:inline-block;width:12px;height:14px;border:1px solid #8a9bb0;background:linear-gradient(135deg,#fff 70%,#c9d6e6 70%);vertical-align:-2px}
@@ -176,7 +178,7 @@ iframe.g{width:100%;height:100%;border:0;filter:invert(1) hue-rotate(180deg)}
    <div class="ptools" id="ptools"></div>
    <div class="body" id="pbody">
      <div class="view" id="p-files"></div>
-     <div class="view on" id="p-plots"><div class="plot"><img id="plotimg" alt=""></div></div>
+     <div class="view on" id="p-plots"><div class="plot" id="plotbox"></div></div>
      <div class="view" id="p-graph"><iframe class="g" id="gframe" title="graph"></iframe></div>
      <div class="view" id="p-pkgs"></div>
      <div class="view help" id="p-help"></div>
@@ -347,17 +349,131 @@ function drawWS(){
 }
 
 /* ================= FILES / PLOTS / GRAPH / PACKAGES / HELP ================= */
-const FIGS=[["fit_distribution","Fit distribution"],["deadlines","Deadlines"],["by_country","By country"],["growth","Growth"],["kevin_graph","Where Kevin fits"],["proposals_graph","Proposals graph"]];
-let pi=0;
-function figSrc(f){return EMB?"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(EMB["figures/"+f+".svg"]||""):"figures/"+f+".svg"+bust}
-function drawPlot(){$("#plotimg").src=figSrc(FIGS[pi][0]);$("#plotimg").alt=FIGS[pi][1];const i=$("#ptools .info");if(i)i.textContent=`${pi+1} / ${FIGS.length}: ${FIGS[pi][1]}`}
+/* ================= INTERACTIVE PLOTS (SVG drawn in the browser from the JSON data) ================= */
+const FIGS=[["deadlines","Deadlines × fit"],["fit_distribution","Fit distribution"],["by_country","By country"],["growth","Growth"],["graph","Graph (who connects to whom)"]];
+const FIGALIAS={kevin_graph:"graph",proposals_graph:"graph"};
+let pi=0;const CH={hid:{},xz:null};
+const PC={pos:"#d1495b",A:"#2f6fb0",B:"#d99a1e",ch:"#3a9a5b"};
+const CPAL=["#2f6fb0","#d99a1e","#3a9a5b","#c2549d","#7b5cc4","#d1495b","#4aa3c8","#8c6d3f","#5f7f2a","#b05a2f"];
+const thm=()=>document.body.classList.contains("dark")?{bg:"#0d1117",fg:"#e6edf3",mu:"#8b949e",gr:"#30363d",ring:"#e6edf3"}:{bg:"#ffffff",fg:"#1f2328",mu:"#6e7781",gr:"#e6e9ed",ring:"#111"};
+const DAY=864e5,dOf=s=>new Date(s+"T00:00:00");
+const fmtD=t=>new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"2-digit"});
+const lin=(d0,d1,r0,r1)=>v=>r0+(v-d0)/((d1-d0)||1)*(r1-r0);
+const nice=m=>{const s=m<=5?1:m<=12?2:m<=30?5:10;return [...Array(Math.floor(m/s)+1).keys()].map(i=>i*s)};
+function ctip(e,html){let t=$("#ctip");if(!t){t=document.createElement("div");t.id="ctip";document.body.appendChild(t)}
+  if(!html){t.style.display="none";return}t.innerHTML=html;t.style.display="block";
+  const r=t.getBoundingClientRect(),x=e.clientX+14+r.width>innerWidth?e.clientX-r.width-10:e.clientX+14,y=Math.min(e.clientY+12,innerHeight-r.height-6);
+  t.style.left=x+"px";t.style.top=y+"px"}
+const legLay=(items,x,W)=>{let cx=x,row=0;return items.map(it=>{const w=24+it[1].length*6.2;if(cx+w>W-8&&cx>x){cx=x;row++}const r=[cx,row];cx+=w;return r})};
+const legH=(items,x,W)=>{const L=legLay(items,x,W);return 18+16*(L.length?L[L.length-1][1]+1:0)};
+const legend=(key,items,x,y,T,W)=>{const L=legLay(items,x,W||1e9);return items.map(([k,l,c],i)=>{const [cx,r]=L[i],yy=y+r*16,off=CH.hid[key+k];
+  return `<g class="lg" data-lg="${esc(key+k)}" style="cursor:pointer" opacity="${off?.35:1}"><rect x="${cx}" y="${yy-8}" width="10" height="10" rx="2" fill="${c}"/><text x="${cx+14}" y="${yy+1}" fill="${T.fg}" font-size="11">${esc(l)}</text></g>`}).join("")};
+const yAxis=(ys,ticks,x0,x1,T,lab)=>ticks.map(v=>`<line x1="${x0}" x2="${x1}" y1="${ys(v)}" y2="${ys(v)}" stroke="${T.gr}"/><text x="${x0-6}" y="${ys(v)+3.5}" text-anchor="end" fill="${T.mu}" font-size="10.5">${v}</text>`).join("")+
+  (lab?`<text transform="translate(12,${(ys(ticks[0])+ys(ticks[ticks.length-1]))/2}) rotate(-90)" text-anchor="middle" fill="${T.mu}" font-size="11">${lab}</text>`:"");
+function monthTicks(t0,t1,xs,y,T){let o="";const span=(t1-t0)/DAY,tk=(t,l)=>{const x=xs(t);o+=`<line x1="${x}" x2="${x}" y1="${y}" y2="${y+4}" stroke="${T.mu}"/><text x="${x}" y="${y+16}" text-anchor="middle" fill="${T.mu}" font-size="10.5">${l}</text>`};
+  if(span<=120){const step=span<=10?1:span<=21?2:span<=60?7:14,d=new Date(t0);d.setHours(0,0,0,0);d.setDate(d.getDate()+1);if(step>=7)while(d.getDay()!==1)d.setDate(d.getDate()+1);let pm=-1;
+    for(;+d<=t1;d.setDate(d.getDate()+step)){tk(+d,d.getDate()+(d.getMonth()!==pm?" "+d.toLocaleDateString("en-GB",{month:"short"}):""));pm=d.getMonth()}return o}
+  const d=new Date(t0);d.setDate(1);d.setMonth(d.getMonth()+1);const step=span>400?3:span>200?2:1;
+  for(;+d<=t1;d.setMonth(d.getMonth()+step))tk(+d,d.toLocaleDateString("en-GB",{month:"short"})+(d.getMonth()===0?" "+d.getFullYear():""));return o}
+const svgOpen=(W,H,T)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Lucida Grande,Segoe UI,Tahoma,sans-serif" style="display:block;background:${T.bg}"><rect width="${W}" height="${H}" fill="${T.bg}"/>`;
+const itemTip=(it,extra="")=>{const a=appOf(it.id);return `<div style="display:flex;gap:7px">${pic(it)}<div><b>${esc(it.title||it.pi)}</b><div style="color:#666">${esc(it.institution||"")}${it.city?" · "+esc(it.city):""}</div>
+  ${it.deadline?`<div>deadline <b>${esc(it.deadline)}</b> (${daysTo(it.deadline)}d)</div>`:""}<div>fit <b>${it.fit}</b>${it.chances?" · chances "+esc(it.chances):""}${it.track?" · Track "+esc(it.track):""}</div>${a?`<div>my status: ${stTag(it.id)}</div>`:""}${extra}<div style="color:#888;font-size:10.5px;margin-top:2px">click: open link</div></div></div>`};
+
+const CHARTS={
+deadlines(W,H,T){
+  const cs=[...new Set(D.open.map(s=>s.country))].sort(),cc=Object.fromEntries(cs.map((c,i)=>[c,CPAL[i%CPAL.length]]));
+  const all=D.open.filter(s=>s.deadline),pts=all.filter(s=>!CH.hid["dl"+s.country]);
+  const LG=cs.map(c=>[c,c,cc[c]]),M={l:44,r:16,t:12+legH(LG,44,W),b:40},ts=all.map(s=>+dOf(s.deadline));
+  let t0=Math.min(+today,...ts)-7*DAY,t1=Math.max(+today+30*DAY,...ts)+10*DAY;if(CH.xz)[t0,t1]=CH.xz;
+  const xs=lin(t0,t1,M.l,W-M.r),ys=lin(0,10.6,H-M.b,M.t),R={Low:4.5,Medium:6.5,High:9};
+  const grp={};pts.forEach(s=>{const k=s.deadline+"|"+s.fit;(grp[k]=grp[k]||[]).push(s)});
+  let o=svgOpen(W,H,T)+`<rect class="brush-bg" x="${M.l}" y="${M.t}" width="${W-M.l-M.r}" height="${H-M.t-M.b}" fill="${T.bg}"/>`+yAxis(ys,[0,2,4,6,8,10],M.l,W-M.r,T,"fit")+monthTicks(t0,t1,xs,H-M.b,T);
+  o+=`<line x1="${M.l}" x2="${W-M.r}" y1="${H-M.b}" y2="${H-M.b}" stroke="${T.mu}"/>`;
+  const tx=xs(+today);if(tx>M.l&&tx<W-M.r)o+=`<line x1="${tx}" x2="${tx}" y1="${M.t}" y2="${H-M.b}" stroke="${T.fg}" stroke-dasharray="3 3" opacity=".6"/><text x="${tx+3}" y="${M.t+10}" fill="${T.fg}" font-size="10.5">today</text>`;
+  const t14=xs(+today+14*DAY);if(tx<W-M.r)o+=`<rect x="${Math.max(tx,M.l)}" y="${M.t}" width="${Math.max(0,Math.min(t14,W-M.r)-Math.max(tx,M.l))}" height="${H-M.t-M.b}" fill="${PC.pos}" opacity=".06"/>`;
+  o=o.replace(/<(line|text|rect) (?!class=)/g,'<$1 pointer-events="none" ');o+=`<g clip-path="url(#clp)"><clipPath id="clp"><rect x="${M.l}" y="${M.t-10}" width="${W-M.l-M.r}" height="${H-M.t-M.b+10}"/></clipPath>`;
+  const top=new Set(pts.slice().sort((a,b)=>b.fit-a.fit).slice(0,5).map(s=>s.id));
+  for(const g of Object.values(grp))g.forEach((s,k)=>{const x=xs(+dOf(s.deadline)),y=ys(s.fit)+(k-(g.length-1)/2)*2*R[s.chances||"Medium"],a=appOf(s.id);
+    o+=`<circle class="pt" data-id="${esc(s.id)}" cx="${x}" cy="${y}" r="${R[s.chances]||6}" fill="${cc[s.country]}" fill-opacity=".82" stroke="${a?T.ring:T.bg}" stroke-width="${a?2.2:1}" style="cursor:pointer"/>`;
+    if(top.has(s.id)&&x>=M.l&&x<=W-M.r){const nm=(s.institution||"").split(/[,(]/)[0].trim(),lb=nm.length>24?nm.slice(0,23)+"…":nm,rr=R[s.chances||"Medium"]+3,lf=x+rr+lb.length*5.6>W-M.r;o+=`<text x="${lf?x-rr:x+rr}" y="${y+3.5}" text-anchor="${lf?"end":"start"}" fill="${T.fg}" font-size="10" pointer-events="none">${esc(lb)}</text>`}});
+  o+=`</g><rect id="brush" y="${M.t}" height="${H-M.t-M.b}" width="0" fill="${T.mu}" opacity=".18" pointer-events="none"/>`;
+  o+=legend("dl",LG,M.l,14,T,W)+`<text x="${W-M.r}" y="${H-6}" text-anchor="end" fill="${T.mu}" font-size="10">size = chances · ring = in my applications · drag to zoom, double-click to reset</text></svg>`;
+  return {svg:o,bind(el){
+    el.querySelectorAll(".pt").forEach(c=>{const s=D.byId[c.dataset.id];c.onmousemove=e=>ctip(e,itemTip(s));c.onmouseleave=e=>ctip(e);c.onclick=()=>window.open(s.url,"_blank","noopener")});
+    const svg=el.querySelector("svg"),br=el.querySelector("#brush");let x0=null;const px=e=>e.clientX-svg.getBoundingClientRect().left;
+    svg.onmousedown=e=>{if(e.target.closest(".pt,.lg"))return;const x=px(e);if(x<M.l||x>W-M.r)return;x0=x;e.preventDefault()};
+    svg.onmousemove=e=>{if(x0==null)return;const x=Math.max(M.l,Math.min(W-M.r,px(e)));br.setAttribute("x",Math.min(x0,x));br.setAttribute("width",Math.abs(x-x0))};
+    svg.onmouseup=e=>{if(x0==null)return;const x=px(e),inv=v=>t0+(v-M.l)/(W-M.l-M.r)*(t1-t0);if(Math.abs(x-x0)>8)CH.xz=[inv(Math.min(x,x0)),inv(Math.max(x,x0))];x0=null;drawPlot()};
+    svg.ondblclick=()=>{CH.xz=null;drawPlot()}}}},
+
+fit_distribution(W,H,T){
+  const SR=[["pos","open positions",D.open,PC.pos,"positions"],["A","labs · Track A",D.labs.filter(l=>l.track==="A"),PC.A,"labs"],["B","labs · Track B",D.labs.filter(l=>l.track==="B"),PC.B,"labs"]].filter(s=>s[2].length);
+  const vis=SR.filter(s=>!CH.hid["fd"+s[0]]),M={l:44,r:16,t:30,b:40};
+  const cnt=(s,f)=>s[2].filter(x=>x.fit===f),mx=Math.max(1,...vis.flatMap(s=>[1,2,3,4,5,6,7,8,9,10].map(f=>cnt(s,f).length)));
+  const bw=(W-M.l-M.r)/10,xs=f=>M.l+(f-1)*bw,ys=lin(0,mx*1.1,H-M.b,M.t),tk=nice(mx);
+  let o=svgOpen(W,H,T)+yAxis(ys,tk,M.l,W-M.r,T,"count");
+  for(let f=1;f<=10;f++){o+=`<text x="${xs(f)+bw/2}" y="${H-M.b+16}" text-anchor="middle" fill="${T.mu}" font-size="10.5">${f}</text>`;
+    vis.forEach((s,i)=>{const n=cnt(s,f).length,w=bw*.78/vis.length,x=xs(f)+bw*.11+i*w;if(n)o+=`<rect class="bar" data-s="${s[0]}" data-f="${f}" x="${x}" y="${ys(n)}" width="${w-1}" height="${ys(0)-ys(n)}" fill="${s[3]}" rx="1.5" style="cursor:pointer"/>`})}
+  o+=`<line x1="${M.l}" x2="${W-M.r}" y1="${ys(0)}" y2="${ys(0)}" stroke="${T.mu}"/><text x="${(M.l+W-M.r)/2}" y="${H-8}" text-anchor="middle" fill="${T.mu}" font-size="11">fit score (1-10, match with your profile)</text>`;
+  o+=legend("fd",SR.map(s=>[s[0],`${s[1]} (n=${s[2].length})`,s[3]]),M.l,14,T,W)+"</svg>";
+  return {svg:o,bind(el){el.querySelectorAll(".bar").forEach(b=>{const s=SR.find(x=>x[0]===b.dataset.s),f=+b.dataset.f,L=cnt(s,f);
+    b.onmousemove=e=>ctip(e,`<b>${esc(s[1])}, fit ${f}</b>: ${L.length}<ul style="margin:3px 0 0;padding-left:16px">${L.slice(0,12).map(x=>`<li>${esc((x.title||x.pi||"").slice(0,60))} <span style="color:#777">${esc((x.institution||"").split(",")[0])}</span></li>`).join("")}${L.length>12?`<li>… ${L.length-12} more</li>`:""}</ul><div style="color:#888;font-size:10.5px">click: show them in the table</div>`);
+    b.onmouseleave=e=>ctip(e);b.onclick=()=>{ctip();if(s[4]==="positions"){S.filt={q:"",country:"",minfit:f};openTab("positions");filterBar(true);drawSource(true);echo(`filter(fit >= ${f})`)}else{S.filt.q="";openTab("labs");echo("View(labs)")}}})}}},
+
+by_country(W,H,T){
+  const cp={},cl={};D.open.forEach(s=>cp[s.country]=(cp[s.country]||0)+1);D.labs.forEach(l=>cl[l.country]=(cl[l.country]||0)+1);
+  const cs=[...new Set([...Object.keys(cp),...Object.keys(cl)])].sort((a,b)=>((cp[b]||0)+(cl[b]||0))-((cp[a]||0)+(cl[a]||0)));
+  const M={l:110,r:30,t:30,b:30},mx=Math.max(1,...cs.map(c=>Math.max(cp[c]||0,cl[c]||0))),rh=Math.min(34,(H-M.t-M.b)/Math.max(cs.length,1));
+  const xs=lin(0,mx,M.l,W-M.r),tk=nice(mx);
+  let o=svgOpen(W,H,T)+tk.map(v=>`<line x1="${xs(v)}" x2="${xs(v)}" y1="${M.t}" y2="${M.t+rh*cs.length}" stroke="${T.gr}"/><text x="${xs(v)}" y="${M.t+rh*cs.length+14}" text-anchor="middle" fill="${T.mu}" font-size="10.5">${v}</text>`).join("");
+  cs.forEach((c,i)=>{const y=M.t+i*rh,h=rh*.36;
+    o+=`<g class="crow" data-c="${esc(c)}" style="cursor:pointer"><rect x="0" y="${y}" width="${W}" height="${rh}" fill="${T.bg}"/><text x="${M.l-8}" y="${y+rh/2+4}" text-anchor="end" fill="${T.fg}" font-size="11">${esc(c)}</text>`;
+    if(!CH.hid.bcpos&&cp[c])o+=`<rect x="${M.l}" y="${y+rh*.12}" width="${xs(cp[c])-M.l}" height="${h}" fill="${PC.pos}" rx="1.5"/><text x="${xs(cp[c])+3}" y="${y+rh*.12+h-1}" fill="${T.mu}" font-size="10">${cp[c]}</text>`;
+    if(!CH.hid.bclab&&cl[c])o+=`<rect x="${M.l}" y="${y+rh*.52}" width="${xs(cl[c])-M.l}" height="${h}" fill="${PC.A}" rx="1.5"/><text x="${xs(cl[c])+3}" y="${y+rh*.52+h-1}" fill="${T.mu}" font-size="10">${cl[c]}</text>`;
+    o+="</g>"});
+  o+=legend("bc",[["pos","open positions",PC.pos],["lab","labs",PC.A]],M.l,14,T)+"</svg>";
+  return {svg:o,bind(el){el.querySelectorAll(".crow").forEach(g=>{const c=g.dataset.c,P=D.open.filter(s=>s.country===c),L=D.labs.filter(l=>l.country===c);
+    g.onmousemove=e=>ctip(e,`<b>${esc(c)}</b><div>${P.length} open positions${P.length?": "+P.map(s=>esc((s.institution||"").split(",")[0])).filter((v,i,a)=>a.indexOf(v)===i).join(", "):""}</div><div>${L.length} labs${L.length?": "+L.map(l=>esc(l.pi)).join(", "):""}</div><div style="color:#888;font-size:10.5px">click: filter positions by ${esc(c)}</div>`);
+    g.onmouseleave=e=>ctip(e);g.onclick=()=>{ctip();S.filt={q:"",country:c,minfit:0};openTab("positions");filterBar(true);drawSource(true);echo(`country("${c}")`)}})}}},
+
+growth(W,H,T){
+  const TS=D.site.updated||new Date().toISOString().slice(0,10);
+  const SR=[["pos","positions found",D.seen.concat(D.arch),x=>x.first_seen,PC.pos],["lab","labs",D.labs,x=>x.first_seen||TS,PC.A],["ch","channels",D.src,x=>x.added,PC.ch]];
+  const dates=[...new Set(SR.flatMap(s=>s[2].map(s[3]).filter(Boolean)))].sort();if(!dates.length)return{svg:svgOpen(W,H,T)+"</svg>",bind(){}};
+  const vals=SR.map(s=>dates.map(d=>s[2].filter(x=>(s[3](x)||"9")<=d).length)),vis=SR.map((s,i)=>!CH.hid["gr"+s[0]]&&i).filter(i=>i!==false);
+  const M={l:44,r:20,t:30,b:40},t0=+dOf(dates[0])-DAY,t1=Math.max(+dOf(dates[dates.length-1]),+today)+DAY,mx=Math.max(1,...vis.flatMap(i=>vals[i]));
+  const xs=lin(t0,t1,M.l,W-M.r),ys=lin(0,mx*1.1,H-M.b,M.t);
+  let o=svgOpen(W,H,T)+yAxis(ys,nice(mx),M.l,W-M.r,T,"cumulative")+monthTicks(t0,t1,xs,H-M.b,T)+`<line x1="${M.l}" x2="${W-M.r}" y1="${H-M.b}" y2="${H-M.b}" stroke="${T.mu}"/>`;
+  dates.forEach(d=>o+=`<line x1="${xs(+dOf(d))}" x2="${xs(+dOf(d))}" y1="${H-M.b}" y2="${H-M.b+3}" stroke="${T.mu}"/>`);
+  vis.forEach(i=>{let p="";dates.forEach((d,j)=>{const x=xs(+dOf(d)),y=ys(vals[i][j]);p+=j?`H${x}V${y}`:`M${x},${y}`});p+=`H${xs(t1)}`;
+    o+=`<path d="${p}" fill="none" stroke="${SR[i][4]}" stroke-width="2"/>`+dates.map((d,j)=>`<circle cx="${xs(+dOf(d))}" cy="${ys(vals[i][j])}" r="2.6" fill="${SR[i][4]}"/>`).join("")});
+  o+=`<line id="gx" y1="${M.t}" y2="${H-M.b}" stroke="${T.fg}" opacity="0" stroke-dasharray="2 3"/><rect id="gov" x="${M.l}" y="${M.t}" width="${W-M.l-M.r}" height="${H-M.t-M.b}" fill="transparent"/>`;
+  o+=legend("gr",SR.map(s=>[s[0],s[1],s[4]]),M.l,14,T,W)+"</svg>";
+  return {svg:o,bind(el){const ov=el.querySelector("#gov"),gx=el.querySelector("#gx"),svg=el.querySelector("svg");
+    ov.onmousemove=e=>{const x=e.clientX-svg.getBoundingClientRect().left;let j=0,b=1e9;dates.forEach((d,k)=>{const dx=Math.abs(xs(+dOf(d))-x);if(dx<b){b=dx;j=k}});
+      const X=xs(+dOf(dates[j]));gx.setAttribute("x1",X);gx.setAttribute("x2",X);gx.setAttribute("opacity",.7);const d=dates[j];
+      const nw=SR.map((s,i)=>[s,s[2].filter(x=>s[3](x)===d)]).filter(x=>x[1].length);
+      ctip(e,`<b>${esc(d)}</b>`+SR.map((s,i)=>`<div><span style="color:${s[4]}">■</span> ${esc(s[1])}: <b>${vals[i][j]}</b></div>`).join("")+
+        (nw.length?`<div style="margin-top:3px;color:#555">new that day:</div><ul style="margin:0;padding-left:16px">${nw.flatMap(([s,L])=>L.slice(0,6).map(x=>`<li>${esc((x.title||x.pi||x.name||x.url||"").toString().slice(0,55))}</li>`)).join("")}</ul>`:""))};
+    ov.onmouseleave=e=>{gx.setAttribute("opacity",0);ctip(e)}}}},
+
+graph(W,H,T){return {svg:`<iframe id="pgframe" title="graph" style="width:100%;height:100%;border:0"></iframe>`,bind(el){const g=el.querySelector("#pgframe");if(EMB)g.srcdoc=EMB["graph/graph.html"]||"";else g.src="graph/graph.html"}}}
+};
+let _plotKey="";
+function drawPlot(force){const box=$("#plotbox");if(!box||!D.open)return;const W=Math.max(320,box.clientWidth),H=Math.max(220,box.clientHeight),k=FIGS[pi][0];
+  const key=k+W+"x"+H+JSON.stringify(CH)+document.body.classList.contains("dark")+(D.apps||[]).length;if(!force&&key===_plotKey)return;_plotKey=key;
+  const c=CHARTS[k](W,H,thm());box.innerHTML=c.svg;c.bind(box);
+  box.querySelectorAll(".lg").forEach(g=>g.onclick=()=>{const k=g.dataset.lg;CH.hid[k]=!CH.hid[k];drawPlot()});
+  const i=$("#ptools .info");if(i)i.textContent=`${pi+1} / ${FIGS.length}: ${FIGS[pi][1]}`;const s=$("#psel");if(s)s.value=pi}
+function exportPlot(){const s=$("#plotbox svg");if(!s)return;const b=new Blob([s.outerHTML],{type:"image/svg+xml"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=FIGS[pi][0]+".svg";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2e3)}
+new ResizeObserver(()=>{if($("#p-plots").classList.contains("on"))drawPlot()}).observe(document.getElementById("pbody"));
 function showP(p){
   document.querySelectorAll("#ptabs .tab").forEach(x=>x.classList.toggle("on",x.dataset.p===p));
   document.querySelectorAll("#pbody .view").forEach(v=>v.classList.toggle("on",v.id==="p-"+p));
   const T=$("#ptools");
-  if(p==="plots"){T.innerHTML=`<button class="tb" id="pp">◀</button><button class="tb" id="pn">▶</button><span class="sep"></span><button class="tb" id="pz">🔍 Zoom</button><button class="tb" id="pe">Export ▾</button><span class="info"></span>`;
-    $("#pp").onclick=()=>{pi=(pi+FIGS.length-1)%FIGS.length;drawPlot()};$("#pn").onclick=()=>{pi=(pi+1)%FIGS.length;drawPlot()};
-    $("#pz").onclick=()=>window.open(EMB?$("#plotimg").src:"figures/"+FIGS[pi][0]+".svg","_blank");$("#pe").onclick=()=>window.open(EMB?$("#plotimg").src:"figures/"+FIGS[pi][0]+".png","_blank");drawPlot()}
+  if(p==="plots"){T.innerHTML=`<button class="tb" id="pp" title="previous plot">◀</button><button class="tb" id="pn" title="next plot">▶</button><select id="psel">${FIGS.map((f,i)=>`<option value="${i}">${esc(f[1])}</option>`).join("")}</select><span class="sep"></span><button class="tb" id="pr" title="reset zoom and hidden series">⟲ Reset</button><button class="tb" id="pe" title="download the current plot as SVG">⤓ Export SVG</button><span class="info"></span>`;
+    $("#pp").onclick=()=>{pi=(pi+FIGS.length-1)%FIGS.length;drawPlot()};$("#pn").onclick=()=>{pi=(pi+1)%FIGS.length;drawPlot()};$("#psel").onchange=e=>{pi=+e.target.value;drawPlot()};
+    $("#pr").onclick=()=>{CH.hid={};CH.xz=null;drawPlot()};$("#pe").onclick=exportPlot;requestAnimationFrame(()=>drawPlot(true))}
   else if(p==="graph"){T.innerHTML=`<span style="color:#555">Drag nodes, hover for metrics, click a node to open its link</span><button class="tb" id="gpop" style="margin-left:auto">⇱ Pop out</button>`;
     const g=$("#gframe");if(!g.dataset.ok){g.dataset.ok=1;if(EMB)g.srcdoc=EMB["graph/graph.html"]||"";else g.src="graph/graph.html"}
     $("#gpop").onclick=()=>{if(EMB){const w=window.open();w.document.write(EMB["graph/graph.html"]);w.document.close()}else window.open("graph/graph.html","_blank")}}
@@ -404,7 +520,7 @@ const CMD={
  search:a=>{const q=(a||"").replace(/["']/g,"").trim();S.filt.q=q;openTab("positions");filterBar(true);drawSource(true);return posLines(D.open.filter(s=>match(s,q)))},
  view:a=>{const m={positions:"positions",labs:"labs",applications:"applications",archive:"archive",channels:"channels",centrality:"metrics",metrics:"metrics"}[(a||"").trim()];if(!m)return`<span class="er">Error in View(${esc(a)}) : object not found</span>`;openTab(m);return""},
  digest:a=>{const f=a?(a.replace(/["']/g,"").trim()+".md"):D.site.digests[0];if(!D.site.digests.includes(f))return`<span class="er">Error: digest "${esc(a)}" not found</span>`;openTab("digest:"+f);return""},
- plot:a=>{const n=(a||"").replace(/["']/g,"").trim();const i=FIGS.findIndex(f=>f[0]===n);if(i<0)return`<span class="ms">Available: ${FIGS.map(f=>'"'+f[0]+'"').join(", ")}</span>`;pi=i;showP("plots");return""},
+ plot:a=>{let n=(a||"").replace(/["']/g,"").trim();n=FIGALIAS[n]||n;const i=FIGS.findIndex(f=>f[0]===n);if(i<0)return`<span class="ms">Available: ${FIGS.map(f=>'"'+f[0]+'"').join(", ")}</span>`;pi=i;showP("plots");return""},
  graph:()=>{showP("graph");return""},
  map:()=>{location.href=(location.protocol==="file:"?"https://dudushi.github.io/phd-scout/":"")+"map.html";return'<span class="ms">opening map.html…</span>'},
  clear:()=>{[...con().querySelectorAll("div:not(#crow)")].forEach(d=>d.remove());return""},
@@ -436,7 +552,7 @@ Type 'help()' for the list of commands, 'closing()' for deadlines.
 if(location.protocol==="file:")$("#mapbtn").href="https://dudushi.github.io/phd-scout/map.html";
 document.querySelector(".toolbar").onclick=e=>{const b=e.target.closest("[data-go]");if(!b)return;const g=b.dataset.go;
   if(g==="digest"){openTab("digest:"+D.site.digests[0]);echo("digest()")}else if(g==="graph"){showP("graph");echo("graph()")}else{openTab(g);echo(`View(${g})`)}};
-$("#darkbtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkbtn .lbl").textContent=document.body.classList.contains("dark")?"Light figures":"Dark figures"};
+$("#darkbtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkbtn .lbl").textContent=document.body.classList.contains("dark")?"Light figures":"Dark figures";drawPlot()};
 
 /* ================= LOAD ================= */
 (async()=>{
