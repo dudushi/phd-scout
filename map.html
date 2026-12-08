@@ -8,6 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2375aadb' stroke='%234a7fb5' stroke-width='2'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='bold' font-size='17' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <style>
 :root{
   --win:#dfe4ea; --chrome1:#f7f8fa; --chrome2:#d9dee5; --border:#a6b1be; --border2:#c3cbd5;
@@ -80,6 +81,10 @@ a{color:#0645ad}
 /* ---------- night-lights map style (NASA Black Marble tinted, see #nightF) + glyphs ---------- */
 .leaflet-layer.night{filter:url(#nightF)}
 .leaflet-layer.nightlbl{opacity:.5}
+.cname span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;font:600 10px/1 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:rgba(214,220,255,.78);text-shadow:0 0 3px #0b0d24,0 0 6px #0b0d24}
+.leaflet-container.z-lo .cname span{font-size:8.5px;letter-spacing:.16em;color:rgba(214,220,255,.6)}
+.leaflet-container.z-hi .cname span{font-size:12px;letter-spacing:.3em}
+.leaflet-container.z-xs .cname{display:none}
 #map.nightmode .leaflet-control-attribution{background:rgba(11,13,36,.75);color:#8f95b8}
 #map.nightmode .leaflet-control-attribution a{color:#b7bff0}
 #map.nightmode .leaflet-bar a,#map.nightmode .leaflet-control-layers{background:rgba(16,19,48,.9);color:#dfe3ff;border-color:rgba(255,255,255,.12)}
@@ -377,6 +382,24 @@ function drawHubs(){if(!map||!HUBS)return;if(HUBL){HUBL.remove();HUBL=null}if(!S
 function drawLegend(){const g=(k,o)=>glyphSVG(k,{s:14,...o}),C=v=>CSSV(v);
   $("#legend").innerHTML=`days left (arc = time left of 60 d): ${[["var(--u3)","≤3"],["var(--u7)","≤7"],["var(--u14)","≤14"],["var(--u30)","≤30"],["var(--u99)",">30"]].map(([v,l],i)=>g("pos",{col:C(v),frac:[.05,.12,.23,.5,.9][i]})+l).join(" ")} ${g("pos",{col:C("var(--roll)"),rolling:true})}rolling<br>`+
    `${g("lab",{col:C("var(--lab)")})}lab ${g("lab",{col:C("var(--watch)"),watch:true})}watch lab ${g("pos",{col:C("var(--ghost)"),ghost:true})}expired ${g("pos",{col:C("var(--u99)"),frac:.6,mine:true})}my application · size = fit · 🏙 dashed ring ≈ 1 h from a city hub`}
+/* ---------- country borders + names for the night style (world-atlas 50m, Natural Earth) ---------- */
+let BORD=null;
+const CLBL={"France":[46.6,2.4],"Norway":[61.6,9.2],"Sweden":[62.6,15.6],"Finland":[63.2,26.4],"Italy":[42.9,12.4],"Croatia":[45.4,15.9],"Greece":[39.4,22],"United Kingdom":[53.6,-1.9],"Russia":[57.5,40],"Denmark":[56.1,9.2],"Netherlands":[52.35,5.7],"Portugal":[39.7,-8.1],"Spain":[40.2,-3.6],"Germany":[51.1,10.3],"Ireland":[53.2,-8],"Belgium":[50.65,4.6],"Switzerland":[46.8,8.2],"Austria":[47.6,14.4],"Poland":[52.1,19.3],"Czechia":[49.8,15.4],"Turkey":[39,33],"Ukraine":[49,31.5],"Iceland":[64.9,-18.6],"Estonia":[58.7,25.6],"Latvia":[56.9,25],"Lithuania":[55.3,23.9],"Slovenia":[46.1,14.8],"Slovakia":[48.7,19.6],"Hungary":[47.1,19.4],"Romania":[45.9,24.9],"Bulgaria":[42.7,25.3],"Serbia":[44,20.8],"Belarus":[53.6,28],"Albania":[41.1,20.05],"Luxembourg":[49.8,6.1]};
+async function loadBorders(){if(BORD||!window.topojson)return;
+  try{const tj=await (await fetch("https://unpkg.com/world-atlas@2.0.2/countries-50m.json")).json();
+    const fc=topojson.feature(tj,tj.objects.countries),eu=f=>{const b=L.geoJSON(f).getBounds();return b.getEast()>-30&&b.getWest()<50&&b.getNorth()>33&&b.getSouth()<73};
+    const feats=fc.features.filter(eu);
+    const lines=L.geoJSON({type:"FeatureCollection",features:feats},{interactive:false,style:{color:"#b9c2ff",weight:.9,opacity:.55,fillColor:"#1b1f52",fillOpacity:.22}});
+    const glow=L.geoJSON({type:"FeatureCollection",features:feats},{interactive:false,style:{color:"#7d8cff",weight:3.2,opacity:.12,fill:false}});
+    const names=L.layerGroup(feats.map(f=>{const n=f.properties.name;let ll=CLBL[n];
+      if(!ll){let best=null,ba=0;const polys=f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates;
+        polys.forEach(p=>{const xs=p[0].map(c=>c[0]),ys=p[0].map(c=>c[1]),a=(Math.max(...xs)-Math.min(...xs))*(Math.max(...ys)-Math.min(...ys));if(a>ba){ba=a;best=[(Math.max(...ys)+Math.min(...ys))/2,(Math.max(...xs)+Math.min(...xs))/2]}});
+        if(ba<0.6)return null;ll=best}
+      return L.marker(ll,{interactive:false,keyboard:false,icon:L.divIcon({className:"cname",html:`<span>${esc(n==="United Kingdom"?"U.K.":n)}</span>`,iconSize:[0,0]})})}).filter(Boolean));
+    BORD=L.layerGroup([glow,lines,names]);showBorders()}catch(e){console.warn("borders",e)}}
+function showBorders(){if(!BORD)return;const on=NIGHT();if(on&&!map.hasLayer(BORD))BORD.addTo(map);if(!on&&map.hasLayer(BORD))BORD.remove()}
+function zoomClass(){const z=map.getZoom(),c=map.getContainer().classList;c.toggle("z-xs",z<3.5);c.toggle("z-lo",z>=3.5&&z<5);c.toggle("z-hi",z>=7)}
+
 /* ---------- home + fit + calendar ---------- */
 function drawHome(){if(HOMEMK){HOMEMK.remove();HOMEMK=null}if(S.home)HOMEMK=L.marker(S.home,{icon:L.divIcon({className:"homeico",html:"⌂",iconSize:[20,20]}),title:"home (click Home to move, shift-click Home to clear)"}).addTo(map);$("#b-home").classList.toggle("on",!!S.home)}
 $("#b-home").onclick=e=>{if(e.shiftKey){S.home=null;localStorage.removeItem("phdscout.home");drawHome();drawList();return}
@@ -420,7 +443,8 @@ window.track=id=>{const k="phdscout.sel",s=new Set(JSON.parse(localStorage.getIt
   const gray=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"});
   const topo=L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; <a href="https://opentopomap.org">OpenTopoMap</a>'});
   $("#map").classList.add("nightmode");
-  map.on("baselayerchange",e=>{$("#map").classList.toggle("nightmode",e.layer===night);drawHubs();drawMap()});
+  map.on("baselayerchange",e=>{$("#map").classList.toggle("nightmode",e.layer===night);showBorders();drawHubs();drawMap()});
+  map.on("zoomend",zoomClass);zoomClass();loadBorders();
   L.control.layers({"Night lights (default)":night,"OpenStreetMap":osm,"Light gray (Esri)":gray,"Terrain (OpenTopoMap)":topo},null,{position:"topright"}).addTo(map);L.control.scale({imperial:false}).addTo(map);
   drawHubs();drawLegend();LAYER=L.layerGroup().addTo(map);map.on("zoomend viewreset",place);map.on("moveend",drawList);
   try{S.home=JSON.parse(localStorage.getItem("phdscout.home"))}catch(e){}drawHome();
