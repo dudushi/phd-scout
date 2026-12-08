@@ -170,15 +170,24 @@ for t in TOP: G.add_node("T:"+t,type="topic",label=t,url="",fit=0,title="topic")
 papers=J("papers.json")
 for p in papers:
     G.add_node("P:"+p["id"],type="paper",label=p["title"][:30],url=p["url"],fit=0,title=f"{p['title']} ({p['venue']} {p['year']})"); G.add_edge(K,"P:"+p["id"],weight=2)
-    for t in p["topics"]: G.add_edge("P:"+p["id"],"T:"+tmap.get(t,t),weight=1)
+    for t in p["topics"]:
+        tt=tmap.get(t.lower(),t)
+        if "T:"+tt not in G: G.add_node("T:"+tt,type="topic",label=tt,url="",fit=0,title="topic")
+        G.add_edge("P:"+p["id"],"T:"+tt,weight=1)
 for l in labs:
     n="L:"+l["id"]; G.add_node(n,type="pi"+l["track"],label=l["pi"],url=l["page_url"],fit=l["fit"],title=f"{l['pi']} - {l['institution']} (fit {l['fit']}, {l['status']})")
-    for t in l["topics"]: G.add_edge(n,"T:"+tmap[t],weight=1)
+    for t in l["topics"]:
+        tt=tmap.get(t.lower(),t)
+        if "T:"+tt not in G: G.add_node("T:"+tt,type="topic",label=tt,url="",fit=0,title="topic")
+        G.add_edge(n,"T:"+tt,weight=1)
     i="I:"+l["institution"]; G.add_node(i,type="institution",label=l["institution"],url="",fit=0,title=l["institution"]); G.add_edge(n,i,weight=1)
 for s in open_pos:
     n="O:"+s["id"]; G.add_node(n,type="position",label=s["institution"][:24],url=s["url"],fit=s["fit"],title=f"{s['title']} | fit {s['fit']} | chances {s['chances']} | deadline {dl(s)}")
     i="I:"+s["institution"]; G.add_node(i,type="institution",label=s["institution"],url="",fit=0,title=s["institution"]); G.add_edge(n,i,weight=1)
-    for t in s["topics"]: G.add_edge(n,"T:"+tmap[t],weight=1)
+    for t in s["topics"]:
+        tt=tmap.get(t.lower(),t)
+        if "T:"+tt not in G: G.add_node("T:"+tt,type="topic",label=tt,url="",fit=0,title="topic")
+        G.add_edge(n,"T:"+tt,weight=1)
     for l in labs:  # position-PI link when the PI's page is the posting
         if l["page_url"]==s["url"] or l["openings_page"]==s["url"]: G.add_edge(n,"L:"+l["id"],weight=2)
 pr=nx.pagerank(G,personalization={K:1},weight="weight"); 
