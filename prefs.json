@@ -1,12 +1,4 @@
 {
- "mcml-phd-matchmaking-2027": {
-  "hub": "Munich",
-  "km": 0,
-  "where": "in",
-  "tier": 2,
-  "industrial": false,
-  "pref": true
- },
  "uva-evelyn-2-phds-ai-for-science": {
   "hub": "Amsterdam",
   "km": 0,
@@ -183,6 +175,30 @@
   "industrial": false,
   "pref": true
  },
+ "polito-phd-42cycle-third-session": {
+  "hub": "Turin",
+  "km": 0,
+  "where": "in",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "edinburgh-cdt-ml-systems-2027": {
+  "hub": "Dublin",
+  "km": 350,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "mcml-phd-matchmaking-2027": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
  "zhu-xiaoxiang": {
   "hub": "Munich",
   "km": 0,
@@ -300,6 +316,14 @@
   "km": 0,
   "where": "in",
   "tier": 3,
+  "industrial": false,
+  "pref": true
+ },
+ "watch-munich-center-for-machine-learning-tum-lmu": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
   "industrial": false,
   "pref": true
  }

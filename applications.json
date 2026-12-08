@@ -12,7 +12,13 @@
     "date": "2026-12-07",
     "status": "applied"
    }
-  ]
+  ],
+  "scout": {
+   "updated": "2026-12-08",
+   "next_action": "Wait for response; call page/lab watched nightly.",
+   "follow_up": null,
+   "briefing": null
+  }
  },
  {
   "id": "mcml-phd-matchmaking-2027",
@@ -30,7 +36,13 @@
    }
   ],
   "kind": "position",
-  "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)"
+  "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)",
+  "scout": {
+   "updated": "2026-12-08",
+   "next_action": "Wait for response; call page/lab watched nightly.",
+   "follow_up": null,
+   "briefing": null
+  }
  },
  {
   "id": "sap-cifre-phd-agentic-kg",
@@ -48,7 +60,13 @@
    }
   ],
   "kind": "position",
-  "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years)"
+  "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years)",
+  "scout": {
+   "updated": "2026-12-08",
+   "next_action": "Wait for response; call page/lab watched nightly.",
+   "follow_up": null,
+   "briefing": null
+  }
  },
  {
   "id": "polimi-phd-online-learning-game-theory",
@@ -66,6 +84,12 @@
    }
   ],
   "kind": "position",
-  "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)"
+  "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)",
+  "scout": {
+   "updated": "2026-12-08",
+   "next_action": "Wait for response; call page/lab watched nightly.",
+   "follow_up": null,
+   "briefing": null
+  }
  }
 ]

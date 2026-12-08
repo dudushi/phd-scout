@@ -15,15 +15,25 @@ def W(f,o): json.dump(o,open(f,"w"),indent=1,ensure_ascii=False)
 D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
-NEW=[]
+NEW=[
+dict(id="polito-phd-42cycle-third-session",title="PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI)",lab="Politecnico di Torino doctoral school (DAUIN / DIST etc.)",institution="Politecnico di Torino",city="Turin",country="Italy",url="https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso",deadline="2027-02-15",fit=7,chances="Medium",source="other (university call page)",topics=["remote sensing","computer vision","graph ml"],industrial=False,
+ topic="Third session of the 42nd-cycle general call (window 14 Jan - 15 Feb 2027, 2 PM CET, start 1 June 2027). Themed scholarships (e.g. Fondazione CRT GeoAI / remote sensing, AI-based algorithms) are listed on the research-proposals pages; the exact seats open in this session were not verified.",
+ why=["Kevin's own university and current city (tier-0 hub); GeoAI / remote-sensing themed scholarships exist at DIST and match his deforestation papers.","Italian rankings weigh final-degree grade (96/110 is average-to-modest) plus titles: two first-author papers and a PUC-Rio thesis help, but a supervisor who wants him matters most.","Gap: which themed seats are still open in session 3 is unverified; check the seat table and contact a PI first."],
+ emph="Two first-author papers (JSTARS, ISPRS) and the L2R4D work; name a specific Polito supervisor before applying."),
+dict(id="edinburgh-cdt-ml-systems-2027",title="CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)",lab="UKRI CDT in Machine Learning Systems",institution="University of Edinburgh",city="Edinburgh",country="United Kingdom",url="https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems",deadline="2026-12-14",fit=6,chances="Low",source="other (university programme page)",topics=["bayesian ml"],industrial=False,
+ topic="Four-year fully funded PhD programme (stipend, fees incl. overseas, travel grant) on ML systems; first-stage applications close 14 Dec 2026, entry September 2027.",
+ why=["Funded, includes overseas fees; cohort programme with industry links.","Focus is ML systems (efficiency, hardware, compilers), only partly overlapping Kevin's modelling-side work (dense prediction, ranking, GNNs).","Highly competitive Edinburgh programme; international visa fees not covered."],
+ emph="HPC / vLLM experience and efficient dense-prediction training."),
+]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
 
-LABS_NEW=[
+LABS_NEW=[]
+_OLD=[
 dict(id="kriege-nils-univie",pi="Nils M. Kriege",lab="Kriege Group (graph learning, FWF-funded GNN project)",institution="University of Vienna",country="Austria",track="A",fit=7,why="Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci.",recent_papers=["recent paper titles not verified tonight; see group page"],page_url="https://kriegegroup.univie.ac.at/open-phd-position/",openings_page="https://kriegegroup.univie.ac.at/open-phd-position/",last_checked=TS,status="call seen closed (20 Nov 2026); watch for next call",topics=["graph ml"],hook="Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.",city="Vienna",lifecycle="active"),
 ]
 
-CITY={"Aalborg University":"Copenhagen","TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis","University of Vienna":"Vienna"}
+CITY={"Aalborg University":"Copenhagen","TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis","University of Vienna":"Vienna","Politecnico di Torino":"Turin","University of Edinburgh":"Edinburgh"}
 
 # ---------------- persist state ----------------
 seen=J("seen.json",[]); sid={s["id"] for s in seen}|{a["id"] for a in J("archive.json",[])}  # archived ids are never re-added
@@ -68,6 +78,7 @@ if not any(c["id"]=="ml-news" for c in src): src.append(S("ml-news","ML-news mai
 if not any(c["id"]=="phdfinder-telegram" for c in src): src.append(S("phdfinder-telegram","phdfinder Telegram feed (NEW 2026-12-05)","https://t.me/s/phdfinder","social feed",True,1))
 if not any(c["id"]=="mastodon-phdposition" for c in src): src.append(S("mastodon-phdposition","Mastodon #phdposition RSS (NEW 2026-12-06)","https://mastodon.social/tags/phdposition.rss","social feed",True,0))
 if not any(c["id"]=="phd-ai-it" for c in src): src.append(S("phd-ai-it","Italian National PhD in AI portal (NEW 2026-12-07)","https://www.phd-ai.it","national portal",True,0))
+if not any(c["id"]=="jobrxiv" for c in src): src.append(S("jobrxiv","jobRxiv (NEW 2026-12-08)","https://jobrxiv.org","job board",True,0))
 if not any(c["id"]=="egu-jobs" for c in src):
     src.append(S("egu-jobs","EGU jobs board (NEW tonight)","https://www.egu.eu/jobs/","society job board",True,2))
 for c in src:
@@ -227,11 +238,11 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: Italian National PhD in AI portal (phd-ai.it). Lifecycle: 0 archived, 0 promoted to watch. Blocked tonight: LinkedIn guest 429 on 5 of 8 queries (job-detail not retried), phd.tech.au.dk page 404 (read via jobindex copy), ecmwf.int lists no PhDs.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
+dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: jobRxiv. Lifecycle: 1 archived (MCML matchmaking call, applied), 1 lab promoted to watch (MCML). Blocked tonight: LinkedIn guest 429 on about 12 of 32 queries, egu.eu job 8037 gone, jobs.ac.uk 403, helmholtz.ai/careers 404.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
 dig+="## New labs on your path (Track A)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsA)+"\n## New directions to consider (Track B)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsB)
 dig+="""
 ## New channel tonight
-Italian National PhD in AI portal (phd-ai.it): reachable, but only lists the 2026/27 (42nd cycle) calls, all closed (deadlines Jun-Sep 2026); 43rd-cycle calls not yet published. 0 useful hits tonight; re-check around Spring 2027. Also checked ECMWF careers page (no PhD listings).
+jobRxiv (jobrxiv.org): reachable; front page lists mostly postdocs/PI roles, 0 useful PhD hits tonight (one chemistry PhD, off-topic). Kept as low-yield. Also found: Polito 42nd-cycle session calendar (third session closes 15 Feb 2027), Edinburgh ML Systems CDT.
 
 ## Unverified leads (not in the table)
 - KIT "PhD Position (w/m/d) Intelligent & Responsible Information Systems" (LinkedIn job 4496284396): detail page blocked by authwall; official page not opened.

@@ -5,7 +5,7 @@
   "url": "https://www.linkedin.com/jobs-guest/",
   "kind": "LinkedIn job",
   "added": "2026-12-04",
-  "last_used": "2026-12-07",
+  "last_used": "2026-12-08",
   "reachable": true,
   "hits_total": 6,
   "hits_last_30d": 6
@@ -27,7 +27,7 @@
   "url": "https://ellis.eu/research/jobs",
   "kind": "network",
   "added": "2026-12-04",
-  "last_used": "2026-12-07",
+  "last_used": "2026-12-08",
   "reachable": true,
   "hits_total": 2,
   "hits_last_30d": 2
@@ -60,7 +60,7 @@
   "url": "",
   "kind": "search",
   "added": "2026-12-04",
-  "last_used": "2026-12-07",
+  "last_used": "2026-12-08",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -181,7 +181,7 @@
   "url": "https://t.me/s/phdfinder",
   "kind": "social feed",
   "added": "2026-12-05",
-  "last_used": "2026-12-07",
+  "last_used": "2026-12-08",
   "reachable": true,
   "hits_total": 1,
   "hits_last_30d": 1
@@ -192,7 +192,7 @@
   "url": "https://mastodon.social/tags/phdposition.rss",
   "kind": "social feed",
   "added": "2026-12-06",
-  "last_used": "2026-12-07",
+  "last_used": "2026-12-08",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -204,6 +204,17 @@
   "kind": "national portal",
   "added": "2026-12-07",
   "last_used": "2026-12-07",
+  "reachable": true,
+  "hits_total": 0,
+  "hits_last_30d": 0
+ },
+ {
+  "id": "jobrxiv",
+  "name": "jobRxiv (NEW 2026-12-08)",
+  "url": "https://jobrxiv.org",
+  "kind": "job board",
+  "added": "2026-12-08",
+  "last_used": "2026-12-08",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0

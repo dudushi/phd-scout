@@ -387,5 +387,40 @@
   "lifecycle": "active",
   "first_seen": "2026-12-06",
   "next_check": "2026-12-20"
+ },
+ {
+  "id": "watch-munich-center-for-machine-learning-tum-lmu",
+  "pi": "Munich Center for Machine Learning (TUM + LMU)",
+  "lab": "Munich Center for Machine Learning (TUM + LMU)",
+  "institution": "Munich Center for Machine Learning (TUM + LMU)",
+  "city": "Munich",
+  "country": "Germany",
+  "track": "A",
+  "fit": 8,
+  "topics": [
+   "computer vision",
+   "remote sensing",
+   "bayesian ml",
+   "graph ml"
+  ],
+  "why": "Posted a strong-fit PhD call (MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)); watch for the next one.",
+  "recent_papers": [],
+  "page_url": "https://mcml.ai/opportunities/",
+  "openings_page": "https://mcml.ai/opportunities/",
+  "hook": "",
+  "first_seen": "2026-12-08",
+  "last_checked": "2026-12-08",
+  "status": "past call expired; watching for the next",
+  "past_calls": [
+   {
+    "id": "mcml-phd-matchmaking-2027",
+    "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)",
+    "deadline": "2026-12-07",
+    "fit": 8,
+    "url": "https://mcml.ai/opportunities/"
+   }
+  ],
+  "lifecycle": "watch",
+  "next_check": "2026-12-15"
  }
 ]

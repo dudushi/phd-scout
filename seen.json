@@ -1,25 +1,5 @@
 [
  {
-  "id": "mcml-phd-matchmaking-2027",
-  "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)",
-  "lab": "Munich Center for Machine Learning (TUM + LMU)",
-  "url": "https://mcml.ai/opportunities/",
-  "first_seen": "2026-12-04",
-  "deadline": "2026-12-07",
-  "fit": 8,
-  "chances": "Low",
-  "country": "Germany",
-  "source": "other (mcml.ai)",
-  "institution": "Munich Center for Machine Learning (TUM + LMU)",
-  "topics": [
-   "computer vision",
-   "remote sensing",
-   "bayesian ml",
-   "graph ml"
-  ],
-  "city": "Munich"
- },
- {
   "id": "uva-evelyn-2-phds-ai-for-science",
   "title": "Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks",
   "lab": "Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute",
@@ -403,6 +383,42 @@
   "city": "Amsterdam",
   "topics": [
    "graph ml"
+  ]
+ },
+ {
+  "id": "polito-phd-42cycle-third-session",
+  "title": "PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI)",
+  "lab": "Politecnico di Torino doctoral school (DAUIN / DIST etc.)",
+  "url": "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso",
+  "first_seen": "2026-12-08",
+  "deadline": "2027-02-15",
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Italy",
+  "source": "other (university call page)",
+  "institution": "Politecnico di Torino",
+  "city": "Turin",
+  "topics": [
+   "remote sensing",
+   "computer vision",
+   "graph ml"
+  ]
+ },
+ {
+  "id": "edinburgh-cdt-ml-systems-2027",
+  "title": "CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)",
+  "lab": "UKRI CDT in Machine Learning Systems",
+  "url": "https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems",
+  "first_seen": "2026-12-08",
+  "deadline": "2026-12-14",
+  "fit": 6,
+  "chances": "Low",
+  "country": "United Kingdom",
+  "source": "other (university programme page)",
+  "institution": "University of Edinburgh",
+  "city": "Edinburgh",
+  "topics": [
+   "bayesian ml"
   ]
  }
 ]

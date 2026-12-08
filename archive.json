@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "id": "mcml-phd-matchmaking-2027",
+  "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)",
+  "lab": "Munich Center for Machine Learning (TUM + LMU)",
+  "url": "https://mcml.ai/opportunities/",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-07",
+  "fit": 8,
+  "chances": "Low",
+  "country": "Germany",
+  "source": "other (mcml.ai)",
+  "institution": "Munich Center for Machine Learning (TUM + LMU)",
+  "topics": [
+   "computer vision",
+   "remote sensing",
+   "bayesian ml",
+   "graph ml"
+  ],
+  "city": "Munich",
+  "archived_on": "2026-12-08",
+  "archive_reason": "deadline passed",
+  "lab_kept": true
+ }
+]
