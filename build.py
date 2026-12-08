@@ -276,6 +276,9 @@ arch=J("archive.json",[]); recent=sorted(arch,key=lambda a:a.get("archived_on","
 archblk=f"{len(arch)} archived positions ([ARCHIVE.md](ARCHIVE.md)). Strong-fit calls (fit >= 7) keep their lab on the watch list.\n\n"+"".join(f"- {a.get('archived_on')}: {a['title']} ({a.get('institution','')}, fit {a.get('fit')}), {a.get('archive_reason')}{' -> lab on watch' if a.get('lab_kept') else ''}\n" for a in recent)
 past="\n".join(f"- [{f[:-3]}](digests/{f})" for f in sorted(os.listdir("digests"),reverse=True))
 chtab="| Channel | Kind | Reachable | Hits (30d) |\n|---|---|---|---|\n"+"".join(f"| {c['name']} | {c['kind']} | {'yes' if c['reachable'] else 'no'} | {c['hits_last_30d']} |\n" for c in src)
+_pr=J("programs.json",{"programs":[]}).get("programs",[])
+_ord={"open":0,"opening soon":1,"unknown":2,"closed":3}
+progtab="| Status | Programme | Institution | City | Deadline | Typical window | Checked |\n|---|---|---|---|---|---|---|\n"+"".join(f"| **{x.get('status','unknown')}** | [{x['name']}]({x['url']}) | {x['institution']} | {x['city']} | {x.get('current_deadline') or ''} | {x.get('typical_window','')} | {x.get('last_checked') or 'never'} |\n" for x in sorted(_pr,key=lambda x:(_ord.get(x.get('status'),2),x.get('current_deadline') or '9999'))) if _pr else "_programs.json missing_\n"
 figs=lambda a,b:f'<table><tr><td><img src="figures/{a}.svg" width="100%"></td><td><img src="figures/{b}.svg" width="100%"></td></tr></table>\n'
 rd=f"""# phd-scout: nightly PhD digest for Kevin
 
@@ -293,6 +296,10 @@ Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; eve
 {ptable(preferred)}
 ## All open positions (every fit)
 {ptable(open_pos)}
+## Annual doctoral programmes (programs.json)
+Graduate schools that hire through one call a year. Open calls are also in the tables above.
+
+{progtab}
 ## Top 10 to email this month
 {top10}
 

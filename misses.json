@@ -1,0 +1,24 @@
+{
+ "_note": "Calls Kevin found that the scout missed, with the root cause, so the protocol can be fixed. The scout reads this file every night and makes sure the same kind of miss cannot repeat.",
+ "misses": [
+  {
+   "date": "2026-12-08",
+   "item": "ISTA PhD Program 2027 (deadline 2027-01-08)",
+   "position_id": "ista-phd-program-2027",
+   "causes": [
+    "Discovery was based only on NEW postings (LinkedIn last 7 days, nightly searches): ISTA's call opened in the second half of October, before the scout's first run on 2026-12-04, so it was never new.",
+    "ISTA hires through one central graduate-school call, not per-lab job ads, and it was in no institution list the scout checked (not in the Scope examples, no ISTA PI in labs.json).",
+    "The aggregators that list it (EURAXESS, academicpositions, FindAPhD, jobs.ac.uk) were unreachable from night 1 and were 'carried over' / 'not retried' instead of being reached another way.",
+    "Search effort fell to 5-8 web searches a night (protocol says at least 15) with no check that the minimum was met; LinkedIn locations do not include Austria."
+   ],
+   "fixes": [
+    "programs.json watchlist of recurring calls, checked on a schedule",
+    "full backfill sweep of open calls regardless of posting date",
+    "ELLIS-unit / top-institution rotation",
+    "mandatory fallbacks for blocked aggregators (site: searches, RSS, mirrors)",
+    "coverage table with hard minimums before commit",
+    "more LinkedIn locations"
+   ]
+  }
+ ]
+}
