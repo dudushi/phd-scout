@@ -14,7 +14,8 @@
   --tab1:#f4f5f7; --tab2:#d3d9e1; --sel:#c5d8ee;
   --ui:"Lucida Grande","Lucida Sans Unicode","Segoe UI",Tahoma,Verdana,sans-serif;
   --mono:Monaco,"Lucida Console",Consolas,"DejaVu Sans Mono",monospace;
-  --u3:#c5060b; --u7:#e8590c; --u14:#e3a008; --u30:#2f6db5; --u99:#7fa7d6; --roll:#8a94a0; --lab:#3f8f3a; --ghost:#b9bec5;
+  --u3:#ff2d55; --u7:#ff7a3d; --u14:#ffb21e; --u30:#e04bff; --u99:#8c7bff; --roll:#9aa6c8; --lab:#3fd0ff; --watch:#ffc14d; --ghost:#6b7088;
+  --night:#0b0d24;
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--win);font:12px/1.35 var(--ui);color:#000;overflow:hidden}
@@ -43,6 +44,7 @@ a{color:#0645ad}
 #side{grid-column:2;grid-row:1/3}
 #tlpane{grid-column:1;grid-row:2}
 #map{flex:1;min-height:0;background:#e9eef2}
+#map.nightmode{background:var(--night)}
 .body{flex:1;overflow:auto;min-height:0;position:relative}
 /* list */
 .grp{background:linear-gradient(#f3f5f8,#e3e8ee);font-weight:bold;color:#333;border-top:1px solid #c9d1da;border-bottom:1px solid #c9d1da;padding:2px 6px;position:sticky;top:0;z-index:1}
@@ -75,6 +77,23 @@ a{color:#0645ad}
 #tl{flex:1;min-height:0;position:relative;cursor:crosshair;user-select:none}
 #tl svg{display:block;width:100%;height:100%}
 #tip{position:fixed;pointer-events:none;background:#ffffe1;border:1px solid #777;padding:2px 5px;font:11px var(--ui);display:none;z-index:2000;max-width:320px;box-shadow:1px 1px 2px rgba(0,0,0,.2)}
+/* ---------- night-lights map style (NASA Black Marble tinted, see #nightF) + glyphs ---------- */
+.leaflet-layer.night{filter:url(#nightF)}
+.leaflet-layer.nightlbl{opacity:.5}
+#map.nightmode .leaflet-control-attribution{background:rgba(11,13,36,.75);color:#8f95b8}
+#map.nightmode .leaflet-control-attribution a{color:#b7bff0}
+#map.nightmode .leaflet-bar a,#map.nightmode .leaflet-control-layers{background:rgba(16,19,48,.9);color:#dfe3ff;border-color:rgba(255,255,255,.12)}
+#map.nightmode .leaflet-control-layers-expanded{color:#dfe3ff}
+#map.nightmode .leaflet-control-scale-line{background:rgba(11,13,36,.6);color:#c9cdf0;border-color:#c9cdf0}
+.glyph{overflow:visible}
+.glyph svg{display:block;overflow:visible;filter:drop-shadow(0 0 3px var(--c)) drop-shadow(0 0 9px var(--c))}
+.glyph.ghost svg{filter:none;opacity:.55}
+.glyph:hover svg{filter:drop-shadow(0 0 4px var(--c)) drop-shadow(0 0 16px var(--c)) brightness(1.25)}
+#map.nightmode .leaflet-tooltip{background:rgba(12,14,38,.92);color:#eef0ff;border:1px solid rgba(255,255,255,.14);box-shadow:0 4px 18px rgba(0,0,0,.5);font:11.5px var(--ui);border-radius:6px}
+#map.nightmode .leaflet-tooltip-top:before{border-top-color:rgba(12,14,38,.92)}
+#map.nightmode .homeico{color:#fff;filter:drop-shadow(0 0 4px #fff)}
+.legend svg{vertical-align:-3px;margin:0 2px 0 8px;overflow:visible}
+.legend svg:first-child{margin-left:0}
 .homeico{font-size:20px;line-height:20px;text-align:center;filter:drop-shadow(0 1px 1px #fff)}
 .picking #map{cursor:crosshair}
 @media (max-width:820px){
@@ -84,10 +103,18 @@ a{color:#0645ad}
   #mappane{height:62vh;margin-bottom:5px} #tlpane{height:170px;margin-bottom:5px} #side{height:60vh}
   .toolbar .lbl{display:none}
 }
+#map.nightmode .hublbl span{display:none;color:#c8d0ff;text-shadow:0 0 4px #0b0d24,0 0 2px #0b0d24}
 .hublbl span{position:absolute;font:10.5px var(--ui,sans-serif);color:#2f5f95;white-space:nowrap;text-shadow:0 0 3px #fff,0 0 3px #fff;pointer-events:none;transform:translate(-50%,-150%)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <filter id="nightF" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+  <feColorMatrix type="matrix" values="0.35 0.55 0.1 0 0  0.35 0.55 0.1 0 0  0.35 0.55 0.1 0 0  0 0 0 1 0" result="L"/>
+  <feComponentTransfer in="L" result="G"><feFuncR type="gamma" exponent="1.6" amplitude="1.1"/><feFuncG type="gamma" exponent="1.6" amplitude="1.1"/><feFuncB type="gamma" exponent="1.6" amplitude="1.1"/></feComponentTransfer>
+  <feGaussianBlur in="G" stdDeviation="1.6" result="BL"/><feComposite in="G" in2="BL" operator="arithmetic" k2="1" k3="0.8" result="S"/>
+  <feColorMatrix in="S" type="matrix" values="0.78 0 0 0 0.045  0 0.10 0 0 0.05  0 0 0.26 0 0.14  0 0 0 1 0"/>
+ </filter></defs></svg>
 <div class="menubar">
   <span>File</span><span>Edit</span><span>Code</span><span>View</span><span>Plots</span><span>Session</span><span>Project</span><span>Tools</span><span>Help</span>
   <span class="proj"><span class="rlogo">R</span> phd-scout</span>
@@ -128,10 +155,7 @@ a{color:#0645ad}
   <div class="pane" id="side">
     <div class="tabs"><span class="tab on">In view</span><span class="info" id="sideinfo"></span></div>
     <div class="body" id="list"></div>
-    <div class="legend">
-      days left: <i style="background:var(--u3)"></i>≤3 <i style="background:var(--u7)"></i>≤7 <i style="background:var(--u14)"></i>≤14 <i style="background:var(--u30)"></i>≤30 <i style="background:var(--u99)"></i>&gt;30 <i style="background:#fff;border:2px dashed var(--roll)"></i>rolling<br>
-      <i class="sq" style="background:var(--lab)"></i>lab <i class="sq" style="background:var(--lab);box-shadow:0 0 0 2px #e0b84c"></i>watch lab <i style="background:var(--ghost)"></i>expired · size = fit · <span class="star">★</span> my application · 🏙 dashed ring ≈ 1 h from a city hub
-    </div>
+    <div class="legend" id="legend"></div>
   </div>
 </div>
 <div id="tip"></div>
@@ -146,6 +170,7 @@ const iso=n=>new Date(n*DAY).toISOString().slice(0,10);
 const romeToday=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Rome"}).format(new Date());
 const TODAY=dn(romeToday());
 const fmt=n=>new Date(n*DAY).toLocaleDateString("en-GB",{weekday:"short",day:"2-digit",month:"short",year:"numeric",timeZone:"UTC"});
+const NIGHT=()=>document.getElementById("map").classList.contains("nightmode");
 const URG=d=>d==null?"var(--roll)":d<=3?"var(--u3)":d<=7?"var(--u7)":d<=14?"var(--u14)":d<=30?"var(--u30)":"var(--u99)";
 const CSSV=v=>v.startsWith("var(")?getComputedStyle(document.documentElement).getPropertyValue(v.slice(4,-1)).trim():v;
 const km=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return Math.round(2*R*Math.asin(Math.sqrt(x)))};
@@ -190,15 +215,30 @@ function passes(it){
 function visible(){return ITEMS.filter(it=>it.ll&&passes(it)).map(it=>({it,st:stateAt(it,S.v)})).filter(x=>x.st.show)}
 
 /* ---------- map ---------- */
+/* glyphs: position = core dot + arc of time left (60-day window) ; lab = hexagon (watch = amber, double) */
+function hexPts(c,r){return [...Array(6).keys()].map(i=>{const a=Math.PI/3*i-Math.PI/2;return (c+r*Math.cos(a)).toFixed(2)+","+(c+r*Math.sin(a)).toFixed(2)}).join(" ")}
+function glyphSVG(kind,o){ // o: {s,col,frac,rolling,ghost,mine,watch,dormant}
+  const s=o.s,c=s/2;let g="";
+  if(kind==="lab"){const r=c-1.5;
+    g+=`<polygon points="${hexPts(c,r)}" fill="${o.col}" fill-opacity=".14" stroke="${o.col}" stroke-width="1.6" stroke-linejoin="round"/>`;
+    if(o.watch)g+=`<polygon points="${hexPts(c,r+3.5)}" fill="none" stroke="${o.col}" stroke-width="1" stroke-dasharray="2 2.2" opacity=".85"/>`;
+    g+=`<circle cx="${c}" cy="${c}" r="${Math.max(1.6,s*.1)}" fill="#fff"/>`}
+  else{const r=c-1.6,core=Math.max(2.4,s*.2);
+    g+=`<circle cx="${c}" cy="${c}" r="${r}" fill="${o.col}" fill-opacity=".10" stroke="rgba(255,255,255,.22)" stroke-width="1.3" ${o.rolling?'stroke-dasharray="2 2.4"':""}/>`;
+    if(!o.rolling&&!o.ghost&&o.frac>0){const L=2*Math.PI*r,f=Math.max(.04,Math.min(1,o.frac));
+      g+=`<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="${o.col}" stroke-width="2" stroke-linecap="round" stroke-dasharray="${(L*f).toFixed(2)} ${L.toFixed(2)}" transform="rotate(-90 ${c} ${c})"/>`}
+    g+=`<circle cx="${c}" cy="${c}" r="${core}" fill="${o.col}"/><circle cx="${c}" cy="${c}" r="${core*.42}" fill="#fff" fill-opacity=".9"/>`;
+    if(o.mine)g+=`<circle cx="${c}" cy="${c}" r="${r+3.2}" fill="none" stroke="#fff" stroke-width="1.2" opacity=".9"/>`}
+  return `<svg width="${s}" height="${s}" viewBox="0 0 ${s} ${s}">${g}</svg>`}
 function markerFor(x){
-  const it=x.it,st=x.st,r=4+(it.fit||0)*1.05;
+  const it=x.it,st=x.st,s=Math.round(12+(it.fit||0)*1.5);
   if(it.kind==="lab"){
-    const watch=it.lifecycle==="watch",sz=Math.round(r*1.6);
-    return L.marker(it.ll,{icon:L.divIcon({className:"",iconSize:[sz,sz],html:`<div style="width:${sz}px;height:${sz}px;background:${CSSV("var(--lab)")};border:1.5px solid #fff;border-radius:3px;box-shadow:0 0 0 ${watch?3:1}px ${watch?"#e0b84c":"#2a5f27"}${it.lifecycle==="dormant"?";opacity:.45":""}"></div>`}),zIndexOffset:-100});
+    const watch=it.lifecycle==="watch",col=CSSV(watch?"var(--watch)":"var(--lab)"),S2=s+2;
+    return L.marker(it.ll,{icon:L.divIcon({className:"glyph"+(it.lifecycle==="dormant"?" ghost":""),iconSize:[S2,S2],html:`<div style="--c:${col}">${glyphSVG("lab",{s:S2,col,watch})}</div>`}),zIndexOffset:-100});
   }
-  const col=st.expired?CSSV("var(--ghost)"):CSSV(URG(st.days)),mine=APPS[it.id];
-  return L.circleMarker(it.ll,{radius:r,fillColor:st.days==null&&!st.expired?"#fff":col,fillOpacity:st.expired?.5:.9,
-    color:mine?"#000":st.days==null&&!st.expired?CSSV("var(--roll)"):"#fff",weight:mine?3:st.days==null?2:1.5,dashArray:st.days==null&&!st.expired?"3 2":null});
+  const rolling=st.days==null&&!st.expired,col=st.expired?CSSV("var(--ghost)"):rolling?CSSV("var(--roll)"):CSSV(URG(st.days));
+  const z=st.expired?-200:rolling?0:Math.max(0,500-(st.days||0)*4);
+  return L.marker(it.ll,{icon:L.divIcon({className:"glyph"+(st.expired?" ghost":""),iconSize:[s,s],html:`<div style="--c:${col}">${glyphSVG("pos",{s,col,frac:st.days==null?0:st.days/60,rolling,ghost:st.expired,mine:!!APPS[it.id]})}</div>`}),zIndexOffset:z});
 }
 function popup(it){
   const st=stateAt(it,S.v),a=APPS[it.id],hd=S.home&&it.ll?` · <b>${km(S.home,it.ll).toLocaleString()} km</b> from home`:"";
@@ -230,7 +270,7 @@ function drawMap(){
   const groups={};vis.forEach(x=>{const k=x.it.ll.join();(groups[k]=groups[k]||[]).push(x)});
   Object.values(groups).forEach(g=>{g.sort((a,b)=>(a.it.kind>b.it.kind)-(a.it.kind<b.it.kind)||(b.it.fit||0)-(a.it.fit||0));
     const n=g.length,R=n>1?Math.min(10+n*3.2,46):0;g.forEach((x,i)=>{x.off=n>1?[R*Math.cos(2*Math.PI*i/n-Math.PI/2),R*Math.sin(2*Math.PI*i/n-Math.PI/2)]:[0,0]});
-    if(n>1)L.circleMarker(g[0].it.ll,{radius:R,fill:false,color:"#7f95ad",weight:1,dashArray:"2 3",interactive:false}).addTo(LAYER);});
+    if(n>1)L.circleMarker(g[0].it.ll,{radius:R,fill:false,color:NIGHT()?"rgba(200,205,255,.28)":"#7f95ad",weight:1,dashArray:"2 3",interactive:false}).addTo(LAYER);});
   // expired below, urgent on top
   vis.sort((a,b)=>(b.st.expired?1:0)-(a.st.expired?1:0)||(b.it.kind==="lab")-(a.it.kind==="lab")||((b.st.days??999)-(a.st.days??999)));
   vis.forEach(x=>{const m=markerFor(x);m._base=x.it.ll;m._o=x.off;m.bindPopup(()=>popup(x.it),{maxWidth:380});
@@ -327,13 +367,16 @@ function loadHash(){const p=new URLSearchParams(location.hash.slice(1));if(p.get
 
 /* ---------- city hubs (hubs.json): ring = near_km, about 1 h commute ---------- */
 function drawHubs(){if(!map||!HUBS)return;if(HUBL){HUBL.remove();HUBL=null}if(!S.hubs)return;HUBL=L.layerGroup().addTo(map);
-  const C={0:"#c0392b",1:"#2f6fb0",2:"#4a8fd0",3:"#8fb3d9"};
+  const C=NIGHT()?{0:"#ff4d7a",1:"#7aa2ff",2:"#6d8fe0",3:"#5a6fb0"}:{0:"#c0392b",1:"#2f6fb0",2:"#4a8fd0",3:"#8fb3d9"};
   for(const [n,h] of Object.entries(HUBS.hubs||{})){
     L.circle(h.latlon,{radius:HUBS.near_km*1000,color:C[h.tier],weight:1,dashArray:"4 4",fill:true,fillOpacity:.04,interactive:false}).addTo(HUBL);
     L.circle(h.latlon,{radius:HUBS.in_km*1000,color:C[h.tier],weight:1,fillOpacity:.07,interactive:false}).addTo(HUBL);
     L.marker(h.latlon,{interactive:false,icon:L.divIcon({className:"hublbl",html:`<span>🏙 ${esc(n)}</span>`,iconSize:[0,0]})}).addTo(HUBL)}
   HUBL.eachLayer(l=>l.bringToBack&&l.bringToBack())}
 
+function drawLegend(){const g=(k,o)=>glyphSVG(k,{s:14,...o}),C=v=>CSSV(v);
+  $("#legend").innerHTML=`days left (arc = time left of 60 d): ${[["var(--u3)","≤3"],["var(--u7)","≤7"],["var(--u14)","≤14"],["var(--u30)","≤30"],["var(--u99)",">30"]].map(([v,l],i)=>g("pos",{col:C(v),frac:[.05,.12,.23,.5,.9][i]})+l).join(" ")} ${g("pos",{col:C("var(--roll)"),rolling:true})}rolling<br>`+
+   `${g("lab",{col:C("var(--lab)")})}lab ${g("lab",{col:C("var(--watch)"),watch:true})}watch lab ${g("pos",{col:C("var(--ghost)"),ghost:true})}expired ${g("pos",{col:C("var(--u99)"),frac:.6,mine:true})}my application · size = fit · 🏙 dashed ring ≈ 1 h from a city hub`}
 /* ---------- home + fit + calendar ---------- */
 function drawHome(){if(HOMEMK){HOMEMK.remove();HOMEMK=null}if(S.home)HOMEMK=L.marker(S.home,{icon:L.divIcon({className:"homeico",html:"⌂",iconSize:[20,20]}),title:"home (click Home to move, shift-click Home to clear)"}).addTo(map);$("#b-home").classList.toggle("on",!!S.home)}
 $("#b-home").onclick=e=>{if(e.shiftKey){S.home=null;localStorage.removeItem("phdscout.home");drawHome();drawList();return}
@@ -370,11 +413,16 @@ window.track=id=>{const k="phdscout.sel",s=new Set(JSON.parse(localStorage.getIt
   const nx=seen.filter(s=>s.deadline&&dn(s.deadline)>=TODAY).sort((a,b)=>a.deadline.localeCompare(b.deadline))[0];
   if(nx){const d=dn(nx.deadline)-TODAY;$("#nextdl").innerHTML=`next deadline: <b style="color:${CSSV(URG(d))}">${d===0?"today":d+"d"}</b> ${esc(nx.title.slice(0,48))}${nx.title.length>48?"…":""}`}
   map=L.map("map",{zoomSnap:.5,worldCopyJump:true}).setView([52,10],4);
-  const osm=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const night=L.layerGroup([
+    L.tileLayer("https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png",{maxNativeZoom:8,maxZoom:19,className:"night",attribution:'Night lights: <a href="https://earthdata.nasa.gov/gibs">NASA GIBS</a> VIIRS Black Marble'}),
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,className:"nightlbl",attribution:"Labels &copy; Esri"})]).addTo(map);
+  const osm=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});
   const gray=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"});
   const topo=L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, SRTM | &copy; <a href="https://opentopomap.org">OpenTopoMap</a>'});
-  L.control.layers({"OpenStreetMap":osm,"Light gray (Esri)":gray,"Terrain (OpenTopoMap)":topo},null,{position:"topright"}).addTo(map);L.control.scale({imperial:false}).addTo(map);
-  drawHubs();LAYER=L.layerGroup().addTo(map);map.on("zoomend viewreset",place);map.on("moveend",drawList);
+  $("#map").classList.add("nightmode");
+  map.on("baselayerchange",e=>{$("#map").classList.toggle("nightmode",e.layer===night);drawHubs();drawMap()});
+  L.control.layers({"Night lights (default)":night,"OpenStreetMap":osm,"Light gray (Esri)":gray,"Terrain (OpenTopoMap)":topo},null,{position:"topright"}).addTo(map);L.control.scale({imperial:false}).addTo(map);
+  drawHubs();drawLegend();LAYER=L.layerGroup().addTo(map);map.on("zoomend viewreset",place);map.on("moveend",drawList);
   try{S.home=JSON.parse(localStorage.getItem("phdscout.home"))}catch(e){}drawHome();
   fix();loadHash();setV(Math.max(T0,Math.min(T1,S.v)),true);fitAll();addEventListener("hashchange",()=>{fix();loadHash();setV(S.v,true)});
 })();
