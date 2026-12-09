@@ -167,14 +167,6 @@
   "industrial": false,
   "pref": true
  },
- "uva-amlab-symmetries-deep-learning": {
-  "hub": "Amsterdam",
-  "km": 0,
-  "where": "in",
-  "tier": 1,
-  "industrial": false,
-  "pref": true
- },
  "polito-phd-42cycle-third-session": {
   "hub": "Turin",
   "km": 0,
@@ -204,6 +196,14 @@
   "km": 0,
   "where": "in",
   "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "uva-amlab-symmetries-deep-learning": {
+  "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
   "industrial": false,
   "pref": true
  },

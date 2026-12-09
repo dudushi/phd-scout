@@ -1,7 +1,8 @@
-# Archive (updated 2026-12-08)
+# Archive (updated 2026-12-09)
 
 Positions whose deadline passed or that went stale. They are never re-reported as new. Calls with fit >= 7 keep their lab on the watch list in LABS.md.
 
 | Archived | Fit | Title | Lab / PI | City | Country | Deadline | Reason | Lab kept? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | 4 | [Multiple PhD Positions in Symmetries and their Breaking in Deep Learning](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) | AMLab; Dr. N. Iqbal (Simons Foundation grant) | Amsterdam | Netherlands | 2026-12-08 | deadline passed | no |
 | 2026-12-08 | 8 | [MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)](https://mcml.ai/opportunities/) | Munich Center for Machine Learning (TUM + LMU) | Munich | Germany | 2026-12-07 | deadline passed | yes (watch) |

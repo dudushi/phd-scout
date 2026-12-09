@@ -16,14 +16,6 @@ D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
 NEW=[
-dict(id="polito-phd-42cycle-third-session",title="PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI)",lab="Politecnico di Torino doctoral school (DAUIN / DIST etc.)",institution="Politecnico di Torino",city="Turin",country="Italy",url="https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso",deadline="2027-02-15",fit=7,chances="Medium",source="other (university call page)",topics=["remote sensing","computer vision","graph ml"],industrial=False,
- topic="Third session of the 42nd-cycle general call (window 14 Jan - 15 Feb 2027, 2 PM CET, start 1 June 2027). Themed scholarships (e.g. Fondazione CRT GeoAI / remote sensing, AI-based algorithms) are listed on the research-proposals pages; the exact seats open in this session were not verified.",
- why=["Kevin's own university and current city (tier-0 hub); GeoAI / remote-sensing themed scholarships exist at DIST and match his deforestation papers.","Italian rankings weigh final-degree grade (96/110 is average-to-modest) plus titles: two first-author papers and a PUC-Rio thesis help, but a supervisor who wants him matters most.","Gap: which themed seats are still open in session 3 is unverified; check the seat table and contact a PI first."],
- emph="Two first-author papers (JSTARS, ISPRS) and the L2R4D work; name a specific Polito supervisor before applying."),
-dict(id="edinburgh-cdt-ml-systems-2027",title="CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)",lab="UKRI CDT in Machine Learning Systems",institution="University of Edinburgh",city="Edinburgh",country="United Kingdom",url="https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems",deadline="2026-12-14",fit=6,chances="Low",source="other (university programme page)",topics=["bayesian ml"],industrial=False,
- topic="Four-year fully funded PhD programme (stipend, fees incl. overseas, travel grant) on ML systems; first-stage applications close 14 Dec 2026, entry September 2027.",
- why=["Funded, includes overseas fees; cohort programme with industry links.","Focus is ML systems (efficiency, hardware, compilers), only partly overlapping Kevin's modelling-side work (dense prediction, ranking, GNNs).","Highly competitive Edinburgh programme; international visa fees not covered."],
- emph="HPC / vLLM experience and efficient dense-prediction training."),
 ]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
@@ -247,13 +239,16 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: jobRxiv. Lifecycle: 1 archived (MCML matchmaking call, applied), 1 lab promoted to watch (MCML). Blocked tonight: LinkedIn guest 429 on about 12 of 32 queries, egu.eu job 8037 gone, jobs.ac.uk 403, helmholtz.ai/careers 404.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
+dig=f"# PhD digest {TS}\n\n**{len(NEW)} new verified positions, {len(LABS_NEW)} new labs. New channel: Innovation Fund Denmark Industrial PhD + ABG (CIFRE). Archived tonight: 1 (UvA symmetries call, applied). Labs now on watch: 0 new. Profile changed: rescore_all (all open fits re-checked against profile.md; no change needed, theory-side fits already counted). Blocked: LinkedIn guest 429 on most queries (Austria/Switzerland/Germany), EPFL/UZH/EGU ads gone, Safran 403, DKFZ 404.**\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"\n## New positions (by fit)\n"+"".join(pos_md(s,byid[s["id"]]) for s in open_pos if s["id"] in byid)
 dig+="## New labs on your path (Track A)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsA)+"\n## New directions to consider (Track B)\n"+"".join(f"- **{l['pi']}** ({l['institution']}, {l.get('city') or CITY.get(l['institution'],'')}, fit {l['fit']}): {l['why']} Hook: {l['hook']}\n" for l in newlabsB)
 dig+="""
 ## New channel tonight
-jobRxiv (jobrxiv.org): reachable; front page lists mostly postdocs/PI roles, 0 useful PhD hits tonight (one chemistry PhD, off-topic). Kept as low-yield. Also found: Polito 42nd-cycle session calendar (third session closes 15 Feb 2027), Edinburgh ML Systems CDT.
+Innovation Fund Denmark Industrial PhD (reachable; no open call list, rolling company-driven applications) and ABG CIFRE offers via search (Safran CIFRE foundation models for dynamical systems, EDF, Constellium: not opened or domain-heavy, 0 verified hits). Programme checks tonight: ELLIS central call closed 31 Oct 2026 (next ~Oct 2027), IMPRS-IS closed 15 Nov (reopens 15 Sep 2027), Gatsby UCL closed 9 Nov, BIFOLD closed (watch Jan 2027), AITHYRA closed 1 Nov, DKFZ agentic-AI medical imaging closed 2 Dec.
 
 ## Unverified leads (not in the table)
+- DTU Wind PhD "Trustworthy and Cyber-Resilient Grid Intelligence" (LinkedIn 4498525311; power systems, deadline unknown, ML-core unclear).
+- Safran CIFRE "physical foundation models for dynamical-system identification" (time-series FM, strong topical fit ~8; official page 403, deadline unknown): manual check recommended.
+- EDF / Constellium / Phimeca CIFREs: domain-heavy, not opened.
 - KIT "PhD Position (w/m/d) Intelligent & Responsible Information Systems" (LinkedIn job 4496284396): detail page blocked by authwall; official page not opened.
 - Chalmers doctoral student in Neuro-Symbolic AI for Molecular Discovery (LinkedIn): low fit, not opened.
 - DTU PhD scholarship AI-supported product architecture / logistics (LinkedIn): low fit, not opened.
@@ -284,7 +279,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Italian National PhD in AI portal (phd-ai.it). Archived 0, watch 0. Blocked: LinkedIn guest partly 429, phd.tech.au.dk 404.**
+**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Innovation Fund Denmark / ABG. Archived 1, watch 0. Blocked: LinkedIn guest mostly 429.**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""

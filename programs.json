@@ -22,29 +22,29 @@
    "institution": "ELLIS",
    "city": "(Europe-wide)",
    "country": "(Europe)",
-   "url": "https://ellis.eu/phd-postdoc",
+   "url": "https://ellis.eu/news/ellis-phd-program-call-for-applications-2026",
    "typical_window": "opens ~Oct, deadline ~mid Nov",
-   "url_verified": false,
-   "status": "unknown",
-   "current_deadline": null,
-   "last_checked": null,
+   "url_verified": true,
+   "status": "closed",
+   "current_deadline": "2026-10-31",
+   "last_checked": "2026-12-09",
    "position_id": null,
-   "notes": ""
+   "notes": "2026 central call closed 31 Oct 2026 (referees to 25 Nov); next portal expected ~Oct 2027 (inference)"
   },
   {
    "id": "imprs-is",
-   "name": "IMPRS for Intelligent Systems (MPI-IS + Stuttgart + Tübingen)",
+   "name": "IMPRS for Intelligent Systems (MPI-IS + Stuttgart + T\u00fcbingen)",
    "institution": "Max Planck Institute for Intelligent Systems",
-   "city": "Tübingen",
+   "city": "T\u00fcbingen",
    "country": "Germany",
    "url": "https://imprs.is.mpg.de/",
    "typical_window": "opens ~Sep-Oct, deadline ~Nov",
-   "url_verified": false,
-   "status": "unknown",
-   "current_deadline": null,
-   "last_checked": null,
+   "url_verified": true,
+   "status": "closed",
+   "current_deadline": "2026-11-15",
+   "last_checked": "2026-12-09",
    "position_id": null,
-   "notes": ""
+   "notes": "2027 round closed 15 Nov 2026; portal reopens 15 Sep 2027"
   },
   {
    "id": "cls",
@@ -93,9 +93,9 @@
   },
   {
    "id": "tue-ai",
-   "name": "Tübingen AI Center / University of Tübingen ML PhD calls",
-   "institution": "University of Tübingen",
-   "city": "Tübingen",
+   "name": "T\u00fcbingen AI Center / University of T\u00fcbingen ML PhD calls",
+   "institution": "University of T\u00fcbingen",
+   "city": "T\u00fcbingen",
    "country": "Germany",
    "url": "https://tuebingen.ai/",
    "typical_window": "varies; check each autumn and spring",
@@ -110,7 +110,7 @@
    "id": "cispa",
    "name": "CISPA Helmholtz Center PhD (incl. trustworthy ML)",
    "institution": "CISPA",
-   "city": "Saarbrücken",
+   "city": "Saarbr\u00fccken",
    "country": "Germany",
    "url": "https://cispa.de/en/jobs",
    "typical_window": "rolling",
@@ -123,9 +123,9 @@
   },
   {
    "id": "saarbruecken-gscs",
-   "name": "Saarbrücken Graduate School of Computer Science",
+   "name": "Saarbr\u00fccken Graduate School of Computer Science",
    "institution": "Saarland University",
-   "city": "Saarbrücken",
+   "city": "Saarbr\u00fccken",
    "country": "Germany",
    "url": "https://gradschool.cs.uni-saarland.de/",
    "typical_window": "rolling / several deadlines a year",
@@ -267,9 +267,9 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-09",
    "position_id": null,
-   "notes": ""
+   "notes": "Gatsby Unit PhD 2027 entry closed 9 Nov 2026 (UCL, London; theory ML/neuro)"
   },
   {
    "id": "oxford-aims",
@@ -348,8 +348,8 @@
   },
   {
    "id": "unito-phd",
-   "name": "Università di Torino PhD calls (incl. Computer Science, Modeling and Data Science)",
-   "institution": "Università di Torino",
+   "name": "Universit\u00e0 di Torino PhD calls (incl. Computer Science, Modeling and Data Science)",
+   "institution": "Universit\u00e0 di Torino",
    "city": "Turin",
    "country": "Italy",
    "url": "https://en.unito.it/research/phd",
@@ -394,7 +394,7 @@
   {
    "id": "bicocca-phd",
    "name": "Milano-Bicocca PhD calls (Computer Science, Statistics and Data Science)",
-   "institution": "Università di Milano-Bicocca",
+   "institution": "Universit\u00e0 di Milano-Bicocca",
    "city": "Milan",
    "country": "Italy",
    "url": "https://en.unimib.it/education/phd",
@@ -480,6 +480,36 @@
    "last_checked": null,
    "position_id": null,
    "notes": ""
+  },
+  {
+   "id": "gatsby-ucl",
+   "name": "Gatsby Unit PhD Programme (UCL)",
+   "institution": "UCL",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/gatsby-unit-phd-programme",
+   "typical_window": "deadline ~early Nov",
+   "url_verified": true,
+   "status": "closed",
+   "current_deadline": "2026-11-09",
+   "last_checked": "2026-12-09",
+   "position_id": null,
+   "notes": "Full funding any nationality; theory ML / neuroscience"
+  },
+  {
+   "id": "bifold-gs",
+   "name": "BIFOLD Graduate School (TU Berlin)",
+   "institution": "TU Berlin / BIFOLD",
+   "city": "Berlin",
+   "country": "Germany",
+   "url": "https://bifold.berlin/",
+   "typical_window": "call ~Jan-Feb, start Oct",
+   "url_verified": true,
+   "status": "closed",
+   "current_deadline": "2026-02-13",
+   "last_checked": "2026-12-09",
+   "position_id": null,
+   "notes": "10 funded PhDs in ML & data management; 2026 call closed 13 Feb 2026; watch for the 2027 call in Jan 2027"
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Labs and professors (updated 2026-12-08)
+# Labs and professors (updated 2026-12-09)
 
 ## Top 10 to email this month
 1. **Xiaoxiang Zhu** (TU Munich, fit 9): Ranking-based prioritisation (L2R4D) as a loss for foundation-model fine-tuning on multimodal Sentinel stacks.

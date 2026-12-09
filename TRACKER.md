@@ -1,4 +1,4 @@
-# Open positions (updated 2026-12-08)
+# Open positions (updated 2026-12-09)
 
 | Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |
 |---|---|---|---|---|---|---|---|---|---|
@@ -23,7 +23,6 @@
 | 5 | Medium | Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW) | Prof. M. Johansson, EECS | Stockholm | Sweden | 🏙 Stockholm | 2027-01-15 | LinkedIn job + KTH vacancies | [link](https://www.kth.se/lediga-jobb/992485?l=en) |
 | 5 | Medium | PhD Scholarship: Modelling of peatland surface displacements from InSAR observations | Dr. A. Hrysiewicz, School of Earth Sciences | Dublin | Ireland | 🏙 Dublin | not stated | other (EGU jobs board, new channel) | [link](https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/) |
 | 5 | Low | Doctoral Position in Statistical Network Modeling | Prof. C. Stadtfeld, Social Networks Lab | Zurich | Switzerland | 🏙 Zurich | not stated | other (ETH jobs portal) | [link](https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza) |
-| 4 | Low | Multiple PhD Positions in Symmetries and their Breaking in Deep Learning | AMLab; Dr. N. Iqbal (Simons Foundation grant) | Amsterdam | Netherlands | 🏙 Amsterdam | 2026-12-08 | other (AcademicTransfer) | [link](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) |
 | 4 | Medium | Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES) | Assoc. Prof. Z. Kalantari / G. Taheri, SEED | Stockholm | Sweden | 🏙 Stockholm | 2026-12-24 | other (KTH vacancies, new channel) | [link](https://www.kth.se/lediga-jobb/991900?l=en) |
 | 4 | Low | PhD Student in AI: Causal Modelling and Multi-Agent Systems (SNSF Formal Epistemology of Human-AI Interactions) | IDSIA USI-SUPSI | Lugano | Switzerland | 🏙 ~63 km from Milan | not stated | LinkedIn job | [link](https://ch.linkedin.com/jobs/view/phd-student-in-artificial-intelligence-causal-modelling-and-multi-agent-systems-at-university-of-applied-sciences-and-arts-of-southern-switzerland-4496314763) |
 | 3 | Medium | PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) | Prof. A. Marchesi | Milan | Italy | 🏙 Milan | 2026-12-31 | other (ELLIS jobs) | [link](https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory) |
