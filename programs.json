@@ -33,9 +33,9 @@
   },
   {
    "id": "imprs-is",
-   "name": "IMPRS for Intelligent Systems (MPI-IS + Stuttgart + T\u00fcbingen)",
+   "name": "IMPRS for Intelligent Systems (MPI-IS + Stuttgart + Tübingen)",
    "institution": "Max Planck Institute for Intelligent Systems",
-   "city": "T\u00fcbingen",
+   "city": "Tübingen",
    "country": "Germany",
    "url": "https://imprs.is.mpg.de/",
    "typical_window": "opens ~Sep-Oct, deadline ~Nov",
@@ -84,18 +84,18 @@
    "country": "Switzerland",
    "url": "https://www.epfl.ch/education/phd/edic-computer-and-communication-sciences/",
    "typical_window": "two deadlines: ~15 Dec and ~15 Apr",
-   "url_verified": false,
-   "status": "unknown",
-   "current_deadline": null,
-   "last_checked": null,
+   "url_verified": true,
+   "status": "closed",
+   "current_deadline": "2026-12-01",
+   "last_checked": "2026-12-10",
    "position_id": null,
-   "notes": ""
+   "notes": "Official pages conflict (1 Dec vs 15 Dec 2026); next round 15 Apr 2027. Verify on the portal."
   },
   {
    "id": "tue-ai",
-   "name": "T\u00fcbingen AI Center / University of T\u00fcbingen ML PhD calls",
-   "institution": "University of T\u00fcbingen",
-   "city": "T\u00fcbingen",
+   "name": "Tübingen AI Center / University of Tübingen ML PhD calls",
+   "institution": "University of Tübingen",
+   "city": "Tübingen",
    "country": "Germany",
    "url": "https://tuebingen.ai/",
    "typical_window": "varies; check each autumn and spring",
@@ -110,7 +110,7 @@
    "id": "cispa",
    "name": "CISPA Helmholtz Center PhD (incl. trustworthy ML)",
    "institution": "CISPA",
-   "city": "Saarbr\u00fccken",
+   "city": "Saarbrücken",
    "country": "Germany",
    "url": "https://cispa.de/en/jobs",
    "typical_window": "rolling",
@@ -123,9 +123,9 @@
   },
   {
    "id": "saarbruecken-gscs",
-   "name": "Saarbr\u00fccken Graduate School of Computer Science",
+   "name": "Saarbrücken Graduate School of Computer Science",
    "institution": "Saarland University",
-   "city": "Saarbr\u00fccken",
+   "city": "Saarbrücken",
    "country": "Germany",
    "url": "https://gradschool.cs.uni-saarland.de/",
    "typical_window": "rolling / several deadlines a year",
@@ -342,14 +342,14 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-10",
    "position_id": null,
-   "notes": ""
+   "notes": "43rd cycle call not yet published (2026-12-10); 42nd cycle call was dated March 2026."
   },
   {
    "id": "unito-phd",
-   "name": "Universit\u00e0 di Torino PhD calls (incl. Computer Science, Modeling and Data Science)",
-   "institution": "Universit\u00e0 di Torino",
+   "name": "Università di Torino PhD calls (incl. Computer Science, Modeling and Data Science)",
+   "institution": "Università di Torino",
    "city": "Turin",
    "country": "Italy",
    "url": "https://en.unito.it/research/phd",
@@ -372,7 +372,7 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-10",
    "position_id": null,
    "notes": ""
   },
@@ -394,7 +394,7 @@
   {
    "id": "bicocca-phd",
    "name": "Milano-Bicocca PhD calls (Computer Science, Statistics and Data Science)",
-   "institution": "Universit\u00e0 di Milano-Bicocca",
+   "institution": "Università di Milano-Bicocca",
    "city": "Milan",
    "country": "Italy",
    "url": "https://en.unimib.it/education/phd",
@@ -510,6 +510,21 @@
    "last_checked": "2026-12-09",
    "position_id": null,
    "notes": "10 funded PhDs in ML & data management; 2026 call closed 13 Feb 2026; watch for the 2027 call in Jan 2027"
+  },
+  {
+   "id": "nerc-gw4-dtp",
+   "name": "NERC GW4+ DTP (Exeter, Bath, Bristol, Cardiff, Plymouth) PhD studentships, 2027 entry",
+   "institution": "GW4 Alliance",
+   "city": "Exeter",
+   "country": "United Kingdom",
+   "url": "https://www.exeter.ac.uk/study/funding/award/?id=6071",
+   "typical_window": "posted Nov, deadline early Jan",
+   "url_verified": true,
+   "status": "open",
+   "current_deadline": "2027-01-07",
+   "last_checked": "2026-12-10",
+   "position_id": "exeter-nerc-gw4-ml-weather-building-blocks",
+   "notes": "Only ML-core projects interest Kevin (Exeter weather ML; Bristol AI emission emulation unverified); limited international places, EU applicants pay visa costs."
   }
  ]
 }

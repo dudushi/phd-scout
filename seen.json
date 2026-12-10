@@ -425,5 +425,40 @@
   "industrial": false,
   "kind": "program call",
   "notes": "Deadline 8 Jan 2027 15:00 CET; referees' letters by 12 Jan 2027 23:59 CET. Apply at https://apply.ista.ac.at/phd_open_call_2027 (desktop only). Documents: CV, statement of purpose, 3 short answers (ranked groups; one ISTA paper by DOI and why; most meaningful research experience), all transcripts and diplomas, 3 referees. Start 15 Sep 2027, fully funded. Very competitive and holistic: research experience and letters weigh a lot."
+ },
+ {
+  "id": "exeter-nerc-gw4-ml-weather-building-blocks",
+  "title": "NERC GW4+ DTP PhD studentship (Sept 2027 entry): Machine Learning the Building Blocks of the Weather Forecast",
+  "lab": "Jemma Shipton (Exeter), John Thuburn, Eike Mueller (Bath); CASE partner Met Office",
+  "url": "https://www.exeter.ac.uk/study/funding/award/?id=6071",
+  "first_seen": "2026-12-10",
+  "deadline": "2027-01-07",
+  "fit": 6,
+  "chances": "Low",
+  "country": "United Kingdom",
+  "source": "other (WebSearch / Exeter funding page)",
+  "institution": "University of Exeter",
+  "city": "Exeter",
+  "topics": [
+   "time series",
+   "remote sensing"
+  ]
+ },
+ {
+  "id": "umcg-phd-safe-semi-autonomous-ai-radiology",
+  "title": "PhD position: Safe deployment of semi-autonomous AI in radiology (prostate MRI)",
+  "lab": "Dr. ir. Christian Roest, UMCG Radiology (with Radboudumc, Univ. Groningen)",
+  "url": "https://www.academictransfer.com/nl/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology",
+  "first_seen": "2026-12-10",
+  "deadline": "2027-01-06",
+  "fit": 5,
+  "chances": "Medium",
+  "country": "Netherlands",
+  "source": "other (WebSearch / AcademicTransfer)",
+  "institution": "University Medical Center Groningen",
+  "city": "Groningen",
+  "topics": [
+   "computer vision"
+  ]
  }
 ]

@@ -191,6 +191,22 @@
   "industrial": false,
   "pref": true
  },
+ "exeter-nerc-gw4-ml-weather-building-blocks": {
+  "hub": "London",
+  "km": 253,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "umcg-phd-safe-semi-autonomous-ai-radiology": {
+  "hub": "Amsterdam",
+  "km": 147,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
