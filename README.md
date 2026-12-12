@@ -2,7 +2,7 @@
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run 2026-12-12: 5 new positions, 4 new labs, new channel: Informatics Europe (blocked) / GW4+ DTP. Archived 0, watch 0. Blocked: LinkedIn guest mostly 429, Informatics Europe challenge.**
+**Last run 2026-12-12: 5 new positions, 4 new labs, new channel: ApplyKite aggregator. Archived 1, watch 1. Blocked: LinkedIn guest 11 of 28 requests (429), jobbank.dk, applykite, Cambridge/AZ page (403).**
 
 ## Closing soon (<=14 days)
 - **2026-12-14** (2 d): [CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)](https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems) (University of Edinburgh), fit 6, chances Low
@@ -185,12 +185,12 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 - Nils M. Kriege (0.024)
 
 **Communities:**
-- C0: topics graph ML; members: Christoph Stadtfeld, SAP Labs France, Julia Vogt, ETH Zurich, ETH Zurich, University of Amsterdam, DFKI, Norwegian University of 
-- C1: topics Bayesian ML; members: Forschungszentrum Julich, University of Edinburgh, Marco Mondelli, Aarhus University (Roski, Christoph H. Lampert, Francesco Locatello, SUPSI, Pedro Carvalho / Julian Merder
-- C2: topics remote sensing; members: Aarhus University, Munich Center for Machine Learning (TUM + LMU), Andrea Nascetti, Alexis Hrysiewicz, University College Dubli, Politecnico di Torino, Milad Asgarimehr / Ehsan Forootan, University of Exeter
-- C3: topics time series; members: Shervin Bagheri, Tony Lindeberg, Christian Reimers / Markus Reichstein, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Martin Trapp
-- C4: topics computer vision, learning-to-rank; members: Robert Bosch GmbH (Bosch, Milestone Systems, University of Amsterdam, University Medical Cente, Francois Bremond, Evangelos Kanoulas, Tampere University / ELL, Inria Centre at Universi
-- C5: topics -; members: Alexandros Iosifidis, Tampere University
+- C0: topics graph ML; members: Christoph Stadtfeld, Norwegian University of , Reza Mohammadi, University of Amsterdam, SAP Labs France, Julia Vogt, ETH Zurich, ETH Zurich
+- C1: topics Bayesian ML; members: Forschungszentrum Julich, Aarhus University (Roski, SUPSI, Institute of Science and, Marco Mondelli, Politecnico di Milano, University of Edinburgh, Francesco Locatello
+- C2: topics remote sensing; members: Andrea Nascetti, KTH Royal Institute of T, Xiaoxiang Zhu, University College Dubli, University of Exeter, Milad Asgarimehr / Ehsan Forootan, Aarhus University, Politecnico di Torino
+- C3: topics time series; members: KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, Christian Reimers / Markus Reichstein, KTH Royal Institute of T, KTH Royal Institute of T
+- C4: topics computer vision, learning-to-rank; members: Robert Bosch GmbH (Bosch, Tampere University / ELL, University Medical Cente, University of Amsterdam, Milestone Systems, Inria Centre at Universi, Evangelos Kanoulas, Francois Bremond
+- C5: topics -; members: Tampere University, Alexandros Iosifidis
 
 **Positions whose lab sits in Kevin's own community:** University of Amsterdam, Milestone Systems, Tampere University / ELL, Robert Bosch GmbH (Bosch, Inria Centre at Universi, University Medical Cente
 

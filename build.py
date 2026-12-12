@@ -293,7 +293,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: Informatics Europe (blocked) / GW4+ DTP. Archived 0, watch 0. Blocked: LinkedIn guest mostly 429, Informatics Europe challenge.**
+**Last run {TS}: {len(NEW)} new positions, {len(LABS_NEW)} new labs, new channel: ApplyKite aggregator. Archived 1, watch 1. Blocked: LinkedIn guest 11 of 28 requests (429), jobbank.dk, applykite, Cambridge/AZ page (403).**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""
