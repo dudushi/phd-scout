@@ -13,7 +13,7 @@
   ],
   "page_url": "https://www.asg.ed.tum.de/sipeo/jobs",
   "openings_page": "https://www.asg.ed.tum.de/sipeo/jobs",
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-12",
   "status": "no opening visible on page tonight; apply via MCML",
   "topics": [
    "remote sensing",
@@ -24,7 +24,7 @@
   "first_seen": "2026-12-04",
   "city": "Munich",
   "lifecycle": "active",
-  "next_check": "2026-12-11"
+  "next_check": "2026-12-19"
  },
  {
   "id": "kanoulas-evangelos",
@@ -40,7 +40,7 @@
   ],
   "page_url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
   "openings_page": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-12",
   "status": "recruiting (deadline 2027-01-15)",
   "topics": [
    "learning-to-rank",
@@ -51,7 +51,7 @@
   "first_seen": "2026-12-04",
   "city": "Amsterdam",
   "lifecycle": "active",
-  "next_check": "2026-12-11"
+  "next_check": "2026-12-19"
  },
  {
   "id": "trapp-martin",
@@ -67,7 +67,7 @@
   ],
   "page_url": "https://www.kth.se/lediga-jobb/993487?l=en",
   "openings_page": "https://www.kth.se/lediga-jobb/993487?l=en",
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-12",
   "status": "recruiting: WASP PhD in Probabilistic ML, deadline 2027-01-15 (verified)",
   "topics": [
    "bayesian ml"
@@ -76,7 +76,7 @@
   "first_seen": "2026-12-04",
   "city": "Stockholm",
   "lifecycle": "active",
-  "next_check": "2026-12-11"
+  "next_check": "2026-12-19"
  },
  {
   "id": "nascetti-andrea",
@@ -359,9 +359,18 @@
   ],
   "hook": "Learned retrieval of vegetation water content from GNSS-R with calibrated uncertainty.",
   "city": "Copenhagen",
-  "lifecycle": "active",
+  "lifecycle": "watch",
   "first_seen": "2026-12-05",
-  "next_check": "2026-12-19"
+  "next_check": "2026-12-19",
+  "past_calls": [
+   {
+    "id": "aau-phd-forest-drought-gnss-r-frond",
+    "title": "PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)",
+    "deadline": "2026-12-11",
+    "fit": 7,
+    "url": "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469"
+   }
+  ]
  },
  {
   "id": "kriege-nils-univie",
@@ -422,5 +431,108 @@
   ],
   "lifecycle": "watch",
   "next_check": "2026-12-15"
+ },
+ {
+  "id": "iosifidis-alexandros-tampere",
+  "pi": "Alexandros Iosifidis",
+  "lab": "Computational Intelligence group (COIN)",
+  "institution": "Tampere University",
+  "country": "Finland",
+  "track": "A",
+  "fit": 7,
+  "why": "Professor of Machine Learning since 2025 and ELLIS Institute Finland PI; works on deep learning for structured data (time series, graphs, multimodal) with vision and finance applications, close to Kevin's GNN and time-series work. Currently hiring (call closes 15 Dec 2026).",
+  "recent_papers": [
+   "A Survey on State-of-the-art Deep Learning Applications and Challenges (arXiv 2403.17561)",
+   "recent 2026 titles not verified; see group page"
+  ],
+  "page_url": "https://www.tuni.fi/en/research/computational-intelligence-group-coin",
+  "openings_page": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230",
+  "last_checked": "2026-12-12",
+  "status": "recruiting (deadline 2026-12-15)",
+  "topics": [
+   "graph ml",
+   "time series"
+  ],
+  "hook": "Time-series patching / non-uniform tokenization for foundation models with uncertainty-aware ranking losses.",
+  "city": "Tampere",
+  "lifecycle": "active",
+  "first_seen": "2026-12-12"
+ },
+ {
+  "id": "lampert-christoph-ista",
+  "pi": "Christoph H. Lampert",
+  "lab": "Lampert group (trustworthy ML)",
+  "institution": "Institute of Science and Technology Austria (ISTA)",
+  "country": "Austria",
+  "track": "A",
+  "fit": 7,
+  "why": "Computer vision and trustworthy-ML group at ISTA; 2026 listing shows federated learning work with unlabeled clients. Recruits through the ISTA PhD call (deadline 8 Jan 2027).",
+  "recent_papers": [
+   "Federated Learning with Unlabeled Clients: Personalization Can Happen in Low Dimensions (ICML 2026, per ISTA Research Explorer)",
+   "Sink vs. diagonal patterns as mechanisms for attention switch and oversmoothing prevention (with Mondelli, 2026, per ISTA listing)"
+  ],
+  "page_url": "https://ista.ac.at/en/lampert-group",
+  "openings_page": "https://phd.pages.ista.ac.at/apply/",
+  "last_checked": "2026-12-12",
+  "status": "ISTA PhD call open to 2027-01-08",
+  "topics": [
+   "computer vision",
+   "bayesian ml"
+  ],
+  "hook": "Calibrated ranking of spatial predictions under distribution shift across regions (federated / multi-site EO).",
+  "city": "Klosterneuburg",
+  "lifecycle": "active",
+  "first_seen": "2026-12-12"
+ },
+ {
+  "id": "locatello-francesco-ista",
+  "pi": "Francesco Locatello",
+  "lab": "Locatello group (causal representation learning)",
+  "institution": "Institute of Science and Technology Austria (ISTA)",
+  "country": "Austria",
+  "track": "B",
+  "fit": 7,
+  "why": "Causal representation learning and identifiability (ICML / NeurIPS 2026 papers on sparse autoencoders and causal learning with invariance). Kevin's Bayesian and graph background plus real-world EO data is an edge over purely theoretical applicants. Hiring via ISTA call.",
+  "recent_papers": [
+   "Toward Identifiable Sparse Autoencoders (ICML 2026, per ISTA listing)",
+   "Causal learning with the invariance principle (NeurIPS 2026, with Montagna, per ISTA listing)"
+  ],
+  "page_url": "https://research-explorer.ista.ac.at/",
+  "openings_page": "https://phd.pages.ista.ac.at/apply/",
+  "last_checked": "2026-12-12",
+  "status": "ISTA PhD call open to 2027-01-08",
+  "topics": [
+   "bayesian ml",
+   "graph ml"
+  ],
+  "hook": "Causal discovery on spatio-temporal deforestation drivers using identifiable representations.",
+  "city": "Klosterneuburg",
+  "lifecycle": "active",
+  "first_seen": "2026-12-12"
+ },
+ {
+  "id": "mondelli-marco-ista",
+  "pi": "Marco Mondelli",
+  "lab": "Mondelli group (theory of ML and high-dimensional inference)",
+  "institution": "Institute of Science and Technology Austria (ISTA)",
+  "country": "Austria",
+  "track": "B",
+  "fit": 6,
+  "why": "Theory of deep learning and inference (2026 ICML papers on pretraining and fine-tuning, performative learning). Kevin's Bayesian inference and ranking-loss experience gives a concrete empirical testbed. Hiring via ISTA call.",
+  "recent_papers": [
+   "A theory of how pretraining shapes inductive bias in fine-tuning (ICML 2026, per ISTA listing)",
+   "Optimal Regularization for Performative Learning (2026, per ISTA listing)"
+  ],
+  "page_url": "https://ista.ac.at/en/mondelli-group",
+  "openings_page": "https://phd.pages.ista.ac.at/apply/",
+  "last_checked": "2026-12-12",
+  "status": "ISTA PhD call open to 2027-01-08",
+  "topics": [
+   "bayesian ml"
+  ],
+  "hook": "Theory of fine-tuning foundation models for dense geospatial prediction under ranking losses.",
+  "city": "Klosterneuburg",
+  "lifecycle": "active",
+  "first_seen": "2026-12-12"
  }
 ]

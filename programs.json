@@ -12,9 +12,9 @@
    "url_verified": true,
    "status": "open",
    "current_deadline": "2027-01-08",
-   "last_checked": "2026-12-08",
+   "last_checked": "2026-12-12",
    "position_id": "ista-phd-program-2027",
-   "notes": "CS and Data Science tracks; up to 3 groups"
+   "notes": "CS and Data Science tracks; up to 3 groups | 2026-12-12: confirmed open, 8 Jan 2027 15:00 CET, referees 12 Jan"
   },
   {
    "id": "ellis-phd",
@@ -54,12 +54,12 @@
    "country": "Switzerland",
    "url": "https://learning-systems.org/",
    "typical_window": "opens ~Oct, deadline ~Nov",
-   "url_verified": false,
-   "status": "unknown",
+   "url_verified": true,
+   "status": "closed",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-12",
    "position_id": null,
-   "notes": ""
+   "notes": "2027 round closed; next window Fall 2027 (learning-systems.org/apply)"
   },
   {
    "id": "eth-ai-center",
@@ -72,9 +72,9 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-12",
    "position_id": null,
-   "notes": ""
+   "notes": "Homepage shows no fellowship call tonight; check ai.ethz.ch fellowships page"
   },
   {
    "id": "epfl-edic",
@@ -342,9 +342,9 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "position_id": null,
-   "notes": "43rd cycle call not yet published (2026-12-10); 42nd cycle call was dated March 2026."
+   "notes": "43rd cycle call not yet published (2026-12-10); 42nd cycle call was dated March 2026. | 42nd cycle third session 15 Feb 2027; no 43rd cycle call yet"
   },
   {
    "id": "unito-phd",
@@ -372,7 +372,7 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "position_id": null,
    "notes": ""
   },
@@ -522,9 +522,24 @@
    "url_verified": true,
    "status": "open",
    "current_deadline": "2027-01-07",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "position_id": "exeter-nerc-gw4-ml-weather-building-blocks",
    "notes": "Only ML-core projects interest Kevin (Exeter weather ML; Bristol AI emission emulation unverified); limited international places, EU applicants pay visa costs."
+  },
+  {
+   "id": "aithyra-phd",
+   "name": "AITHYRA international PhD call in AI for biomedicine (Vienna)",
+   "institution": "AITHYRA (Austrian Academy of Sciences)",
+   "city": "Vienna",
+   "country": "Austria",
+   "url": "https://www.oeaw.ac.at/aithyra/news/the-aithyra-international-phd-call-in-ai-for-biomedicine",
+   "typical_window": "deadline ~1 Nov (snippet)",
+   "url_verified": false,
+   "status": "closed",
+   "current_deadline": "2026-11-01",
+   "last_checked": "2026-12-12",
+   "position_id": null,
+   "notes": "Snippet only (deadline 1 Nov 2026 for Sept start); verify next window"
   }
  ]
 }

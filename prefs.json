@@ -159,14 +159,6 @@
   "industrial": false,
   "pref": false
  },
- "aau-phd-forest-drought-gnss-r-frond": {
-  "hub": "Copenhagen",
-  "km": 0,
-  "where": "in",
-  "tier": 1,
-  "industrial": false,
-  "pref": true
- },
  "polito-phd-42cycle-third-session": {
   "hub": "Turin",
   "km": 0,
@@ -207,6 +199,46 @@
   "industrial": false,
   "pref": false
  },
+ "tampere-elliss-doctoral-dl-theory-iosifidis": {
+  "hub": "Helsinki",
+  "km": 161,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "ntnu-two-phd-ml-trustworthy-distributed-decisions": {
+  "hub": "Oslo",
+  "km": 391,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "julich-ias8-phd-bayesian-dl-live-cell-microscopy": {
+  "hub": "Brussels",
+  "km": 141,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "milestone-aau-industrial-phd-efficient-video-analytics": {
+  "hub": "Copenhagen",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": true,
+  "pref": true
+ },
+ "bosch-research-phd-neural-3d-scene-cabin": {
+  "hub": "Hamburg",
+  "km": 156,
+  "where": "far",
+  "tier": 3,
+  "industrial": true,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -217,6 +249,14 @@
  },
  "uva-amlab-symmetries-deep-learning": {
   "hub": "Amsterdam",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "aau-phd-forest-drought-gnss-r-frond": {
+  "hub": "Copenhagen",
   "km": 0,
   "where": "in",
   "tier": 1,
@@ -348,6 +388,38 @@
   "km": 0,
   "where": "in",
   "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "iosifidis-alexandros-tampere": {
+  "hub": "Helsinki",
+  "km": 161,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "lampert-christoph-ista": {
+  "hub": "Vienna",
+  "km": 14,
+  "where": "in",
+  "tier": 3,
+  "industrial": false,
+  "pref": true
+ },
+ "locatello-francesco-ista": {
+  "hub": "Vienna",
+  "km": 14,
+  "where": "in",
+  "tier": 3,
+  "industrial": false,
+  "pref": true
+ },
+ "mondelli-marco-ista": {
+  "hub": "Vienna",
+  "km": 14,
+  "where": "in",
+  "tier": 3,
   "industrial": false,
   "pref": true
  }

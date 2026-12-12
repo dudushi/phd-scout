@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "geo_missing": [],
  "img_missing": [],
  "pi_photo_missing": [
+  "Alexandros Iosifidis",
   "Andrea Nascetti",
   "Christian Reimers",
+  "Christoph H. Lampert",
   "Ehsan Forootan",
   "Evangelos Kanoulas",
+  "Francesco Locatello",
   "Julia Vogt",
+  "Marco Mondelli",
   "Markus Reichstein",
   "Martin Trapp",
   "Milad Asgarimehr",
@@ -18,8 +22,9 @@
   "Tony Lindeberg",
   "Xiaoxiang Zhu"
  ],
- "status": "Last run 2026-12-10: 2 new positions, 0 new labs, new channel: Informatics Europe (blocked) / GW4+ DTP. Archived 0, watch 0. Blocked: LinkedIn guest mostly 429, Informatics Europe challenge.",
+ "status": "Last run 2026-12-12: 5 new positions, 4 new labs, new channel: Informatics Europe (blocked) / GW4+ DTP. Archived 0, watch 0. Blocked: LinkedIn guest mostly 429, Informatics Europe challenge.",
  "digests": [
+  "2026-12-12.md",
   "2026-12-10.md",
   "2026-12-09.md",
   "2026-12-08.md",
@@ -31,5 +36,5 @@
   "2026-12-04-run2.md",
   "2026-12-04.md"
  ],
- "insights": "**Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**\n1. Evangelos Kanoulas (piA, PPR 0.019)\n2. University of Amsterdam (position, PPR 0.019)\n3. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.013)\n4. Andrea Nascetti (piA, PPR 0.011)\n5. KTH Royal Institute of T (position, PPR 0.011)\n6. Politecnico di Torino (position, PPR 0.011)\n7. Christoph Stadtfeld (piA, PPR 0.010)\n8. ETH Zurich (position, PPR 0.010)\n9. Milad Asgarimehr / Ehsan Forootan (piB, PPR 0.010)\n10. Aalborg University (position, PPR 0.010)\n\n**Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**\n- Munich Center for Machine Learning (TUM + LMU) (0.099)\n- Christian Reimers / Markus Reichstein (0.047)\n- Xiaoxiang Zhu (0.046)\n- Nils M. Kriege (0.028)\n- Pedro Carvalho / Julian Merder (0.018)\n\n**Communities:**\n- C0: topics time series; members: KTH Royal Institute of T, Aarhus University, Milad Asgarimehr / Ehsan Forootan, University of Exeter, Christian Reimers / Markus Reichstein, Shervin Bagheri, Aalborg University\n- C1: topics Bayesian ML; members: Politecnico di Milano, Aarhus University (Roski, KTH Royal Institute of T, University of Edinburgh, Martin Trapp, SUPSI, Pedro Carvalho / Julian Merder\n- C2: topics -; members: University of Amsterdam, University of Amsterdam, Reza Mohammadi, Evangelos Kanoulas\n- C3: topics remote sensing, computer vision, learning-to-rank; members: Xiaoxiang Zhu, Politecnico di Torino, Tampere University / ELL, KTH Royal Institute of T, Munich Center for Machine Learning (TUM + LMU), Andrea Nascetti, University Medical Cente\n- C4: topics -; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T\n- C5: topics -; members: Inria Centre at Universi, Francois Bremond\n- C6: topics -; members: Alexis Hrysiewicz, University College Dubli\n- C7: topics graph ML; members: DFKI, ETH Zurich, SAP Labs France, Nils M. Kriege, Julia Vogt, Institute of Science and, ETH Zurich, Christoph Stadtfeld\n\n**Positions whose lab sits in Kevin's own community:** Politecnico di Torino, KTH Royal Institute of T, Tampere University / ELL, University Medical Cente\n"
+ "insights": "**Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**\n1. Evangelos Kanoulas (piA, PPR 0.017)\n2. University of Amsterdam (position, PPR 0.017)\n3. Institute of Science and (position, PPR 0.015)\n4. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.011)\n5. Tampere University (position, PPR 0.011)\n6. Andrea Nascetti (piA, PPR 0.010)\n7. KTH Royal Institute of T (position, PPR 0.010)\n8. Politecnico di Torino (position, PPR 0.009)\n9. Xiaoxiang Zhu (piA, PPR 0.009)\n10. Alexandros Iosifidis (piA, PPR 0.009)\n\n**Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**\n- Munich Center for Machine Learning (TUM + LMU) (0.082)\n- Xiaoxiang Zhu (0.042)\n- Christian Reimers / Markus Reichstein (0.040)\n- Milad Asgarimehr / Ehsan Forootan (0.026)\n- Nils M. Kriege (0.024)\n\n**Communities:**\n- C0: topics graph ML; members: Christoph Stadtfeld, SAP Labs France, Julia Vogt, ETH Zurich, ETH Zurich, University of Amsterdam, DFKI, Norwegian University of \n- C1: topics Bayesian ML; members: Forschungszentrum Julich, University of Edinburgh, Marco Mondelli, Aarhus University (Roski, Christoph H. Lampert, Francesco Locatello, SUPSI, Pedro Carvalho / Julian Merder\n- C2: topics remote sensing; members: Aarhus University, Munich Center for Machine Learning (TUM + LMU), Andrea Nascetti, Alexis Hrysiewicz, University College Dubli, Politecnico di Torino, Milad Asgarimehr / Ehsan Forootan, University of Exeter\n- C3: topics time series; members: Shervin Bagheri, Tony Lindeberg, Christian Reimers / Markus Reichstein, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Martin Trapp\n- C4: topics computer vision, learning-to-rank; members: Robert Bosch GmbH (Bosch, Milestone Systems, University of Amsterdam, University Medical Cente, Francois Bremond, Evangelos Kanoulas, Tampere University / ELL, Inria Centre at Universi\n- C5: topics -; members: Alexandros Iosifidis, Tampere University\n\n**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Milestone Systems, Tampere University / ELL, Robert Bosch GmbH (Bosch, Inria Centre at Universi, University Medical Cente\n"
 }

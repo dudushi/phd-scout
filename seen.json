@@ -351,24 +351,6 @@
   ]
  },
  {
-  "id": "aau-phd-forest-drought-gnss-r-frond",
-  "title": "PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)",
-  "lab": "Dept. of Sustainability and Planning; Asst. Prof. M. Asgarimehr, Prof. E. Forootan",
-  "url": "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",
-  "first_seen": "2026-12-05",
-  "deadline": "2026-12-11",
-  "fit": 7,
-  "chances": "Medium",
-  "country": "Denmark",
-  "source": "other (phdfinder Telegram -> official AAU page)",
-  "institution": "Aalborg University",
-  "city": "Copenhagen",
-  "topics": [
-   "remote sensing",
-   "time series"
-  ]
- },
- {
   "id": "polito-phd-42cycle-third-session",
   "title": "PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI)",
   "lab": "Politecnico di Torino doctoral school (DAUIN / DIST etc.)",
@@ -457,6 +439,95 @@
   "source": "other (WebSearch / AcademicTransfer)",
   "institution": "University Medical Center Groningen",
   "city": "Groningen",
+  "topics": [
+   "computer vision"
+  ]
+ },
+ {
+  "id": "tampere-elliss-doctoral-dl-theory-iosifidis",
+  "title": "Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)",
+  "lab": "Prof. Alexandros Iosifidis, Computational Intelligence group",
+  "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230",
+  "first_seen": "2026-12-12",
+  "deadline": "2026-12-15",
+  "fit": 7,
+  "chances": "Low",
+  "country": "Finland",
+  "source": "other (WebSearch / tuni.fi official portal)",
+  "institution": "Tampere University",
+  "city": "Tampere",
+  "topics": [
+   "bayesian ml",
+   "time series",
+   "graph ml"
+  ]
+ },
+ {
+  "id": "ntnu-two-phd-ml-trustworthy-distributed-decisions",
+  "title": "Two PhD Candidates in Machine Learning for Trustworthy Distributed Decision-Making (aiD centre)",
+  "lab": "Prof. Stefan Werner, Signal Processing group",
+  "url": "https://www.linkedin.com/jobs/view/4499715714",
+  "first_seen": "2026-12-12",
+  "deadline": "2027-01-24",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Norway",
+  "source": "LinkedIn job (official page on Jobbnorge; not opened)",
+  "institution": "Norwegian University of Science and Technology (NTNU)",
+  "city": "Trondheim",
+  "topics": [
+   "bayesian ml",
+   "graph ml"
+  ]
+ },
+ {
+  "id": "julich-ias8-phd-bayesian-dl-live-cell-microscopy",
+  "title": "PhD Position: Applied Bayesian Deep Learning in Live-Cell Microscopy (BeLIeve, Helmholtz)",
+  "lab": "Institute for Data Analytics and Machine Learning (IAS-8), BeLIeve project",
+  "url": "https://recruiting.fz-juelich.de/jobposting/30f8f17c6d44f390983ac23eb251ee17e6780b1e?ref=helmholtz",
+  "first_seen": "2026-12-12",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job",
+  "institution": "Forschungszentrum Julich",
+  "city": "Julich",
+  "topics": [
+   "bayesian ml",
+   "computer vision"
+  ]
+ },
+ {
+  "id": "milestone-aau-industrial-phd-efficient-video-analytics",
+  "title": "Industrial PhD: Next-Generation Video Analytics Using Efficient AI",
+  "lab": "Milestone Systems with Aalborg University (and University of Barcelona)",
+  "url": "https://www.linkedin.com/jobs/view/4501324584",
+  "first_seen": "2026-12-12",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Denmark",
+  "source": "LinkedIn job (company page 403, deadline not stated)",
+  "institution": "Milestone Systems",
+  "city": "Copenhagen",
+  "topics": [
+   "computer vision"
+  ]
+ },
+ {
+  "id": "bosch-research-phd-neural-3d-scene-cabin",
+  "title": "PhD: Neural 3D Scene Representations for the Automotive Cabin (Bosch Research)",
+  "lab": "Bosch Research, Physical AI",
+  "url": "https://www.linkedin.com/jobs/view/4499016685",
+  "first_seen": "2026-12-12",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job (deadline not stated)",
+  "institution": "Robert Bosch GmbH (Bosch Research)",
+  "city": "Hildesheim",
   "topics": [
    "computer vision"
   ]
