@@ -12,9 +12,9 @@
    "url_verified": true,
    "status": "open",
    "current_deadline": "2027-01-08",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-13",
    "position_id": "ista-phd-program-2027",
-   "notes": "CS and Data Science tracks; up to 3 groups | 2026-12-12: confirmed open, 8 Jan 2027 15:00 CET, referees 12 Jan"
+   "notes": "CS and Data Science tracks; up to 3 groups | 2026-12-12: confirmed open, 8 Jan 2027 15:00 CET, referees 12 Jan | 2026-12-13: re-confirmed 8 Jan 2027 15:00 CET, start 15 Sep 2027"
   },
   {
    "id": "ellis-phd",
@@ -540,6 +540,21 @@
    "last_checked": "2026-12-12",
    "position_id": null,
    "notes": "Snippet only (deadline 1 Nov 2026 for Sept start); verify next window"
+  },
+  {
+   "id": "unilu-snt-doctoral",
+   "name": "University of Luxembourg SnT / FSTM doctoral positions (rolling)",
+   "institution": "University of Luxembourg",
+   "city": "Luxembourg",
+   "country": "Luxembourg",
+   "url": "https://www.uni.lu/en/jobs/",
+   "typical_window": "rolling",
+   "url_verified": false,
+   "status": "unknown",
+   "current_deadline": null,
+   "last_checked": null,
+   "position_id": null,
+   "notes": "added 2026-12-13; ML for Official Statistics lead is unverified"
   }
  ]
 }
