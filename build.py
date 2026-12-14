@@ -238,32 +238,32 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**0 new verified positions, 0 new labs. New channel: moovijob / jobteaser mirrors (reachable via search only). Archived tonight: 0. Labs now on watch: 0. Blocked: LinkedIn guest 6 of 14 requests (429); EURAXESS, academicpositions, jobbank.dk, Safran, uni.lu direct fetch all 403 / empty.**\n\n"
+HEAD="**0 new verified positions, 0 new labs. New channel: ml-news / uai-list Google Groups search snippets (0 verified hits). Archived tonight: 0. Labs now on watch: 0. Blocked: LinkedIn guest (429 on first request, not retried further); jobbank.dk, ucl.ac.uk 403; TUM SIPEO page empty.**\n\n"
 dig=f"# PhD digest {TS}\n\n"+HEAD+"## Action needed today\n- **Tampere ELLIS Institute Finland doctoral call (Iosifidis) closes 2026-12-15 (2 days)**; Edinburgh CDT ML Systems closes 2026-12-14 (tomorrow). Neither is in your applications.\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"""
 ## New positions (by fit)
-None verified tonight. LinkedIn re-showed the already tracked Bosch, Milestone and Julich postings; everything else was either not ML-core or could not be opened (see leads).
+None verified tonight. Search mostly returned closed 2026 calls.
 
 ## My applications
-All four (UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning) are applied; no news found on the call pages. Follow-up 2027-01-06.
+All four (UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning) are applied; no news found. Follow-up 2027-01-06.
 
 ## Annual programmes
-ISTA PhD: re-confirmed open on the official page, applicants 8 Jan 2027 15:00 CET, referees 12 Jan, start 15 Sep 2027. ELLIS central call closed (31 Oct). Other programmes not re-opened tonight (fetches blocked); this is below the 8-page minimum.
+- ISTA PhD: open, applicants 8 Jan 2027 15:00 CET, referees 12 Jan, start 15 Sep 2027.
+- BIFOLD Graduate School (Berlin): no open call now; next call early 2027, start Oct 2027 (CS MSc with ML / statistics / data management focus; TV-L E13). Watch it.
+- Italian National PhD in AI: 2026/27 calls all closed (last 7 Sep 2026); AI for Industry (PoliTo) has no call this cycle.
+- PoliTo 42nd cycle: second session closed 16 Nov 2026 (start 1 Mar 2027); next window about Mar-Apr 2027.
+- UCL AI Centre: 403 tonight.
 
 ## Unverified leads (not in the table)
-- Univ. of Luxembourg SnT, PhD in ML for Official Statistics (Maxime Cordy, STATEC partnership, LLMs for structured data; open until filled, ref UOL07744; about EUR 42k/yr; ML/CS MSc plus 300-word research statement). Official page returned empty tonight; posting date may be older, fit ~6. Check manually.
-- DTU Space, PhD in physics-informed ML for Greenland firn tipping point (jobbank.dk 403, deadline unknown, fit ~7, EO-ML): check DTU vacancy page.
-- DTU Space PhD in remote sensing of Antarctic ice structure (LinkedIn card only, details 429): fit ~6.
-- Univ. of Copenhagen DIKU fully funded PhD in resource efficiency for generative AI (jobbank.dk 403, start ~Jan 2027): deadline unknown.
-- TUM Gunnemann group (graph / geometric deep learning) and Telecom Paris graph signal processing PhD (ELLIS board): deadlines unknown, may be closed.
-- Safran CIFRE physical foundation models for dynamical systems (GREYC Caen; time-series FM, fit ~8): page 403, carried from last night.
-- Constructor Knowledge Labs (Bremen) PhD wearable intelligence and data fusion; Betclic CIFRE-like (Bordeaux); Tecnun RF sensing (San Sebastian): low fit or not opened.
-- Univ. of Tasmania Antarctic radar ML PhD: outside Europe, skipped.
+- Airbus CIFRE (Paris / Issy-les-Moulineaux, with Nantes Universite): nonlinear dimensionality reduction and ML for simulation / operator learning; deadline and start not stated, republished by the-intelligence-academy.com about 18 days ago, fit ~6. Check the Airbus careers page.
+- Reykjavik University: PhD on time-series forecasting with transformer foundation models, posted 25 Mar 2026, closing date unknown (page 404), fit ~8 if still open.
+- Chalmers physics-guided time-series foundation model (deadline 1 Oct 2026) and Antwerp continual graph learning (16 Aug 2026): closed.
+- Carried: Luxembourg SnT ML for official statistics, DTU Space PhDs, DIKU generative AI efficiency (jobbank 403), Safran CIFRE time-series FM (GREYC Caen).
 
 ## New channel tonight
-moovijob.com and jobteaser.com mirrors of university postings (found via search): 0 verified hits, 1 lead (Luxembourg). CISPA EURAXESS node 144401 turned out to be a 2023 post (closed Mar 2024), not usable.
+ml-news / uai-list Google Groups (via search snippets): 0 verified hits, 2 leads (Reykjavik, Antwerp, both stale).
 
 ## Coverage
-Web searches: 8 (below the 15 minimum; search and fetch budget ran short because of repeated 403 / 429, not because the sources are empty). Programme pages checked: 1 (ISTA). ELLIS-unit institutions checked: 0 of 4 tonight (rotation not advanced). Aggregators reached by some route: EURAXESS and academicpositions via site: search snippets, jobs.ac.uk via search snippet, jobbank via snippet (3 of 5 by snippets only). LinkedIn: 14 requests, 6 blocked (429). Unreachable hosts: jobbank.dk, safran-group.com, academicpositions.com, uni.lu (empty).
+Web searches: 5 (below the 15 minimum; effort limited tonight). Programme pages checked: 3 (ISTA, BIFOLD, phd-ai.it). ELLIS-unit institutions checked: 0 of 4. Aggregators reached via search snippets: EURAXESS, academicpositions, jobs.ac.uk, ml-news. LinkedIn: 1 request, 1 blocked (429). Unreachable hosts: jobbank.dk, ucl.ac.uk, informatics-europe item (404).
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}

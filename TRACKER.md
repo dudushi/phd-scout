@@ -1,4 +1,4 @@
-# Open positions (updated 2026-12-13)
+# Open positions (updated 2026-12-14)
 
 | Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |
 |---|---|---|---|---|---|---|---|---|---|
