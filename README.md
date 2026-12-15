@@ -21,11 +21,12 @@
 
 Change a status from the website: tick it in Positions / Labs / Applications and press **Send to scout**.
 
-## Preferred: in or near a city hub, or industrial (21 of 32)
+## Preferred: in or near a city hub, or industrial (22 of 33)
 Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; every fit is still listed below.
 
 | Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |
 |---|---|---|---|---|---|---|---|---|---|
+| 9 | Medium | PhD in Data Analytics and Decision Sciences (42nd cycle, TEF scholarship): FEDiscovery – Federated Agentic Knowledge and Experimentation for Biodiscovery | Prof. Bianca Maria Colosimo (Mechanical Eng., DMEC) and Prof. Monica Nicoli (Management Eng., DIG) | Milan | Italy | 🏙 Milan | 2027-01-14 | other (scholarship sheet Kevin found; added by hand) | [link](https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions) |
 | 9 | Medium | Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute | Amsterdam | Netherlands | 🏙 Amsterdam | 2027-01-15 | other (AcademicTransfer) | [link](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) |
 | 8 | Low | ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) | ISTA Graduate School (ML groups incl. Lampert, Locatello, Alistarh, Mondelli; verify which groups recruit in the portal) | Klosterneuburg | Austria | 🏙 Vienna | 2027-01-08 | other (ISTA graduate school; added by hand after Kevin flagged it as missed) | [link](https://phd.pages.ista.ac.at/apply/) |
 | 8 | Medium | Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making) | Prof. M. Trapp (co-sup. D. Broman, H. Azizpour) | Stockholm | Sweden | 🏙 Stockholm | 2027-01-15 | other (KTH vacancies) | [link](https://www.kth.se/lediga-jobb/993487?l=en) |
@@ -51,6 +52,7 @@ Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; eve
 ## All open positions (every fit)
 | Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |
 |---|---|---|---|---|---|---|---|---|---|
+| 9 | Medium | PhD in Data Analytics and Decision Sciences (42nd cycle, TEF scholarship): FEDiscovery – Federated Agentic Knowledge and Experimentation for Biodiscovery | Prof. Bianca Maria Colosimo (Mechanical Eng., DMEC) and Prof. Monica Nicoli (Management Eng., DIG) | Milan | Italy | 🏙 Milan | 2027-01-14 | other (scholarship sheet Kevin found; added by hand) | [link](https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions) |
 | 9 | Medium | Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute | Amsterdam | Netherlands | 🏙 Amsterdam | 2027-01-15 | other (AcademicTransfer) | [link](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) |
 | 8 | Medium | PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition) | Uncertainty in Complex Systems lab (Max Hinne) | Nijmegen | Netherlands | far (89 km to Amsterdam) | 2027-01-07 | LinkedIn job + official Radboud page | [link](https://www.ru.nl/en/working-at/job-opportunities/phd-position-metabayes-automated-bayesian-model-discovery-at-the-donders-centre-for-cognition) |
 | 8 | Low | ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) | ISTA Graduate School (ML groups incl. Lampert, Locatello, Alistarh, Mondelli; verify which groups recruit in the portal) | Klosterneuburg | Austria | 🏙 Vienna | 2027-01-08 | other (ISTA graduate school; added by hand after Kevin flagged it as missed) | [link](https://phd.pages.ista.ac.at/apply/) |
@@ -91,6 +93,7 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 |---|---|---|---|---|---|---|
 | **open** | [NERC GW4+ DTP (Exeter, Bath, Bristol, Cardiff, Plymouth) PhD studentships, 2027 entry](https://www.exeter.ac.uk/study/funding/award/?id=6071) | GW4 Alliance | Exeter | 2027-01-07 | posted Nov, deadline early Jan | 2026-12-15 |
 | **open** | [ISTA PhD Program (one annual call)](https://phd.pages.ista.ac.at/apply/) | Institute of Science and Technology Austria (ISTA) | Klosterneuburg | 2027-01-08 | opens 2nd half Oct, deadline ~8 Jan | 2026-12-15 |
+| **open** | [Politecnico di Milano PhD calls (incl. DEIB Information Technology, Data Analytics)](https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions) | Politecnico di Milano | Milan | 2027-01-14 | 4 numbered calls per cycle: ~1 Jul, ~18 Sep, ~14 Jan, ~15 Apr deadlines; each call adds new scholarships | 2026-12-15 |
 | **unknown** | [ETH AI Center doctoral fellowships](https://ai.ethz.ch/) | ETH Zurich | Zurich |  | opens ~Oct, deadline ~Nov | 2026-12-12 |
 | **unknown** | [Tübingen AI Center / University of Tübingen ML PhD calls](https://tuebingen.ai/) | University of Tübingen | Tübingen |  | varies; check each autumn and spring | never |
 | **unknown** | [CISPA Helmholtz Center PhD (incl. trustworthy ML)](https://cispa.de/en/jobs) | CISPA | Saarbrücken |  | rolling | never |
@@ -110,7 +113,6 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 | **unknown** | [ANRT CIFRE industrial PhD offers (France)](https://offres-et-candidatures-cifre.anrt.asso.fr/) | ANRT | (France) |  | rolling | never |
 | **unknown** | [Politecnico di Torino PhD calls (dottorato, incl. PNRR / industrial grants)](https://www.polito.it/en/education/phd-programmes) | Politecnico di Torino | Turin |  | main call ~spring-summer; extra calls during the year | 2026-12-15 |
 | **unknown** | [Università di Torino PhD calls (incl. Computer Science, Modeling and Data Science)](https://en.unito.it/research/phd) | Università di Torino | Turin |  | main call ~spring-summer | never |
-| **unknown** | [Politecnico di Milano PhD calls (incl. DEIB Information Technology, Data Analytics)](https://www.polimi.it/en/phd) | Politecnico di Milano | Milan |  | main call ~spring; also autumn calls | 2026-12-12 |
 | **unknown** | [Bocconi PhD in Data Science and Computation / Statistics](https://www.unibocconi.eu/phd) | Bocconi University | Milan |  | deadline ~Jan-Feb | never |
 | **unknown** | [Milano-Bicocca PhD calls (Computer Science, Statistics and Data Science)](https://en.unimib.it/education/phd) | Università di Milano-Bicocca | Milan |  | main call ~spring-summer | never |
 | **unknown** | [Italian National PhD in Artificial Intelligence](https://www.phd-ai.it/) | Italian National PhD in AI | (Italy) |  | ~spring-summer each cycle | never |
@@ -173,7 +175,7 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 **Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**
 1. University of Amsterdam (position, PPR 0.017)
 2. Evangelos Kanoulas (piA, PPR 0.017)
-3. Institute of Science and (position, PPR 0.015)
+3. Institute of Science and (position, PPR 0.014)
 4. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.010)
 5. Tampere University (position, PPR 0.010)
 6. Andrea Nascetti (piA, PPR 0.010)
@@ -184,22 +186,23 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 
 **Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**
 - Munich Center for Machine Learning (TUM + LMU) (0.079)
-- Xiaoxiang Zhu (0.042)
-- Christian Reimers / Markus Reichstein (0.041)
-- Milad Asgarimehr / Ehsan Forootan (0.025)
-- Nils M. Kriege (0.022)
+- Christian Reimers / Markus Reichstein (0.042)
+- Xiaoxiang Zhu (0.040)
+- Milad Asgarimehr / Ehsan Forootan (0.024)
+- Christoph H. Lampert (0.023)
 
 **Communities:**
-- C0: topics Bayesian ML; members: Politecnico di Milano, Institute of Science and, Max Hinne, Marco Mondelli, Sergio Bacallado, Francesco Locatello, University of Cambridge, Forschungszentrum Julich
-- C1: topics learning-to-rank, computer vision, remote sensing; members: Politecnico di Torino, University Medical Cente, Andrea Nascetti, Tampere University / ELL, Xiaoxiang Zhu, KTH Royal Institute of T, Evangelos Kanoulas, University of Amsterdam
-- C2: topics -; members: Aarhus University (Roski, Pedro Carvalho / Julian Merder
-- C3: topics time series; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, University of Exeter, KTH Royal Institute of T, Aarhus University, KTH Royal Institute of T, Eindhoven University of 
-- C4: topics -; members: ETH Zurich, Julia Vogt
-- C5: topics -; members: Francois Bremond, Inria Centre at Universi
-- C6: topics -; members: Alexis Hrysiewicz, University College Dubli
-- C7: topics graph ML; members: Christoph Stadtfeld, Alexandros Iosifidis, Norwegian University of , Nils M. Kriege, University of Amsterdam, Reza Mohammadi, SAP Labs France, Tampere University
+- C0: topics computer vision, learning-to-rank, remote sensing; members: Evangelos Kanoulas, Milestone Systems, Xiaoxiang Zhu, Munich Center for Machine Learning (TUM + LMU), Politecnico di Torino, Reza Mohammadi, Tampere University / ELL, University of Amsterdam
+- C1: topics -; members: ETH Zurich, Christoph Stadtfeld, ETH Zurich, Julia Vogt
+- C2: topics graph ML; members: Nils M. Kriege, Tampere University, SAP Labs France, DFKI, Alexandros Iosifidis, Norwegian University of 
+- C3: topics Bayesian ML; members: Marco Mondelli, Max Hinne, Francesco Locatello, Sergio Bacallado, Christoph H. Lampert, SUPSI, Institute of Science and, Radboud University
+- C4: topics agentic ai, uncertainty quantification, federated learning; members: Politecnico di Milano, Politecnico di Milano
+- C5: topics time series; members: Pedro Carvalho / Julian Merder, Aarhus University, Aarhus University (Roski, Christian Reimers / Markus Reichstein, Milad Asgarimehr / Ehsan Forootan, Shervin Bagheri, KTH Royal Institute of T, Eindhoven University of 
+- C6: topics -; members: KTH Royal Institute of T, Martin Trapp, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, Andrea Nascetti
+- C7: topics -; members: Francois Bremond, Inria Centre at Universi
+- C8: topics -; members: Alexis Hrysiewicz, University College Dubli
 
-**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Politecnico di Torino, Milestone Systems, KTH Royal Institute of T, Tampere University / ELL, Robert Bosch GmbH (Bosch, University Medical Cente
+**Positions whose lab sits in Kevin's own community:** University of Amsterdam, University of Amsterdam, Politecnico di Torino, Milestone Systems, Tampere University / ELL, Robert Bosch GmbH (Bosch, University Medical Cente
 
 ![](figures/proposals_graph.svg)
 

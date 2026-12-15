@@ -367,14 +367,14 @@
    "institution": "Politecnico di Milano",
    "city": "Milan",
    "country": "Italy",
-   "url": "https://www.polimi.it/en/phd",
-   "typical_window": "main call ~spring; also autumn calls",
-   "url_verified": false,
-   "status": "unknown",
-   "current_deadline": null,
-   "last_checked": "2026-12-12",
-   "position_id": null,
-   "notes": ""
+   "url": "https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions",
+   "typical_window": "4 numbered calls per cycle: ~1 Jul, ~18 Sep, ~14 Jan, ~15 Apr deadlines; each call adds new scholarships",
+   "url_verified": true,
+   "status": "open",
+   "current_deadline": "2027-01-14",
+   "last_checked": "2026-12-15",
+   "position_id": "polimi-dads-fediscovery-2027",
+   "notes": "42nd cycle 3rd call opened 14 Dec 2026 (deadline 14 Jan 2027, start 1 Feb 2027); 4th call opens 15 Mar 2027 (deadline 15 Apr 2027). Check every numbered call's scholarship list for ML-core topics (DADS, Information Technology)."
   },
   {
    "id": "bocconi-phd",

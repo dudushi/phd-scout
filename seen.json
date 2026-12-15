@@ -568,5 +568,28 @@
    "time series"
   ],
   "industrial": false
+ },
+ {
+  "id": "polimi-dads-fediscovery-2027",
+  "title": "PhD in Data Analytics and Decision Sciences (42nd cycle, TEF scholarship): FEDiscovery – Federated Agentic Knowledge and Experimentation for Biodiscovery",
+  "lab": "Prof. Bianca Maria Colosimo (Mechanical Eng., DMEC) and Prof. Monica Nicoli (Management Eng., DIG)",
+  "url": "https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions",
+  "first_seen": "2026-12-15",
+  "deadline": "2027-01-14",
+  "fit": 9,
+  "chances": "Medium",
+  "country": "Italy",
+  "source": "other (scholarship sheet Kevin found; added by hand)",
+  "institution": "Politecnico di Milano",
+  "city": "Milan",
+  "topics": [
+   "bayesian ml",
+   "federated learning",
+   "uncertainty quantification",
+   "agentic ai"
+  ],
+  "industrial": false,
+  "kind": "program call",
+  "notes": "3rd call, 42nd cycle: deadline 14 Jan 2027, start 1 Feb 2027 (confirm FEDiscovery is in the 3rd-call scholarship list). EUR 1,750 net/month up to 36 months; +EUR 875/month abroad up to 6 months (min. 3 months abroad, likely MIT, Ritu Raman's group). Methods: Bayesian and federated learning, epistemic UQ under domain shift, transfer learning, sequential Bayesian design of experiments, cooperative-game value of federation, human-supervised agentic AI; validated on the MIT–POLIMI muscle-bioprinting lab. Partners: MIT, CELLINK/BICO, BIOPROS, CNR-IEIIT, ESA. Email both supervisors before applying. Prep: Gaussian processes, Bayesian optimisation, active learning, FedAvg."
  }
 ]
