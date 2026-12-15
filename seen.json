@@ -370,23 +370,6 @@
   ]
  },
  {
-  "id": "edinburgh-cdt-ml-systems-2027",
-  "title": "CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)",
-  "lab": "UKRI CDT in Machine Learning Systems",
-  "url": "https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems",
-  "first_seen": "2026-12-08",
-  "deadline": "2026-12-14",
-  "fit": 6,
-  "chances": "Low",
-  "country": "United Kingdom",
-  "source": "other (university programme page)",
-  "institution": "University of Edinburgh",
-  "city": "Edinburgh",
-  "topics": [
-   "bayesian ml"
-  ]
- },
- {
   "id": "ista-phd-program-2027",
   "title": "ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups)",
   "lab": "ISTA Graduate School (ML groups incl. Lampert, Locatello, Alistarh, Mondelli; verify which groups recruit in the portal)",
@@ -531,5 +514,59 @@
   "topics": [
    "computer vision"
   ]
+ },
+ {
+  "id": "radboud-metabayes-phd-bayesian-model-discovery",
+  "title": "PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition)",
+  "lab": "Uncertainty in Complex Systems lab (Max Hinne)",
+  "url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-metabayes-automated-bayesian-model-discovery-at-the-donders-centre-for-cognition",
+  "first_seen": "2026-12-15",
+  "deadline": "2027-01-07",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "Netherlands",
+  "source": "LinkedIn job + official Radboud page",
+  "institution": "Radboud University",
+  "city": "Nijmegen",
+  "topics": [
+   "bayesian ml"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "cambridge-astrazeneca-phd-physics-guided-representation-learning-drug-discovery",
+  "title": "AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics)",
+  "lab": "Prof Sergio Bacallado with AstraZeneca (Oglic, Janet)",
+  "url": "https://www.cambridgenetwork.co.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation",
+  "first_seen": "2026-12-15",
+  "deadline": "2027-01-06",
+  "fit": 7,
+  "chances": "Low",
+  "country": "United Kingdom",
+  "source": "web search + Cambridge Network page",
+  "institution": "University of Cambridge",
+  "city": "Cambridge",
+  "topics": [
+   "bayesian ml"
+  ],
+  "industrial": true
+ },
+ {
+  "id": "tue-phd-hybrid-mechanistic-ai-modeling-coronary-artery-disease",
+  "title": "PhD in Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease (OHS-IMPACT)",
+  "lab": "Cardiovascular Biomechanics group",
+  "url": "https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/",
+  "first_seen": "2026-12-15",
+  "deadline": "2027-01-03",
+  "fit": 5,
+  "chances": "Medium",
+  "country": "Netherlands",
+  "source": "LinkedIn job + AcademicTransfer",
+  "institution": "Eindhoven University of Technology",
+  "city": "Eindhoven",
+  "topics": [
+   "time series"
+  ],
+  "industrial": false
  }
 ]

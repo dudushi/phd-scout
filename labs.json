@@ -418,7 +418,7 @@
   "openings_page": "https://mcml.ai/opportunities/",
   "hook": "",
   "first_seen": "2026-12-08",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-15",
   "status": "past call expired; watching for the next",
   "past_calls": [
    {
@@ -538,5 +538,56 @@
   "lifecycle": "active",
   "first_seen": "2026-12-12",
   "next_check": "2026-12-26"
+ },
+ {
+  "id": "hinne-max-radboud",
+  "pi": "Max Hinne",
+  "lab": "Uncertainty in Complex Systems lab",
+  "institution": "Radboud University",
+  "country": "Netherlands",
+  "city": "Nijmegen",
+  "track": "A",
+  "fit": 8,
+  "why": "Bayesian modelling, Sequential Monte Carlo and JAX (bamojax library, SMC tutorial 2025); now hiring a MetaBayes PhD. Matches Kevin's Bayesian inference / MCMC skills and probabilistic ranking work.",
+  "recent_papers": [
+   "Introduction to Sequential Monte Carlo for Bayesian inference and model comparison (Behavior Research Methods, 2025)",
+   "Bamojax: Bayesian modelling in JAX (JOSS, 2025)",
+   "Bayesian optimization for automatic laser dicing (arXiv 2511.23141, 2025)"
+  ],
+  "page_url": "https://mhinne.github.io/",
+  "openings_page": "https://www.ru.nl/en/working-at/job-opportunities/",
+  "last_checked": "2026-12-15",
+  "status": "recruiting: MetaBayes PhD closes 2027-01-07",
+  "topics": [
+   "bayesian ml"
+  ],
+  "hook": "Probabilistic Learning-to-Rank over model spaces: ranking candidate Bayesian models with SMC-based differentiable relaxations.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "bacallado-sergio-cambridge",
+  "pi": "Sergio Bacallado",
+  "lab": "Statistical Laboratory, DPMMS",
+  "institution": "University of Cambridge",
+  "country": "United Kingdom",
+  "city": "Cambridge",
+  "track": "B",
+  "fit": 7,
+  "why": "Bayesian statistics and ML for molecular data; supervises the AstraZeneca-funded drug discovery PhD. Kevin's Bayesian + graph skills transfer to molecular representation learning; fee status is the obstacle.",
+  "recent_papers": [
+   "Physics-guided representation learning for FEP data (AZ-funded studentship, 2026 call)"
+  ],
+  "page_url": "https://www.statslab.cam.ac.uk/",
+  "openings_page": "https://www.jobs.cam.ac.uk/job/57489/",
+  "last_checked": "2026-12-15",
+  "status": "recruiting: studentship closes 2027-01-06 (Home fees)",
+  "topics": [
+   "bayesian ml",
+   "graph ml"
+  ],
+  "hook": "Graph neural nets with Bayesian uncertainty for ranking drug candidates (learning-to-rank for down-selection).",
+  "lifecycle": "active",
+  "first_seen": "2026-12-15"
  }
 ]

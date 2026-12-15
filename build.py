@@ -15,22 +15,29 @@ def W(f,o): json.dump(o,open(f,"w"),indent=1,ensure_ascii=False)
 D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
-NEW=[]
+NEW=[
+dict(id="radboud-metabayes-phd-bayesian-model-discovery",title="PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition)",lab="Uncertainty in Complex Systems lab (Max Hinne)",institution="Radboud University",city="Nijmegen",country="Netherlands",url="https://www.ru.nl/en/working-at/job-opportunities/phd-position-metabayes-automated-bayesian-model-discovery-at-the-donders-centre-for-cognition",deadline="2027-01-07",fit=8,chances="Medium",source="LinkedIn job + official Radboud page",topics=["bayesian ml"],topic="Scalable inference (Sequential Monte Carlo, Reversible Jump, JAX) to search over the space of Bayesian models; Bayesian modelling over Bayesian models.",why=["Bayesian inference / MCMC is a listed skill of Kevin; Radboud asks for SMC / RJ-MCMC and JAX, which Kevin has only partly (PyTorch, MCMC, bootstrap), a gap to close.","MSc in data science accepted; 4-year contract, EUR 3,204 to 4,051 gross per month; start 1 Mar 2027, interviews 15 Jan.","Needs a short text on MetaBayes challenges; strong maths (probability) is decisive; few publications in Bayesian methods compared with competitors."],emph="Show MCMC / Bayesian work plus first-author L2R4D probabilistic ranking; write the requested MetaBayes thoughts; learn JAX basics before the interview."),
+dict(id="cambridge-astrazeneca-phd-physics-guided-representation-learning-drug-discovery",title="AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics)",lab="Prof Sergio Bacallado with AstraZeneca (Oglic, Janet)",institution="University of Cambridge",city="Cambridge",country="United Kingdom",url="https://www.cambridgenetwork.co.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation",deadline="2027-01-06",fit=7,chances="Low",source="web search + Cambridge Network page",topics=["bayesian ml"],industrial=True,topic="Representation learning on free-energy-perturbation data to predict binding affinities and down-select drug candidates.",why=["ML / statistics core with maths background welcomed; computational chemistry not required, a new domain to learn.","Funding covers Home-fee status only; an Italian (EU) applicant is likely overseas-fee, which makes it hard unless extra funding covers the gap.","Very competitive Cambridge studentship; start Oct 2027, 4 years, interviews January 2027."],emph="Highlight Bayesian statistics, graph / representation learning and the AZ-style industry link; ask early about fee status."),
+dict(id="tue-phd-hybrid-mechanistic-ai-modeling-coronary-artery-disease",title="PhD in Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease (OHS-IMPACT)",lab="Cardiovascular Biomechanics group",institution="Eindhoven University of Technology",city="Eindhoven",country="Netherlands",url="https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/",deadline="2027-01-03",fit=5,chances="Medium",source="LinkedIn job + AcademicTransfer",topics=["time series"],topic="Explainable hybrid models combining mechanistic cardiovascular models / digital twins with AI incl. LLMs and agentic AI for clinical decision support.",why=["CS / AI / data science MSc accepted, but the core is half biomechanics modelling, so ML is not the sole focus (borderline on the core rule).","Kevin's agentic LLM work at DaVynci and Bayesian skills transfer; no mechanistic or clinical modelling experience.","EUR 3,204 to 4,051 per month, 4 years; Eindhoven is about 1.5 h from Amsterdam."],emph="Agentic LLM systems, uncertainty quantification, willingness to learn physiological modelling."),
+]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
 
-LABS_NEW=[]
+LABS_NEW=[
+dict(id="hinne-max-radboud",pi="Max Hinne",lab="Uncertainty in Complex Systems lab",institution="Radboud University",country="Netherlands",city="Nijmegen",track="A",fit=8,why="Bayesian modelling, Sequential Monte Carlo and JAX (bamojax library, SMC tutorial 2025); now hiring a MetaBayes PhD. Matches Kevin's Bayesian inference / MCMC skills and probabilistic ranking work.",recent_papers=["Introduction to Sequential Monte Carlo for Bayesian inference and model comparison (Behavior Research Methods, 2025)","Bamojax: Bayesian modelling in JAX (JOSS, 2025)","Bayesian optimization for automatic laser dicing (arXiv 2511.23141, 2025)"],page_url="https://mhinne.github.io/",openings_page="https://www.ru.nl/en/working-at/job-opportunities/",last_checked=TS,status="recruiting: MetaBayes PhD closes 2027-01-07",topics=["bayesian ml"],hook="Probabilistic Learning-to-Rank over model spaces: ranking candidate Bayesian models with SMC-based differentiable relaxations.",lifecycle="active"),
+dict(id="bacallado-sergio-cambridge",pi="Sergio Bacallado",lab="Statistical Laboratory, DPMMS",institution="University of Cambridge",country="United Kingdom",city="Cambridge",track="B",fit=7,why="Bayesian statistics and ML for molecular data; supervises the AstraZeneca-funded drug discovery PhD. Kevin's Bayesian + graph skills transfer to molecular representation learning; fee status is the obstacle.",recent_papers=["Physics-guided representation learning for FEP data (AZ-funded studentship, 2026 call)"],page_url="https://www.statslab.cam.ac.uk/",openings_page="https://www.jobs.cam.ac.uk/job/57489/",last_checked=TS,status="recruiting: studentship closes 2027-01-06 (Home fees)",topics=["bayesian ml","graph ml"],hook="Graph neural nets with Bayesian uncertainty for ranking drug candidates (learning-to-rank for down-selection).",lifecycle="active"),
+]
 _OLD=[
 dict(id="kriege-nils-univie",pi="Nils M. Kriege",lab="Kriege Group (graph learning, FWF-funded GNN project)",institution="University of Vienna",country="Austria",track="A",fit=7,why="Runs a graph-learning group that advertised GNN PhD positions (deadline 20 Nov 2026, now closed; seen via ML-news and the group page). Graph kernels / GNN expressivity complements Kevin's applied R-GCN / NBFNet work at DaVynci.",recent_papers=["recent paper titles not verified tonight; see group page"],page_url="https://kriegegroup.univie.ac.at/open-phd-position/",openings_page="https://kriegegroup.univie.ac.at/open-phd-position/",last_checked=TS,status="call seen closed (20 Nov 2026); watch for next call",topics=["graph ml"],hook="Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.",city="Vienna",lifecycle="active"),
 ]
 
-CITY={"Aalborg University":"Copenhagen","TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis","University of Vienna":"Vienna","Politecnico di Torino":"Turin","University of Edinburgh":"Edinburgh","Tampere University":"Tampere","Milestone Systems":"Copenhagen","Forschungszentrum Julich":"Julich","Institute of Science and Technology Austria (ISTA)":"Klosterneuburg","Norwegian University of Science and Technology (NTNU)":"Trondheim","Robert Bosch GmbH (Bosch Research)":"Hildesheim"}
+CITY={"Radboud University":"Nijmegen","University of Cambridge":"Cambridge","Eindhoven University of Technology":"Eindhoven","Aalborg University":"Copenhagen","TU Munich":"Munich","University of Amsterdam":"Amsterdam","KTH Royal Institute of Technology":"Stockholm","Max Planck Institute for Biogeochemistry, Jena":"Jena","Aarhus University (Roskilde)":"Roskilde","University College Dublin":"Dublin","Munich Center for Machine Learning (TUM + LMU)":"Munich","Tampere University / ELLIS Institute Finland":"Tampere","SUPSI":"Lugano","DFKI":"Heilbronn","Politecnico di Milano":"Milan","SAP Labs France":"Sophia Antipolis","ETH Zurich":"Zurich","Inria Centre at Universite Cote d'Azur":"Sophia Antipolis","University of Vienna":"Vienna","Politecnico di Torino":"Turin","University of Edinburgh":"Edinburgh","Tampere University":"Tampere","Milestone Systems":"Copenhagen","Forschungszentrum Julich":"Julich","Institute of Science and Technology Austria (ISTA)":"Klosterneuburg","Norwegian University of Science and Technology (NTNU)":"Trondheim","Robert Bosch GmbH (Bosch Research)":"Hildesheim"}
 
 # ---------------- persist state ----------------
 seen=J("seen.json",[]); sid={s["id"] for s in seen}|{a["id"] for a in J("archive.json",[])}  # archived ids are never re-added
 for p in NEW:
     if p["id"] not in sid:
-        seen.append(dict(id=p["id"],title=p["title"],lab=p["lab"],url=p["url"],first_seen=TS,deadline=p["deadline"],fit=p["fit"],chances=p["chances"],country=p["country"],source=p["source"],institution=p["institution"],city=p["city"],topics=p["topics"]))
+        seen.append(dict(id=p["id"],title=p["title"],lab=p["lab"],url=p["url"],first_seen=TS,deadline=p["deadline"],fit=p["fit"],chances=p["chances"],country=p["country"],source=p["source"],institution=p["institution"],city=p["city"],topics=p["topics"],industrial=bool(p.get("industrial"))))
 for x in seen: x.setdefault("city",CITY.get(x["institution"],"")) if not x.get("city") else None
 W("seen.json",seen)
 labs=J("labs.json",[]); lid={l["id"] for l in labs}
@@ -65,6 +72,7 @@ W("linkedin_pages.json",lp)
 W("labs.json",labs)
 if not any(c["id"]=="inria-jobs" for c in src): src.append(S("inria-jobs","Inria jobs portal (new channel, run 3)","https://jobs.inria.fr/public/classic/en/offres","institute portal",True,1))
 if not any(c["id"]=="ethz-jobs" for c in src): src.append(S("ethz-jobs","ETH Zurich job portal","https://www.jobs.ethz.ch","university portal",True,2))
+if not any(c["id"]=="cambridge-network" for c in src): src.append(S("cambridge-network","Cambridge Network jobs board (NEW 2026-12-15)","https://www.cambridgenetwork.co.uk/jobs","aggregator",True,1))
 if not any(c["id"]=="ml-news" for c in src): src.append(S("ml-news","ML-news mailing list archive (NEW run 4)","https://groups.google.com/g/ml-news","mailing list",True,0))
 if not any(c["id"]=="phdfinder-telegram" for c in src): src.append(S("phdfinder-telegram","phdfinder Telegram feed (NEW 2026-12-05)","https://t.me/s/phdfinder","social feed",True,1))
 if not any(c["id"]=="mastodon-phdposition" for c in src): src.append(S("mastodon-phdposition","Mastodon #phdposition RSS (NEW 2026-12-06)","https://mastodon.social/tags/phdposition.rss","social feed",True,0))
@@ -238,32 +246,37 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**0 new verified positions, 0 new labs. New channel: ml-news / uai-list Google Groups search snippets (0 verified hits). Archived tonight: 0. Labs now on watch: 0. Blocked: LinkedIn guest (429 on first request, not retried further); jobbank.dk, ucl.ac.uk 403; TUM SIPEO page empty.**\n\n"
-dig=f"# PhD digest {TS}\n\n"+HEAD+"## Action needed today\n- **Tampere ELLIS Institute Finland doctoral call (Iosifidis) closes 2026-12-15 (2 days)**; Edinburgh CDT ML Systems closes 2026-12-14 (tomorrow). Neither is in your applications.\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"""
+HEAD="**3 new positions, 2 new labs. New channel: Cambridge Network job board (1 hit). Archived tonight: 1 (Edinburgh CDT ML Systems). Labs now on watch: 0. Blocked: LinkedIn guest 9 of 18 requests (429), LinkedIn company page 999, EURAXESS / academicpositions direct only via search.**\n\n"
+dig=f"# PhD digest {TS}\n\n"+HEAD+"## Action needed today\n- **Tampere ELLIS Institute Finland doctoral call (Iosifidis) closes TODAY 2026-12-15**; not in your applications. Edinburgh CDT closed yesterday and was archived.\n- **New, closing 2027-01-07: Radboud MetaBayes PhD (fit 8)**, strongest fit tonight; plus Cambridge/AZ (6 Jan) and TU/e (3 Jan).\n\n## Closing soon (<=14 days)\n"+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"""
 ## New positions (by fit)
-None verified tonight. Search mostly returned closed 2026 calls.
+"""+"".join(pos_md(x,byid[x["id"]]) for x in sorted(seen,key=lambda x:-x["fit"]) if x["id"] in byid)+"""
+## New labs on your path (Track A)
+- **Max Hinne** (Radboud, Nijmegen), fit 8: Bayesian modelling, SMC, JAX; hiring (MetaBayes). Hook: probabilistic learning-to-rank over Bayesian model spaces.
+
+## New directions to consider (Track B)
+- **Sergio Bacallado** (Cambridge), fit 7: Bayesian ML for drug discovery. Kevin's Bayesian + graph + ranking skills transfer to molecular candidate down-selection; fee status is the obstacle.
 
 ## My applications
-All four (UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning) are applied; no news found. Follow-up 2027-01-06.
+All four (UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning) are applied; no news found. Follow-up 2027-01-06. Hinne's MetaBayes is Bayesian-methods oriented and complements the UvA application.
 
 ## Annual programmes
 - ISTA PhD: open, applicants 8 Jan 2027 15:00 CET, referees 12 Jan, start 15 Sep 2027.
-- BIFOLD Graduate School (Berlin): no open call now; next call early 2027, start Oct 2027 (CS MSc with ML / statistics / data management focus; TV-L E13). Watch it.
-- Italian National PhD in AI: 2026/27 calls all closed (last 7 Sep 2026); AI for Industry (PoliTo) has no call this cycle.
-- PoliTo 42nd cycle: second session closed 16 Nov 2026 (start 1 Mar 2027); next window about Mar-Apr 2027.
-- UCL AI Centre: 403 tonight.
+- NERC GW4+ DTP (Exeter, ML weather building blocks): open until 7 Jan 2027 23:59 GMT; interviews 1-5 Mar 2027.
+- MCML matchmaking: opportunities page lists no new calls; annual autumn call (applied).
+- Italian dottorato: PoliTo 42nd cycle closed; UniMi "Intersectoral Innovation" industrial doctorate 2026/27 exists (not an AI track); Bicocca industrial scholarships need company letter of intent by December. Italian rankings give points for the final degree grade (Kevin 96/110), so publications and a supervisor who wants him matter most.
 
 ## Unverified leads (not in the table)
-- Airbus CIFRE (Paris / Issy-les-Moulineaux, with Nantes Universite): nonlinear dimensionality reduction and ML for simulation / operator learning; deadline and start not stated, republished by the-intelligence-academy.com about 18 days ago, fit ~6. Check the Airbus careers page.
-- Reykjavik University: PhD on time-series forecasting with transformer foundation models, posted 25 Mar 2026, closing date unknown (page 404), fit ~8 if still open.
-- Chalmers physics-guided time-series foundation model (deadline 1 Oct 2026) and Antwerp continual graph learning (16 Aug 2026): closed.
-- Carried: Luxembourg SnT ML for official statistics, DTU Space PhDs, DIKU generative AI efficiency (jobbank 403), Safran CIFRE time-series FM (GREYC Caen).
+- Aalborg Univ., PhD in graph representation learning (Celikkanat / Nielsen), static and temporal networks, ecological and biological systems; July 2026 post, deadline not stated; fit ~8 if still open (check vacancy platform).
+- Reykjavik University time-series transformer foundation models PhD (no deadline, page 404), fit ~8 if open.
+- Imperial MSCA doctoral network (DTS228, closes 3 Jan 2027, UQ for inverter-dominated power systems): control / power-systems background required, skipped. DTS217 (AI vulnerability mapping) deadline unknown.
+- Airbus CIFRE (nonlinear dimension reduction / ML for simulation), Safran CIFRE physics foundation models (GREYC Caen), EDF CIFRE crystal plasticity: deadlines not stated.
+- LinkedIn cards seen but domain-first (not ML core) or deadline unknown: UiT DigiVita AI health PhD (Maths and Statistics dept, Tromso; jobbnorge page not found), Vlerick AI and digital twins, Tecnun RF sensing, Betclic PhD researcher, NTNU underwater robots, Leipzig ScaDS.AI medical imaging (ELLIS Unit Norway post, no official page found), DTU Space Antarctic ice remote sensing, Skovde manufacturing AI (15 Jan 2027), TUM causal representation learning (1 Jan 2027).
 
 ## New channel tonight
-ml-news / uai-list Google Groups (via search snippets): 0 verified hits, 2 leads (Reykjavik, Antwerp, both stale).
+Cambridge Network jobs board (via search): 1 hit (Cambridge / AstraZeneca PhD, verified on page).
 
 ## Coverage
-Web searches: 5 (below the 15 minimum; effort limited tonight). Programme pages checked: 3 (ISTA, BIFOLD, phd-ai.it). ELLIS-unit institutions checked: 0 of 4. Aggregators reached via search snippets: EURAXESS, academicpositions, jobs.ac.uk, ml-news. LinkedIn: 1 request, 1 blocked (429). Unreachable hosts: jobbank.dk, ucl.ac.uk, informatics-europe item (404).
+Web searches: 17 (incl. 4 other-domain: drug discovery, medical imaging, power systems, health AI; 3 industrial: CIFRE, Denmark, Italian industrial doctorate). Fetches: 9 official pages. Programme pages checked: 4 (ISTA, NERC GW4+, MCML, PoliTo/Italian calls via search). ELLIS-unit institutions checked: 0 of 4 (not met tonight, limited effort). Aggregators reached via search snippets: EURAXESS-style, academicpositions, jobs.ac.uk, AcademicTransfer, ML-news (4+ of 5). LinkedIn guest: 18 job requests + 7 detail, 9 blocked (429); company page returned 999. Unreachable: EURAXESS direct, jobbank.dk.
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}
@@ -283,7 +296,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: 0 new positions, 0 new labs, new channel: moovijob / jobteaser mirrors. Archived 0, watch 0. Blocked: LinkedIn guest 6 of 14 (429), EURAXESS / academicpositions / jobbank / Safran / uni.lu direct (403).**
+**Last run {TS}: 3 new positions, 2 new labs, new channel: Cambridge Network jobs. Archived 1, watch 0. Blocked: LinkedIn guest 9 of 18 (429), LinkedIn company page (999), EURAXESS / jobbank direct.**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""

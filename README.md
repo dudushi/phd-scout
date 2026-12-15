@@ -2,15 +2,14 @@
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run 2026-12-14: 0 new positions, 0 new labs, new channel: moovijob / jobteaser mirrors. Archived 0, watch 0. Blocked: LinkedIn guest 6 of 14 (429), EURAXESS / academicpositions / jobbank / Safran / uni.lu direct (403).**
+**Last run 2026-12-15: 3 new positions, 2 new labs, new channel: Cambridge Network jobs. Archived 1, watch 0. Blocked: LinkedIn guest 9 of 18 (429), LinkedIn company page (999), EURAXESS / jobbank direct.**
 
 ## Closing soon (<=14 days)
-- **2026-12-14** (0 d): [CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)](https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems) (University of Edinburgh), fit 6, chances Low
-- **2026-12-15** (1 d): [Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)](https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230) (Tampere University), fit 7, chances Low
-- **2026-12-21** (7 d): [Doctoral student in probabilistic machine learning for fluid mechanics](https://www.kth.se/lediga-jobb/982870?l=en) (KTH Royal Institute of Technology), fit 6, chances Medium
-- **2026-12-24** (10 d): [Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring](https://www.kth.se/lediga-jobb/992477?l=en) (KTH Royal Institute of Technology), fit 6, chances Medium
-- **2026-12-24** (10 d): [Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning](https://www.kth.se/lediga-jobb/991843?l=en) (KTH Royal Institute of Technology), fit 5, chances Medium
-- **2026-12-24** (10 d): [Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES)](https://www.kth.se/lediga-jobb/991900?l=en) (KTH Royal Institute of Technology), fit 4, chances Medium
+- **2026-12-15** (0 d): [Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)](https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230) (Tampere University), fit 7, chances Low
+- **2026-12-21** (6 d): [Doctoral student in probabilistic machine learning for fluid mechanics](https://www.kth.se/lediga-jobb/982870?l=en) (KTH Royal Institute of Technology), fit 6, chances Medium
+- **2026-12-24** (9 d): [Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring](https://www.kth.se/lediga-jobb/992477?l=en) (KTH Royal Institute of Technology), fit 6, chances Medium
+- **2026-12-24** (9 d): [Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning](https://www.kth.se/lediga-jobb/991843?l=en) (KTH Royal Institute of Technology), fit 5, chances Medium
+- **2026-12-24** (9 d): [Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES)](https://www.kth.se/lediga-jobb/991900?l=en) (KTH Royal Institute of Technology), fit 4, chances Medium
 
 ## My applications
 | Status | Position / lab | Institution | Deadline | Date | Notes | Scout: next step |
@@ -22,7 +21,7 @@
 
 Change a status from the website: tick it in Positions / Labs / Applications and press **Send to scout**.
 
-## Preferred: in or near a city hub, or industrial (20 of 30)
+## Preferred: in or near a city hub, or industrial (21 of 32)
 Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; every fit is still listed below.
 
 | Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |
@@ -30,6 +29,7 @@ Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; eve
 | 9 | Medium | Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute | Amsterdam | Netherlands | 🏙 Amsterdam | 2027-01-15 | other (AcademicTransfer) | [link](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) |
 | 8 | Low | ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) | ISTA Graduate School (ML groups incl. Lampert, Locatello, Alistarh, Mondelli; verify which groups recruit in the portal) | Klosterneuburg | Austria | 🏙 Vienna | 2027-01-08 | other (ISTA graduate school; added by hand after Kevin flagged it as missed) | [link](https://phd.pages.ista.ac.at/apply/) |
 | 8 | Medium | Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making) | Prof. M. Trapp (co-sup. D. Broman, H. Azizpour) | Stockholm | Sweden | 🏙 Stockholm | 2027-01-15 | other (KTH vacancies) | [link](https://www.kth.se/lediga-jobb/993487?l=en) |
+| 7 | Low | AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics) | Prof Sergio Bacallado with AstraZeneca (Oglic, Janet) | Cambridge | United Kingdom | far (79 km to London) · 🏭 industrial | 2027-01-06 | web search + Cambridge Network page | [link](https://www.cambridgenetwork.co.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation) |
 | 7 | Medium | PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes) | Statistics / ML, with Amsterdam UMC | Amsterdam | Netherlands | 🏙 Amsterdam | 2027-01-15 | LinkedIn job + AcademicTransfer | [link](https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/) |
 | 7 | Medium | PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI) | Politecnico di Torino doctoral school (DAUIN / DIST etc.) | Turin | Italy | 🏙 Turin | 2027-02-15 | other (university call page) | [link](https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso) |
 | 7 | Medium | PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | SAP Labs France with academic partners (INRIA / CNRS / local universities) | Sophia Antipolis | France | far (169 km to Turin) · 🏭 industrial | not stated | LinkedIn job | [link](https://fr.linkedin.com/jobs/view/phd-student-agentic-ai-knowledge-graphs-llms-autonomous-query-reasoning-f-m-at-sap-4496636358) |
@@ -52,16 +52,17 @@ Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; eve
 | Fit | Chances | Title | Lab / PI | City | Country | Where / type | Deadline | Source | Link |
 |---|---|---|---|---|---|---|---|---|---|
 | 9 | Medium | Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | Prof. E. Kanoulas / Dr. A. Lucic, IRLab, Informatics Institute | Amsterdam | Netherlands | 🏙 Amsterdam | 2027-01-15 | other (AcademicTransfer) | [link](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) |
+| 8 | Medium | PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition) | Uncertainty in Complex Systems lab (Max Hinne) | Nijmegen | Netherlands | far (89 km to Amsterdam) | 2027-01-07 | LinkedIn job + official Radboud page | [link](https://www.ru.nl/en/working-at/job-opportunities/phd-position-metabayes-automated-bayesian-model-discovery-at-the-donders-centre-for-cognition) |
 | 8 | Low | ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) | ISTA Graduate School (ML groups incl. Lampert, Locatello, Alistarh, Mondelli; verify which groups recruit in the portal) | Klosterneuburg | Austria | 🏙 Vienna | 2027-01-08 | other (ISTA graduate school; added by hand after Kevin flagged it as missed) | [link](https://phd.pages.ista.ac.at/apply/) |
 | 8 | Medium | Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making) | Prof. M. Trapp (co-sup. D. Broman, H. Azizpour) | Stockholm | Sweden | 🏙 Stockholm | 2027-01-15 | other (KTH vacancies) | [link](https://www.kth.se/lediga-jobb/993487?l=en) |
 | 7 | Low | Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland) | Prof. Alexandros Iosifidis, Computational Intelligence group | Tampere | Finland | far (161 km to Helsinki) | 2026-12-15 | other (WebSearch / tuni.fi official portal) | [link](https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230) |
 | 7 | Medium | PhD: New paradigm to disentangle hydrothermal stresses and assess regional agricultural vulnerability to drought-heatwave events | Dept. of Agroecology (SDC project) | Aarhus | Denmark | far (157 km to Copenhagen) | 2026-12-30 | other (jobindex.dk; official ResearchPlanner form) | [link](https://app.researchplanner.net/Peoplexs22/CandidatesPortalNoLogin/ApplicationForm.cfm?PortalID=16581&VacatureID=1083935) |
+| 7 | Low | AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics) | Prof Sergio Bacallado with AstraZeneca (Oglic, Janet) | Cambridge | United Kingdom | far (79 km to London) · 🏭 industrial | 2027-01-06 | web search + Cambridge Network page | [link](https://www.cambridgenetwork.co.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation) |
 | 7 | Medium | PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes) | Statistics / ML, with Amsterdam UMC | Amsterdam | Netherlands | 🏙 Amsterdam | 2027-01-15 | LinkedIn job + AcademicTransfer | [link](https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/) |
 | 7 | Medium | PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI) | Politecnico di Torino doctoral school (DAUIN / DIST etc.) | Turin | Italy | 🏙 Turin | 2027-02-15 | other (university call page) | [link](https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso) |
 | 7 | Medium | PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | SAP Labs France with academic partners (INRIA / CNRS / local universities) | Sophia Antipolis | France | far (169 km to Turin) · 🏭 industrial | not stated | LinkedIn job | [link](https://fr.linkedin.com/jobs/view/phd-student-agentic-ai-knowledge-graphs-llms-autonomous-query-reasoning-f-m-at-sap-4496636358) |
 | 7 | Medium | PhD Position: Applied Bayesian Deep Learning in Live-Cell Microscopy (BeLIeve, Helmholtz) | Institute for Data Analytics and Machine Learning (IAS-8), BeLIeve project | Julich | Germany | far (141 km to Brussels) | not stated | LinkedIn job | [link](https://recruiting.fz-juelich.de/jobposting/30f8f17c6d44f390983ac23eb251ee17e6780b1e?ref=helmholtz) |
 | 7 | Medium | Industrial PhD: Next-Generation Video Analytics Using Efficient AI | Milestone Systems with Aalborg University (and University of Barcelona) | Copenhagen | Denmark | 🏙 Copenhagen · 🏭 industrial | not stated | LinkedIn job (company page 403, deadline not stated) | [link](https://www.linkedin.com/jobs/view/4501324584) |
-| 6 | Low | CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry) | UKRI CDT in Machine Learning Systems | Edinburgh | United Kingdom | far (350 km to Dublin) | 2026-12-14 | other (university programme page) | [link](https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems) |
 | 6 | Medium | Doctoral student in probabilistic machine learning for fluid mechanics | Prof. S. Bagheri, FLOW, Fluids and Surfaces Group | Stockholm | Sweden | 🏙 Stockholm | 2026-12-21 | other (KTH vacancies, new channel) | [link](https://www.kth.se/lediga-jobb/982870?l=en) |
 | 6 | Medium | Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring | Assoc. Prof. A. Nascetti, Geodesy and Geoinformatics | Stockholm | Sweden | 🏙 Stockholm | 2026-12-24 | other (KTH vacancies, new channel) | [link](https://www.kth.se/lediga-jobb/992477?l=en) |
 | 6 | Medium | PhD in Multimodal Learning, Foundation Models and Agentic Systems | Multimodal Intelligence Lab, ELLIS Institute Finland | Tampere | Finland | far (161 km to Helsinki) | 2026-12-31 | other (ELLIS jobs) | [link](https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found) |
@@ -73,6 +74,7 @@ Hubs and distances: [hubs.json](hubs.json). This only orders and highlights; eve
 | 6 | Low | Doctoral Student in Machine Learning and Medical Data Science | Prof. J. Vogt, Medical Data Science Group | Zurich | Switzerland | 🏙 Zurich | not stated | other (ETH jobs portal) | [link](https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6) |
 | 6 | Medium | PhD: Neural 3D Scene Representations for the Automotive Cabin (Bosch Research) | Bosch Research, Physical AI | Hildesheim | Germany | far (156 km to Hamburg) · 🏭 industrial | not stated | LinkedIn job (deadline not stated) | [link](https://www.linkedin.com/jobs/view/4499016685) |
 | 5 | Medium | Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning | Assoc. Prof. Z. Kalantari, Environmental Engineering | Stockholm | Sweden | 🏙 Stockholm | 2026-12-24 | other (KTH vacancies, new channel) | [link](https://www.kth.se/lediga-jobb/991843?l=en) |
+| 5 | Medium | PhD in Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease (OHS-IMPACT) | Cardiovascular Biomechanics group | Eindhoven | Netherlands | far (102 km to Brussels) | 2027-01-03 | LinkedIn job + AcademicTransfer | [link](https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/) |
 | 5 | Medium | PhD: Foundational models for understanding plant-insect interactions using video-monitoring tools (IPIDEO) | Prof. F. Bremond, STARS team | Sophia Antipolis | France | far (169 km to Turin) | 2027-01-04 | other (Inria jobs portal, new channel) | [link](https://jobs.inria.fr/public/classic/en/offres/2026-10791) |
 | 5 | Medium | PhD position: Safe deployment of semi-autonomous AI in radiology (prostate MRI) | Dr. ir. Christian Roest, UMCG Radiology (with Radboudumc, Univ. Groningen) | Groningen | Netherlands | far (147 km to Amsterdam) | 2027-01-06 | other (WebSearch / AcademicTransfer) | [link](https://www.academictransfer.com/nl/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology) |
 | 5 | Medium | Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW) | Prof. M. Johansson, EECS | Stockholm | Sweden | 🏙 Stockholm | 2027-01-15 | LinkedIn job + KTH vacancies | [link](https://www.kth.se/lediga-jobb/992485?l=en) |
@@ -87,8 +89,8 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 
 | Status | Programme | Institution | City | Deadline | Typical window | Checked |
 |---|---|---|---|---|---|---|
-| **open** | [NERC GW4+ DTP (Exeter, Bath, Bristol, Cardiff, Plymouth) PhD studentships, 2027 entry](https://www.exeter.ac.uk/study/funding/award/?id=6071) | GW4 Alliance | Exeter | 2027-01-07 | posted Nov, deadline early Jan | 2026-12-12 |
-| **open** | [ISTA PhD Program (one annual call)](https://phd.pages.ista.ac.at/apply/) | Institute of Science and Technology Austria (ISTA) | Klosterneuburg | 2027-01-08 | opens 2nd half Oct, deadline ~8 Jan | 2026-12-13 |
+| **open** | [NERC GW4+ DTP (Exeter, Bath, Bristol, Cardiff, Plymouth) PhD studentships, 2027 entry](https://www.exeter.ac.uk/study/funding/award/?id=6071) | GW4 Alliance | Exeter | 2027-01-07 | posted Nov, deadline early Jan | 2026-12-15 |
+| **open** | [ISTA PhD Program (one annual call)](https://phd.pages.ista.ac.at/apply/) | Institute of Science and Technology Austria (ISTA) | Klosterneuburg | 2027-01-08 | opens 2nd half Oct, deadline ~8 Jan | 2026-12-15 |
 | **unknown** | [ETH AI Center doctoral fellowships](https://ai.ethz.ch/) | ETH Zurich | Zurich |  | opens ~Oct, deadline ~Nov | 2026-12-12 |
 | **unknown** | [Tübingen AI Center / University of Tübingen ML PhD calls](https://tuebingen.ai/) | University of Tübingen | Tübingen |  | varies; check each autumn and spring | never |
 | **unknown** | [CISPA Helmholtz Center PhD (incl. trustworthy ML)](https://cispa.de/en/jobs) | CISPA | Saarbrücken |  | rolling | never |
@@ -106,7 +108,7 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 | **unknown** | [Edinburgh ML / NLP CDTs](https://www.ed.ac.uk/informatics/postgraduate/cdts) | University of Edinburgh | Edinburgh |  | deadline ~Dec-Jan | never |
 | **unknown** | [Inria PhD offers](https://jobs.inria.fr/) | Inria | (France) |  | rolling; many offers Feb-May | never |
 | **unknown** | [ANRT CIFRE industrial PhD offers (France)](https://offres-et-candidatures-cifre.anrt.asso.fr/) | ANRT | (France) |  | rolling | never |
-| **unknown** | [Politecnico di Torino PhD calls (dottorato, incl. PNRR / industrial grants)](https://www.polito.it/en/education/phd-programmes) | Politecnico di Torino | Turin |  | main call ~spring-summer; extra calls during the year | 2026-12-12 |
+| **unknown** | [Politecnico di Torino PhD calls (dottorato, incl. PNRR / industrial grants)](https://www.polito.it/en/education/phd-programmes) | Politecnico di Torino | Turin |  | main call ~spring-summer; extra calls during the year | 2026-12-15 |
 | **unknown** | [Università di Torino PhD calls (incl. Computer Science, Modeling and Data Science)](https://en.unito.it/research/phd) | Università di Torino | Turin |  | main call ~spring-summer | never |
 | **unknown** | [Politecnico di Milano PhD calls (incl. DEIB Information Technology, Data Analytics)](https://www.polimi.it/en/phd) | Politecnico di Milano | Milan |  | main call ~spring; also autumn calls | 2026-12-12 |
 | **unknown** | [Bocconi PhD in Data Science and Computation / Statistics](https://www.unibocconi.eu/phd) | Bocconi University | Milan |  | deadline ~Jan-Feb | never |
@@ -130,12 +132,12 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 2. **Evangelos Kanoulas** (University of Amsterdam, fit 8): Probabilistic L2R for retrieving and ranking satellite evidence for environmental detections.
 3. **Martin Trapp** (KTH Royal Institute of Technology, fit 8): Calibrated uncertainty for ranking losses on dense spatial predictions (L2R4D with probabilistic circuits).
 4. **Munich Center for Machine Learning (TUM + LMU)** (Munich Center for Machine Learning (TUM + LMU), fit 8): 
-5. **Andrea Nascetti** (KTH Royal Institute of Technology, fit 7): Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.
-6. **Christian Reimers / Markus Reichstein** (Max Planck Institute for Biogeochemistry, Jena, fit 7): Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.
-7. **Reza Mohammadi** (University of Amsterdam, fit 7): Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.
-8. **Nils M. Kriege** (University of Vienna, fit 7): Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.
-9. **Alexandros Iosifidis** (Tampere University, fit 7): Time-series patching / non-uniform tokenization for foundation models with uncertainty-aware ranking losses.
-10. **Christoph H. Lampert** (Institute of Science and Technology Austria (ISTA), fit 7): Calibrated ranking of spatial predictions under distribution shift across regions (federated / multi-site EO).
+5. **Max Hinne** (Radboud University, fit 8): Probabilistic Learning-to-Rank over model spaces: ranking candidate Bayesian models with SMC-based differentiable relaxations.
+6. **Andrea Nascetti** (KTH Royal Institute of Technology, fit 7): Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation.
+7. **Christian Reimers / Markus Reichstein** (Max Planck Institute for Biogeochemistry, Jena, fit 7): Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks.
+8. **Reza Mohammadi** (University of Amsterdam, fit 7): Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores.
+9. **Nils M. Kriege** (University of Vienna, fit 7): Learning from user feedback on knowledge graphs: expressivity of GNN link predictors under Bayesian edge reinforcement.
+10. **Alexandros Iosifidis** (Tampere University, fit 7): Time-series patching / non-uniform tokenization for foundation models with uncertainty-aware ranking losses.
 
 ### Track A: on my path
 | Fit | PI | Lab | Institution | City | Country | Why | Recruiting? | Cold-email hook |
@@ -144,6 +146,7 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 | 8 | [Evangelos Kanoulas](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) | Information Retrieval Lab (IRLab) | University of Amsterdam | Amsterdam | Netherlands | Runs the EVELYN foundation-models-for-environment project (posting verified tonight); IR lab = ranking expertise that matches Kevin's learning-to-rank. Co-supervises with Dr. A. Lucic. | recruiting (deadline 2027-01-15) | Probabilistic L2R for retrieving and ranking satellite evidence for environmental detections. |
 | 8 | [Martin Trapp](https://www.kth.se/lediga-jobb/993487?l=en) | Probabilistic ML group (WASP) | KTH Royal Institute of Technology | Stockholm | Sweden | Works on reliability and uncertainty of ML models with tractable probabilistic models; fits Kevin's Bayesian/MCMC skills. His WASP PhD call closed 19 Dec 2025 (per search result); a LinkedIn card says KTH posted a probabilistic-ML doctoral post 1 day ago (deadline not in text, KTH listing not found). | recruiting: WASP PhD in Probabilistic ML, deadline 2027-01-15 (verified) | Calibrated uncertainty for ranking losses on dense spatial predictions (L2R4D with probabilistic circuits). |
 | 8 | [Munich Center for Machine Learning (TUM + LMU)](https://mcml.ai/opportunities/) | Munich Center for Machine Learning (TUM + LMU) | Munich Center for Machine Learning (TUM + LMU) | Munich | Germany | Posted a strong-fit PhD call (MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)); watch for the next one. | WATCH (1 past call: MCML PhD Matchmaking Call 2027 (fully fu (2026-12-07)). past call expired; watching for the next |  |
+| 8 | [Max Hinne](https://mhinne.github.io/) | Uncertainty in Complex Systems lab | Radboud University | Nijmegen | Netherlands | Bayesian modelling, Sequential Monte Carlo and JAX (bamojax library, SMC tutorial 2025); now hiring a MetaBayes PhD. Matches Kevin's Bayesian inference / MCMC skills and probabilistic ranking work. | recruiting: MetaBayes PhD closes 2027-01-07 | Probabilistic Learning-to-Rank over model spaces: ranking candidate Bayesian models with SMC-based differentiable relaxations. |
 | 7 | [Andrea Nascetti](https://www.kth.se/lediga-jobb/992477?l=en) | Geoinformatics / Geodesy | KTH Royal Institute of Technology | Stockholm | Sweden | Supervises the railway-monitoring licentiate (verified tonight); works on EO foundation-model themes at KTH per search hits (not verified). | recruiting (licentiate, 2026-12-24) | Multimodal SAR/optical fusion pipeline transferred to LiDAR+camera, ask about PhD continuation. |
 | 7 | [Christian Reimers / Markus Reichstein](https://www.bgc-jena.mpg.de/en/bgi/amles) | Adapting Machine Learning for the Earth System (Dept. Biogeochemical Integration); ELLIS Unit Jena | Max Planck Institute for Biogeochemistry, Jena | Jena | Germany | ELLIS Unit Jena (MPI-BGC, Uni Jena, DLR) targets AI for climate and Earth system science. Reimers' group works on ML for the Earth system, e.g. 'Atmospheric transport modeling of CO2 with neural networks' (JAMES 2025), and hybrid hydrology-carbon models (GMD 2026). Spatio-temporal dense prediction and uncertainty overlap Kevin's EO and Bayesian skills. | no opening verified tonight | Ranking/prioritisation losses and uncertainty for global carbon-flux upscaling from multimodal satellite stacks. |
 | 7 | [Reza Mohammadi](https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691) | Business Analytics section (Bayesian graphical models) | University of Amsterdam | Amsterdam | Netherlands | Author of BDgraph (Bayesian structure learning in graphical models, JSS 2019, with E. Wit) and supervisor of the open UvA Bayesian-statistics + deep-learning PhD (tracked). Graph structure learning plus Bayesian inference overlaps Kevin's MCMC and graph skills. | recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified) | Bayesian dependency-graph learning to guide a GNN / tabular foundation model, with ranking-based evaluation of calibrated risk scores. |
@@ -157,6 +160,7 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 | Fit | PI | Lab | Institution | City | Country | Why | Recruiting? | Cold-email hook |
 |---|---|---|---|---|---|---|---|---|
 | 7 | [Francesco Locatello](https://research-explorer.ista.ac.at/) | Locatello group (causal representation learning) | Institute of Science and Technology Austria (ISTA) | Klosterneuburg | Austria | Causal representation learning and identifiability (ICML / NeurIPS 2026 papers on sparse autoencoders and causal learning with invariance). Kevin's Bayesian and graph background plus real-world EO data is an edge over purely theoretical applicants. Hiring via ISTA call. | ISTA PhD call open to 2027-01-08 | Causal discovery on spatio-temporal deforestation drivers using identifiable representations. |
+| 7 | [Sergio Bacallado](https://www.statslab.cam.ac.uk/) | Statistical Laboratory, DPMMS | University of Cambridge | Cambridge | United Kingdom | Bayesian statistics and ML for molecular data; supervises the AstraZeneca-funded drug discovery PhD. Kevin's Bayesian + graph skills transfer to molecular representation learning; fee status is the obstacle. | recruiting: studentship closes 2027-01-06 (Home fees) | Graph neural nets with Bayesian uncertainty for ranking drug candidates (learning-to-rank for down-selection). |
 | 6 | [Shervin Bagheri](https://www.kth.se/lediga-jobb/982870?l=en) | FLOW, Fluids and Surfaces Group | KTH Royal Institute of Technology | Stockholm | Sweden | Probabilistic ML for inference and data assimilation in turbulent flows (posting verified tonight). Transfer: Bayesian inference and dense spatio-temporal prediction are an edge over typical fluid-mechanics applicants; ML surrogates for simulation is a new CS direction for Kevin. | recruiting (2026-12-21) | Ranking-based experimental design (which sensors to place) for sparse flow measurements. |
 | 6 | [Tony Lindeberg](https://www.kth.se/lediga-jobb/993494?l=en) | Computational Science and Technology (CST), scale-space and covariant networks | KTH Royal Institute of Technology | Stockholm | Sweden | Recruiting for covariant deep networks (posting verified tonight). Geometric/equivariant deep learning is a CS direction new to Kevin where PyTorch dense prediction experience transfers; multi-scale structure of satellite imagery is a natural test bed. | recruiting (deadline 2027-01-18) | Scale-covariant networks for EO imagery with variable ground sampling distance, using Kevin's L2R4D benchmark. |
 | 6 | [Julia Vogt](https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6) | Medical Data Science Group | ETH Zurich | Zurich | Switzerland | Probabilistic, time-series and multimodal ML for medicine; Kevin's time-series foundation model and fusion work transfers, and medical imaging is a Track B direction. Posting verified tonight (preferred deadline passed, rolling). | recruiting (rolling after 2026-11-22) | Patch/non-uniform tokenisation of irregular clinical time series for foundation models. |
@@ -167,33 +171,35 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 
 ## Network insights
 **Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**
-1. Evangelos Kanoulas (piA, PPR 0.017)
-2. University of Amsterdam (position, PPR 0.017)
+1. University of Amsterdam (position, PPR 0.017)
+2. Evangelos Kanoulas (piA, PPR 0.017)
 3. Institute of Science and (position, PPR 0.015)
-4. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.011)
-5. Tampere University (position, PPR 0.011)
+4. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.010)
+5. Tampere University (position, PPR 0.010)
 6. Andrea Nascetti (piA, PPR 0.010)
 7. KTH Royal Institute of T (position, PPR 0.010)
 8. Politecnico di Torino (position, PPR 0.009)
 9. Xiaoxiang Zhu (piA, PPR 0.009)
-10. Alexandros Iosifidis (piA, PPR 0.009)
+10. Alexandros Iosifidis (piA, PPR 0.008)
 
 **Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**
-- Munich Center for Machine Learning (TUM + LMU) (0.082)
+- Munich Center for Machine Learning (TUM + LMU) (0.079)
 - Xiaoxiang Zhu (0.042)
-- Christian Reimers / Markus Reichstein (0.040)
-- Milad Asgarimehr / Ehsan Forootan (0.026)
-- Nils M. Kriege (0.024)
+- Christian Reimers / Markus Reichstein (0.041)
+- Milad Asgarimehr / Ehsan Forootan (0.025)
+- Nils M. Kriege (0.022)
 
 **Communities:**
-- C0: topics graph ML; members: ETH Zurich, SAP Labs France, ETH Zurich, University of Amsterdam, Norwegian University of , DFKI, Christoph Stadtfeld, Reza Mohammadi
-- C1: topics Bayesian ML; members: Francesco Locatello, Christoph H. Lampert, Aarhus University (Roski, Forschungszentrum Julich, SUPSI, Politecnico di Milano, Marco Mondelli, Institute of Science and
-- C2: topics remote sensing; members: Andrea Nascetti, University College Dubli, Aarhus University, KTH Royal Institute of T, Milad Asgarimehr / Ehsan Forootan, Xiaoxiang Zhu, Munich Center for Machine Learning (TUM + LMU), Politecnico di Torino
-- C3: topics time series; members: Tony Lindeberg, KTH Royal Institute of T, Shervin Bagheri, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Martin Trapp
-- C4: topics computer vision, learning-to-rank; members: University Medical Cente, Francois Bremond, University of Amsterdam, Robert Bosch GmbH (Bosch, Evangelos Kanoulas, Milestone Systems, Tampere University / ELL, Inria Centre at Universi
-- C5: topics -; members: Alexandros Iosifidis, Tampere University
+- C0: topics Bayesian ML; members: Politecnico di Milano, Institute of Science and, Max Hinne, Marco Mondelli, Sergio Bacallado, Francesco Locatello, University of Cambridge, Forschungszentrum Julich
+- C1: topics learning-to-rank, computer vision, remote sensing; members: Politecnico di Torino, University Medical Cente, Andrea Nascetti, Tampere University / ELL, Xiaoxiang Zhu, KTH Royal Institute of T, Evangelos Kanoulas, University of Amsterdam
+- C2: topics -; members: Aarhus University (Roski, Pedro Carvalho / Julian Merder
+- C3: topics time series; members: KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, University of Exeter, KTH Royal Institute of T, Aarhus University, KTH Royal Institute of T, Eindhoven University of 
+- C4: topics -; members: ETH Zurich, Julia Vogt
+- C5: topics -; members: Francois Bremond, Inria Centre at Universi
+- C6: topics -; members: Alexis Hrysiewicz, University College Dubli
+- C7: topics graph ML; members: Christoph Stadtfeld, Alexandros Iosifidis, Norwegian University of , Nils M. Kriege, University of Amsterdam, Reza Mohammadi, SAP Labs France, Tampere University
 
-**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Milestone Systems, Tampere University / ELL, Robert Bosch GmbH (Bosch, Inria Centre at Universi, University Medical Cente
+**Positions whose lab sits in Kevin's own community:** University of Amsterdam, Politecnico di Torino, Milestone Systems, KTH Royal Institute of T, Tampere University / ELL, Robert Bosch GmbH (Bosch, University Medical Cente
 
 ![](figures/proposals_graph.svg)
 
@@ -205,52 +211,89 @@ Interactive graph: download graph/graph.html and open it in a browser.
 <img src="figures/kevin_graph.svg" width="60%">
 
 ## Tonight's digest
-**0 new verified positions, 0 new labs. New channel: ml-news / uai-list Google Groups search snippets (0 verified hits). Archived tonight: 0. Labs now on watch: 0. Blocked: LinkedIn guest (429 on first request, not retried further); jobbank.dk, ucl.ac.uk 403; TUM SIPEO page empty.**
+**3 new positions, 2 new labs. New channel: Cambridge Network job board (1 hit). Archived tonight: 1 (Edinburgh CDT ML Systems). Labs now on watch: 0. Blocked: LinkedIn guest 9 of 18 requests (429), LinkedIn company page 999, EURAXESS / academicpositions direct only via search.**
 
 ## Action needed today
-- **Tampere ELLIS Institute Finland doctoral call (Iosifidis) closes 2026-12-15 (2 days)**; Edinburgh CDT ML Systems closes 2026-12-14 (tomorrow). Neither is in your applications.
+- **Tampere ELLIS Institute Finland doctoral call (Iosifidis) closes TODAY 2026-12-15**; not in your applications. Edinburgh CDT closed yesterday and was archived.
+- **New, closing 2027-01-07: Radboud MetaBayes PhD (fit 8)**, strongest fit tonight; plus Cambridge/AZ (6 Jan) and TU/e (3 Jan).
 
 ## Closing soon (<=14 days)
-- **2026-12-14** (0 d): CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry) (University of Edinburgh, Edinburgh) fit 6, https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems
-- **2026-12-15** (1 d): Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland) (Tampere University, Tampere) fit 7, https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230
-- **2026-12-21** (7 d): Doctoral student in probabilistic machine learning for fluid mechanics (KTH Royal Institute of Technology, Stockholm) fit 6, https://www.kth.se/lediga-jobb/982870?l=en
-- **2026-12-24** (10 d): Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring (KTH Royal Institute of Technology, Stockholm) fit 6, https://www.kth.se/lediga-jobb/992477?l=en
-- **2026-12-24** (10 d): Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning (KTH Royal Institute of Technology, Stockholm) fit 5, https://www.kth.se/lediga-jobb/991843?l=en
-- **2026-12-24** (10 d): Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES) (KTH Royal Institute of Technology, Stockholm) fit 4, https://www.kth.se/lediga-jobb/991900?l=en
+- **2026-12-15** (0 d): Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland) (Tampere University, Tampere) fit 7, https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230
+- **2026-12-21** (6 d): Doctoral student in probabilistic machine learning for fluid mechanics (KTH Royal Institute of Technology, Stockholm) fit 6, https://www.kth.se/lediga-jobb/982870?l=en
+- **2026-12-24** (9 d): Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring (KTH Royal Institute of Technology, Stockholm) fit 6, https://www.kth.se/lediga-jobb/992477?l=en
+- **2026-12-24** (9 d): Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning (KTH Royal Institute of Technology, Stockholm) fit 5, https://www.kth.se/lediga-jobb/991843?l=en
+- **2026-12-24** (9 d): Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES) (KTH Royal Institute of Technology, Stockholm) fit 4, https://www.kth.se/lediga-jobb/991900?l=en
 
 ## New positions (by fit)
-None verified tonight. Search mostly returned closed 2026 calls.
+### PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition)
+- **Lab / PI:** Uncertainty in Complex Systems lab (Max Hinne); Radboud University, Nijmegen, Netherlands
+- **Link:** https://www.ru.nl/en/working-at/job-opportunities/phd-position-metabayes-automated-bayesian-model-discovery-at-the-donders-centre-for-cognition | **Deadline:** 2027-01-07 | **Source:** LinkedIn job + official Radboud page
+- **Topic:** Scalable inference (Sequential Monte Carlo, Reversible Jump, JAX) to search over the space of Bayesian models; Bayesian modelling over Bayesian models.
+- **Fit 8/10, chances Medium:**
+  - Bayesian inference / MCMC is a listed skill of Kevin; Radboud asks for SMC / RJ-MCMC and JAX, which Kevin has only partly (PyTorch, MCMC, bootstrap), a gap to close.
+  - MSc in data science accepted; 4-year contract, EUR 3,204 to 4,051 gross per month; start 1 Mar 2027, interviews 15 Jan.
+  - Needs a short text on MetaBayes challenges; strong maths (probability) is decisive; few publications in Bayesian methods compared with competitors.
+- **Emphasise:** Show MCMC / Bayesian work plus first-author L2R4D probabilistic ranking; write the requested MetaBayes thoughts; learn JAX basics before the interview.
+
+### AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics)
+- **Lab / PI:** Prof Sergio Bacallado with AstraZeneca (Oglic, Janet); University of Cambridge, Cambridge, United Kingdom
+- **Link:** https://www.cambridgenetwork.co.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation | **Deadline:** 2027-01-06 | **Source:** web search + Cambridge Network page
+- **Topic:** Representation learning on free-energy-perturbation data to predict binding affinities and down-select drug candidates.
+- **Fit 7/10, chances Low:**
+  - ML / statistics core with maths background welcomed; computational chemistry not required, a new domain to learn.
+  - Funding covers Home-fee status only; an Italian (EU) applicant is likely overseas-fee, which makes it hard unless extra funding covers the gap.
+  - Very competitive Cambridge studentship; start Oct 2027, 4 years, interviews January 2027.
+- **Emphasise:** Highlight Bayesian statistics, graph / representation learning and the AZ-style industry link; ask early about fee status.
+
+### PhD in Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease (OHS-IMPACT)
+- **Lab / PI:** Cardiovascular Biomechanics group; Eindhoven University of Technology, Eindhoven, Netherlands
+- **Link:** https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/ | **Deadline:** 2027-01-03 | **Source:** LinkedIn job + AcademicTransfer
+- **Topic:** Explainable hybrid models combining mechanistic cardiovascular models / digital twins with AI incl. LLMs and agentic AI for clinical decision support.
+- **Fit 5/10, chances Medium:**
+  - CS / AI / data science MSc accepted, but the core is half biomechanics modelling, so ML is not the sole focus (borderline on the core rule).
+  - Kevin's agentic LLM work at DaVynci and Bayesian skills transfer; no mechanistic or clinical modelling experience.
+  - EUR 3,204 to 4,051 per month, 4 years; Eindhoven is about 1.5 h from Amsterdam.
+- **Emphasise:** Agentic LLM systems, uncertainty quantification, willingness to learn physiological modelling.
+
+
+## New labs on your path (Track A)
+- **Max Hinne** (Radboud, Nijmegen), fit 8: Bayesian modelling, SMC, JAX; hiring (MetaBayes). Hook: probabilistic learning-to-rank over Bayesian model spaces.
+
+## New directions to consider (Track B)
+- **Sergio Bacallado** (Cambridge), fit 7: Bayesian ML for drug discovery. Kevin's Bayesian + graph + ranking skills transfer to molecular candidate down-selection; fee status is the obstacle.
 
 ## My applications
-All four (UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning) are applied; no news found. Follow-up 2027-01-06.
+All four (UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning) are applied; no news found. Follow-up 2027-01-06. Hinne's MetaBayes is Bayesian-methods oriented and complements the UvA application.
 
 ## Annual programmes
 - ISTA PhD: open, applicants 8 Jan 2027 15:00 CET, referees 12 Jan, start 15 Sep 2027.
-- BIFOLD Graduate School (Berlin): no open call now; next call early 2027, start Oct 2027 (CS MSc with ML / statistics / data management focus; TV-L E13). Watch it.
-- Italian National PhD in AI: 2026/27 calls all closed (last 7 Sep 2026); AI for Industry (PoliTo) has no call this cycle.
-- PoliTo 42nd cycle: second session closed 16 Nov 2026 (start 1 Mar 2027); next window about Mar-Apr 2027.
-- UCL AI Centre: 403 tonight.
+- NERC GW4+ DTP (Exeter, ML weather building blocks): open until 7 Jan 2027 23:59 GMT; interviews 1-5 Mar 2027.
+- MCML matchmaking: opportunities page lists no new calls; annual autumn call (applied).
+- Italian dottorato: PoliTo 42nd cycle closed; UniMi "Intersectoral Innovation" industrial doctorate 2026/27 exists (not an AI track); Bicocca industrial scholarships need company letter of intent by December. Italian rankings give points for the final degree grade (Kevin 96/110), so publications and a supervisor who wants him matter most.
 
 ## Unverified leads (not in the table)
-- Airbus CIFRE (Paris / Issy-les-Moulineaux, with Nantes Universite): nonlinear dimensionality reduction and ML for simulation / operator learning; deadline and start not stated, republished by the-intelligence-academy.com about 18 days ago, fit ~6. Check the Airbus careers page.
-- Reykjavik University: PhD on time-series forecasting with transformer foundation models, posted 25 Mar 2026, closing date unknown (page 404), fit ~8 if still open.
-- Chalmers physics-guided time-series foundation model (deadline 1 Oct 2026) and Antwerp continual graph learning (16 Aug 2026): closed.
-- Carried: Luxembourg SnT ML for official statistics, DTU Space PhDs, DIKU generative AI efficiency (jobbank 403), Safran CIFRE time-series FM (GREYC Caen).
+- Aalborg Univ., PhD in graph representation learning (Celikkanat / Nielsen), static and temporal networks, ecological and biological systems; July 2026 post, deadline not stated; fit ~8 if still open (check vacancy platform).
+- Reykjavik University time-series transformer foundation models PhD (no deadline, page 404), fit ~8 if open.
+- Imperial MSCA doctoral network (DTS228, closes 3 Jan 2027, UQ for inverter-dominated power systems): control / power-systems background required, skipped. DTS217 (AI vulnerability mapping) deadline unknown.
+- Airbus CIFRE (nonlinear dimension reduction / ML for simulation), Safran CIFRE physics foundation models (GREYC Caen), EDF CIFRE crystal plasticity: deadlines not stated.
+- LinkedIn cards seen but domain-first (not ML core) or deadline unknown: UiT DigiVita AI health PhD (Maths and Statistics dept, Tromso; jobbnorge page not found), Vlerick AI and digital twins, Tecnun RF sensing, Betclic PhD researcher, NTNU underwater robots, Leipzig ScaDS.AI medical imaging (ELLIS Unit Norway post, no official page found), DTU Space Antarctic ice remote sensing, Skovde manufacturing AI (15 Jan 2027), TUM causal representation learning (1 Jan 2027).
 
 ## New channel tonight
-ml-news / uai-list Google Groups (via search snippets): 0 verified hits, 2 leads (Reykjavik, Antwerp, both stale).
+Cambridge Network jobs board (via search): 1 hit (Cambridge / AstraZeneca PhD, verified on page).
 
 ## Coverage
-Web searches: 5 (below the 15 minimum; effort limited tonight). Programme pages checked: 3 (ISTA, BIFOLD, phd-ai.it). ELLIS-unit institutions checked: 0 of 4. Aggregators reached via search snippets: EURAXESS, academicpositions, jobs.ac.uk, ml-news. LinkedIn: 1 request, 1 blocked (429). Unreachable hosts: jobbank.dk, ucl.ac.uk, informatics-europe item (404).
+Web searches: 17 (incl. 4 other-domain: drug discovery, medical imaging, power systems, health AI; 3 industrial: CIFRE, Denmark, Italian industrial doctorate). Fetches: 9 official pages. Programme pages checked: 4 (ISTA, NERC GW4+, MCML, PoliTo/Italian calls via search). ELLIS-unit institutions checked: 0 of 4 (not met tonight, limited effort). Aggregators reached via search snippets: EURAXESS-style, academicpositions, jobs.ac.uk, AcademicTransfer, ML-news (4+ of 5). LinkedIn guest: 18 job requests + 7 detail, 9 blocked (429); company page returned 999. Unreachable: EURAXESS direct, jobbank.dk.
 
 ## Archive
-3 archived positions ([ARCHIVE.md](ARCHIVE.md)). Strong-fit calls (fit >= 7) keep their lab on the watch list.
+4 archived positions ([ARCHIVE.md](ARCHIVE.md)). Strong-fit calls (fit >= 7) keep their lab on the watch list.
 
+- 2026-12-15: CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry) (University of Edinburgh, fit 6), deadline passed
 - 2026-12-12: PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND) (Aalborg University, fit 7), deadline passed -> lab on watch
 - 2026-12-09: Multiple PhD Positions in Symmetries and their Breaking in Deep Learning (University of Amsterdam, fit 4), deadline passed
 - 2026-12-08: MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML) (Munich Center for Machine Learning (TUM + LMU), fit 8), deadline passed -> lab on watch
 
 ## Past digests
+- [2026-12-15](digests/2026-12-15.md)
 - [2026-12-14](digests/2026-12-14.md)
 - [2026-12-13](digests/2026-12-13.md)
 - [2026-12-12](digests/2026-12-12.md)
@@ -293,3 +336,4 @@ Web searches: 5 (below the 15 minimum; effort limited tonight). Programme pages 
 | Informatics Europe job platform (NEW 2026-12-10) | society job board | no | 0 |
 | ApplyKite aggregator (NEW 2026-12-12) | aggregator | no | 1 |
 | moovijob / jobteaser mirrors (NEW 2026-12-13) | aggregator mirror | yes | 0 |
+| Cambridge Network jobs board (NEW 2026-12-15) | aggregator | yes | 1 |

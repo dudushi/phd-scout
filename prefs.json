@@ -167,14 +167,6 @@
   "industrial": false,
   "pref": true
  },
- "edinburgh-cdt-ml-systems-2027": {
-  "hub": "Dublin",
-  "km": 350,
-  "where": "far",
-  "tier": 2,
-  "industrial": false,
-  "pref": false
- },
  "ista-phd-program-2027": {
   "hub": "Vienna",
   "km": 14,
@@ -239,6 +231,30 @@
   "industrial": true,
   "pref": true
  },
+ "radboud-metabayes-phd-bayesian-model-discovery": {
+  "hub": "Amsterdam",
+  "km": 89,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "cambridge-astrazeneca-phd-physics-guided-representation-learning-drug-discovery": {
+  "hub": "London",
+  "km": 79,
+  "where": "far",
+  "tier": 3,
+  "industrial": true,
+  "pref": true
+ },
+ "tue-phd-hybrid-mechanistic-ai-modeling-coronary-artery-disease": {
+  "hub": "Brussels",
+  "km": 102,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -262,6 +278,14 @@
   "tier": 1,
   "industrial": false,
   "pref": true
+ },
+ "edinburgh-cdt-ml-systems-2027": {
+  "hub": "Dublin",
+  "km": 350,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
  },
  "zhu-xiaoxiang": {
   "hub": "Munich",
@@ -422,5 +446,21 @@
   "tier": 3,
   "industrial": false,
   "pref": true
+ },
+ "hinne-max-radboud": {
+  "hub": "Amsterdam",
+  "km": 89,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "bacallado-sergio-cambridge": {
+  "hub": "London",
+  "km": 79,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
  }
 }

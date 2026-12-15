@@ -62,5 +62,25 @@
   "archived_on": "2026-12-12",
   "archive_reason": "deadline passed",
   "lab_kept": true
+ },
+ {
+  "id": "edinburgh-cdt-ml-systems-2027",
+  "title": "CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)",
+  "lab": "UKRI CDT in Machine Learning Systems",
+  "url": "https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems",
+  "first_seen": "2026-12-08",
+  "deadline": "2026-12-14",
+  "fit": 6,
+  "chances": "Low",
+  "country": "United Kingdom",
+  "source": "other (university programme page)",
+  "institution": "University of Edinburgh",
+  "city": "Edinburgh",
+  "topics": [
+   "bayesian ml"
+  ],
+  "archived_on": "2026-12-15",
+  "archive_reason": "deadline passed",
+  "lab_kept": false
  }
 ]
