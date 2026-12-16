@@ -198,14 +198,14 @@ Graduate schools that hire through one call a year. Open calls are also in the t
 - Milad Asgarimehr / Ehsan Forootan (0.020)
 
 **Communities:**
-- C0: topics computer vision, learning-to-rank, remote sensing; members: Munich Center for Machine Learning (TUM + LMU), Andrea Nascetti, Milestone Systems, Evangelos Kanoulas, University of Amsterdam, Reza Mohammadi, University Medical Cente, Xiaoxiang Zhu
-- C1: topics time series; members: KTH Royal Institute of T, Shervin Bagheri, University of Exeter, KTH Royal Institute of T, Eindhoven University of , Tony Lindeberg, KTH Royal Institute of T, Aarhus University
-- C2: topics -; members: University College Dubli, Alexis Hrysiewicz
-- C3: topics graph signal processing, gnn theory, graph ML; members: ETH Zurich, Norwegian University of , Christoph Stadtfeld, SAP Labs France, DFKI, Telecom Paris, Institut , Julia Vogt, Jhony H. Giraldo
-- C4: topics agentic ai, federated learning, uncertainty quantification; members: Politecnico di Milano, Politecnico di Milano
-- C5: topics Bayesian ML; members: Max Hinne, Forschungszentrum Julich, SUPSI, Institute of Science and, Radboud University, Sergio Bacallado, Marco Mondelli, University of Cambridge
-- C6: topics multimodal, robot learning, geometric deep learning; members: AI4I Turin
-- C7: topics -; members: Aarhus University (Roski, Pedro Carvalho / Julian Merder
+- C0: topics computer vision, remote sensing, learning-to-rank; members: Andrea Nascetti, University Medical Cente, University of Amsterdam, Evangelos Kanoulas, Robert Bosch GmbH (Bosch, University of Amsterdam, Reza Mohammadi, Politecnico di Torino
+- C1: topics time series; members: KTH Royal Institute of T, KTH Royal Institute of T, Shervin Bagheri, KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, Milad Asgarimehr / Ehsan Forootan, Aarhus University
+- C2: topics -; members: Alexis Hrysiewicz, University College Dubli
+- C3: topics gnn theory, graph ML, graph signal processing; members: SAP Labs France, Norwegian University of , DFKI, ETH Zurich, Alexandros Iosifidis, Christoph Stadtfeld, Nils M. Kriege, Telecom Paris, Institut 
+- C4: topics agentic ai, uncertainty quantification, federated learning; members: Politecnico di Milano, Politecnico di Milano
+- C5: topics Bayesian ML; members: Forschungszentrum Julich, SUPSI, Francesco Locatello, Max Hinne, Radboud University, Christoph H. Lampert, Institute of Science and, University of Cambridge
+- C6: topics robot learning, geometric deep learning, multimodal; members: AI4I Turin
+- C7: topics -; members: Pedro Carvalho / Julian Merder, Aarhus University (Roski
 - C8: topics -; members: Inria Centre at Universi, Francois Bremond
 
 **Positions whose lab sits in Kevin's own community:** University of Amsterdam, University of Amsterdam, Politecnico di Torino, Milestone Systems, KTH Royal Institute of T, Tampere University / ELL, Robert Bosch GmbH (Bosch, University Medical Cente
