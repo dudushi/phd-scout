@@ -430,7 +430,7 @@
    }
   ],
   "lifecycle": "watch",
-  "next_check": "2026-12-15"
+  "next_check": "2026-12-22"
  },
  {
   "id": "iosifidis-alexandros-tampere",
@@ -455,9 +455,18 @@
   ],
   "hook": "Time-series patching / non-uniform tokenization for foundation models with uncertainty-aware ranking losses.",
   "city": "Tampere",
-  "lifecycle": "active",
+  "lifecycle": "watch",
   "first_seen": "2026-12-12",
-  "next_check": "2026-12-26"
+  "next_check": "2026-12-26",
+  "past_calls": [
+   {
+    "id": "tampere-elliss-doctoral-dl-theory-iosifidis",
+    "title": "Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)",
+    "deadline": "2026-12-15",
+    "fit": 7,
+    "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230"
+   }
+  ]
  },
  {
   "id": "lampert-christoph-ista",
@@ -563,7 +572,8 @@
   ],
   "hook": "Probabilistic Learning-to-Rank over model spaces: ranking candidate Bayesian models with SMC-based differentiable relaxations.",
   "lifecycle": "active",
-  "first_seen": "2026-12-15"
+  "first_seen": "2026-12-15",
+  "next_check": "2026-12-22"
  },
  {
   "id": "bacallado-sergio-cambridge",
@@ -588,6 +598,31 @@
   ],
   "hook": "Graph neural nets with Bayesian uncertainty for ranking drug candidates (learning-to-rank for down-selection).",
   "lifecycle": "active",
-  "first_seen": "2026-12-15"
+  "first_seen": "2026-12-15",
+  "next_check": "2026-12-29"
+ },
+ {
+  "id": "giraldo-jhony-telecom-paris",
+  "pi": "Jhony H. Giraldo",
+  "lab": "Signal, Statistics and Machine Learning (SIGMA project, Hi! PARIS)",
+  "institution": "Telecom Paris, Institut Polytechnique de Paris",
+  "country": "France",
+  "city": "Palaiseau",
+  "track": "A",
+  "fit": 8,
+  "why": "Graph signal processing and graph ML with GNN guarantees; hiring a SIGMA PhD (deadline 2026-12-31). Complements Kevin's applied R-GCN / NBFNet work with theory.",
+  "recent_papers": [
+   "Signal-aware graph summarization with GNN guarantees (SIGMA call, 2026)"
+  ],
+  "page_url": "https://jhonygiraldo.github.io/",
+  "openings_page": "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf",
+  "last_checked": "2026-12-16",
+  "status": "recruiting: SIGMA PhD, apply by 2026-12-31 (rolling)",
+  "topics": [
+   "graph ml"
+  ],
+  "hook": "Bayesian edge reinforcement from user feedback as a signal-on-graph summarisation problem.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-16"
  }
 ]

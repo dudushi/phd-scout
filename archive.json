@@ -82,5 +82,27 @@
   "archived_on": "2026-12-15",
   "archive_reason": "deadline passed",
   "lab_kept": false
+ },
+ {
+  "id": "tampere-elliss-doctoral-dl-theory-iosifidis",
+  "title": "Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)",
+  "lab": "Prof. Alexandros Iosifidis, Computational Intelligence group",
+  "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230",
+  "first_seen": "2026-12-12",
+  "deadline": "2026-12-15",
+  "fit": 7,
+  "chances": "Low",
+  "country": "Finland",
+  "source": "other (WebSearch / tuni.fi official portal)",
+  "institution": "Tampere University",
+  "city": "Tampere",
+  "topics": [
+   "bayesian ml",
+   "time series",
+   "graph ml"
+  ],
+  "archived_on": "2026-12-16",
+  "archive_reason": "deadline passed",
+  "lab_kept": true
  }
 ]

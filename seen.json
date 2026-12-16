@@ -427,25 +427,6 @@
   ]
  },
  {
-  "id": "tampere-elliss-doctoral-dl-theory-iosifidis",
-  "title": "Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)",
-  "lab": "Prof. Alexandros Iosifidis, Computational Intelligence group",
-  "url": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230",
-  "first_seen": "2026-12-12",
-  "deadline": "2026-12-15",
-  "fit": 7,
-  "chances": "Low",
-  "country": "Finland",
-  "source": "other (WebSearch / tuni.fi official portal)",
-  "institution": "Tampere University",
-  "city": "Tampere",
-  "topics": [
-   "bayesian ml",
-   "time series",
-   "graph ml"
-  ]
- },
- {
   "id": "ntnu-two-phd-ml-trustworthy-distributed-decisions",
   "title": "Two PhD Candidates in Machine Learning for Trustworthy Distributed Decision-Making (aiD centre)",
   "lab": "Prof. Stefan Werner, Signal Processing group",
@@ -591,5 +572,45 @@
   "industrial": false,
   "kind": "program call",
   "notes": "3rd call, 42nd cycle: deadline 14 Jan 2027, start 1 Feb 2027 (confirm FEDiscovery is in the 3rd-call scholarship list). EUR 1,750 net/month up to 36 months; +EUR 875/month abroad up to 6 months (min. 3 months abroad, likely MIT, Ritu Raman's group). Methods: Bayesian and federated learning, epistemic UQ under domain shift, transfer learning, sequential Bayesian design of experiments, cooperative-game value of federation, human-supervised agentic AI; validated on the MIT–POLIMI muscle-bioprinting lab. Partners: MIT, CELLINK/BICO, BIOPROS, CNR-IEIIT, ESA. Email both supervisors before applying. Prep: Gaussian processes, Bayesian optimisation, active learning, FedAvg."
+ },
+ {
+  "id": "telecom-paris-phd-signal-aware-graph-summarization",
+  "title": "Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees)",
+  "lab": "Jhony H. Giraldo, Aref Einizade, Philippe Ciblat",
+  "url": "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf",
+  "first_seen": "2026-12-16",
+  "deadline": "2026-12-31",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "France",
+  "source": "ELLIS jobs board + official call PDF",
+  "institution": "Telecom Paris, Institut Polytechnique de Paris",
+  "city": "Palaiseau",
+  "topics": [
+   "graph ml",
+   "gnn theory",
+   "graph signal processing"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "ai4i-turin-phd-geometric-cross-embodiment-policies",
+  "title": "PhD Position on Geometric Cross-embodiment Policies: Multimodal Representations and Multi-task Models (AI4I, DRIM national PhD)",
+  "lab": "AI4I (Italian Institute of Artificial Intelligence for Industry), PHI Lab",
+  "url": "https://drim.i-rim.it/en/admission/",
+  "first_seen": "2026-12-16",
+  "deadline": "2026-12-17",
+  "fit": 6,
+  "chances": "Low",
+  "country": "Italy",
+  "source": "LinkedIn job + DRIM admission page (deadline); topic card seen on LinkedIn only, ai4i.it page not found",
+  "institution": "AI4I Turin",
+  "city": "Turin",
+  "topics": [
+   "geometric deep learning",
+   "robot learning",
+   "multimodal"
+  ],
+  "industrial": false
  }
 ]

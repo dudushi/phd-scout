@@ -5,7 +5,7 @@
   "url": "https://www.linkedin.com/jobs-guest/",
   "kind": "LinkedIn job",
   "added": "2026-12-04",
-  "last_used": "2026-12-15",
+  "last_used": "2026-12-16",
   "reachable": true,
   "hits_total": 10,
   "hits_last_30d": 10
@@ -27,10 +27,10 @@
   "url": "https://ellis.eu/research/jobs",
   "kind": "network",
   "added": "2026-12-04",
-  "last_used": "2026-12-15",
+  "last_used": "2026-12-16",
   "reachable": true,
-  "hits_total": 2,
-  "hits_last_30d": 2
+  "hits_total": 3,
+  "hits_last_30d": 3
  },
  {
   "id": "academictransfer",
@@ -60,7 +60,7 @@
   "url": "",
   "kind": "search",
   "added": "2026-12-04",
-  "last_used": "2026-12-15",
+  "last_used": "2026-12-16",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -181,7 +181,7 @@
   "url": "https://t.me/s/phdfinder",
   "kind": "social feed",
   "added": "2026-12-05",
-  "last_used": "2026-12-15",
+  "last_used": "2026-12-16",
   "reachable": true,
   "hits_total": 1,
   "hits_last_30d": 1
@@ -192,7 +192,7 @@
   "url": "https://mastodon.social/tags/phdposition.rss",
   "kind": "social feed",
   "added": "2026-12-06",
-  "last_used": "2026-12-15",
+  "last_used": "2026-12-16",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -284,5 +284,16 @@
   "reachable": true,
   "hits_total": 1,
   "hits_last_30d": 1
+ },
+ {
+  "id": "gdr-iasis",
+  "name": "GdR IASIS thesis kiosque (NEW 2026-12-16)",
+  "url": "https://gdr-iasis.cnrs.fr/kiosque/ph-d-thesis-proposal/",
+  "kind": "society job board",
+  "added": "2026-12-16",
+  "last_used": "2026-12-16",
+  "reachable": true,
+  "hits_total": 0,
+  "hits_last_30d": 0
  }
 ]

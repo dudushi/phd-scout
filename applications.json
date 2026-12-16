@@ -14,8 +14,8 @@
    }
   ],
   "scout": {
-   "updated": "2026-12-15",
-   "next_action": "Wait for response; call page watched, no news tonight.",
+   "updated": "2026-12-16",
+   "next_action": "Wait for response; no news found tonight (call page not re-opened in depth).",
    "follow_up": "2027-01-06",
    "briefing": null
   }
@@ -38,8 +38,8 @@
   "kind": "position",
   "title": "MCML PhD Matchmaking Call 2027 (fully funded PhDs, Foundations of ML / Vision / Domain-specific ML)",
   "scout": {
-   "updated": "2026-12-15",
-   "next_action": "Wait for response; call page watched, no news tonight.",
+   "updated": "2026-12-16",
+   "next_action": "Wait for response; no news found tonight (call page not re-opened in depth).",
    "follow_up": "2027-01-06",
    "briefing": null
   }
@@ -62,8 +62,8 @@
   "kind": "position",
   "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years)",
   "scout": {
-   "updated": "2026-12-15",
-   "next_action": "Wait for response; call page watched, no news tonight.",
+   "updated": "2026-12-16",
+   "next_action": "Wait for response; no news found tonight (call page not re-opened in depth).",
    "follow_up": "2027-01-06",
    "briefing": null
   }
@@ -86,8 +86,8 @@
   "kind": "position",
   "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)",
   "scout": {
-   "updated": "2026-12-15",
-   "next_action": "Wait for response; call page watched, no news tonight.",
+   "updated": "2026-12-16",
+   "next_action": "Wait for response; no news found tonight (call page not re-opened in depth).",
    "follow_up": "2027-01-06",
    "briefing": null
   }
@@ -105,6 +105,12 @@
     "date": "2026-12-15",
     "status": "planned"
    }
-  ]
+  ],
+  "scout": {
+   "updated": "2026-12-16",
+   "next_action": "Prepare CV, letter, transcripts; email both supervisors (Colosimo, Nicoli) before the 2027-01-14 deadline.",
+   "follow_up": null,
+   "briefing": null
+  }
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "geo_missing": [],
  "img_missing": [],
  "pi_photo_missing": [
@@ -10,6 +10,7 @@
   "Ehsan Forootan",
   "Evangelos Kanoulas",
   "Francesco Locatello",
+  "Jhony H. Giraldo",
   "Julia Vogt",
   "Marco Mondelli",
   "Markus Reichstein",
@@ -24,8 +25,9 @@
   "Tony Lindeberg",
   "Xiaoxiang Zhu"
  ],
- "status": "Last run 2026-12-15: 3 new positions, 2 new labs, new channel: Cambridge Network jobs. Archived 1, watch 0. Blocked: LinkedIn guest 9 of 18 (429), LinkedIn company page (999), EURAXESS / jobbank direct.",
+ "status": "Last run 2026-12-16: 3 new positions, 2 new labs, new channel: Cambridge Network jobs. Archived 1, watch 0. Blocked: LinkedIn guest 9 of 18 (429), LinkedIn company page (999), EURAXESS / jobbank direct.",
  "digests": [
+  "2026-12-16.md",
   "2026-12-15.md",
   "2026-12-14.md",
   "2026-12-13.md",
@@ -41,5 +43,5 @@
   "2026-12-04-run2.md",
   "2026-12-04.md"
  ],
- "insights": "**Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**\n1. University of Amsterdam (position, PPR 0.017)\n2. Evangelos Kanoulas (piA, PPR 0.017)\n3. Institute of Science and (position, PPR 0.014)\n4. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.010)\n5. Tampere University (position, PPR 0.010)\n6. Andrea Nascetti (piA, PPR 0.010)\n7. KTH Royal Institute of T (position, PPR 0.010)\n8. Politecnico di Torino (position, PPR 0.009)\n9. Xiaoxiang Zhu (piA, PPR 0.009)\n10. Alexandros Iosifidis (piA, PPR 0.008)\n\n**Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**\n- Munich Center for Machine Learning (TUM + LMU) (0.079)\n- Christian Reimers / Markus Reichstein (0.042)\n- Xiaoxiang Zhu (0.040)\n- Milad Asgarimehr / Ehsan Forootan (0.024)\n- Christoph H. Lampert (0.023)\n\n**Communities:**\n- C0: topics computer vision, learning-to-rank, remote sensing; members: Evangelos Kanoulas, Milestone Systems, Xiaoxiang Zhu, Munich Center for Machine Learning (TUM + LMU), Politecnico di Torino, Reza Mohammadi, Tampere University / ELL, University of Amsterdam\n- C1: topics -; members: ETH Zurich, Christoph Stadtfeld, ETH Zurich, Julia Vogt\n- C2: topics graph ML; members: Nils M. Kriege, Tampere University, SAP Labs France, DFKI, Alexandros Iosifidis, Norwegian University of \n- C3: topics Bayesian ML; members: Marco Mondelli, Max Hinne, Francesco Locatello, Sergio Bacallado, Christoph H. Lampert, SUPSI, Institute of Science and, Radboud University\n- C4: topics agentic ai, uncertainty quantification, federated learning; members: Politecnico di Milano, Politecnico di Milano\n- C5: topics time series; members: Pedro Carvalho / Julian Merder, Aarhus University, Aarhus University (Roski, Christian Reimers / Markus Reichstein, Milad Asgarimehr / Ehsan Forootan, Shervin Bagheri, KTH Royal Institute of T, Eindhoven University of \n- C6: topics -; members: KTH Royal Institute of T, Martin Trapp, KTH Royal Institute of T, KTH Royal Institute of T, KTH Royal Institute of T, Tony Lindeberg, KTH Royal Institute of T, Andrea Nascetti\n- C7: topics -; members: Francois Bremond, Inria Centre at Universi\n- C8: topics -; members: Alexis Hrysiewicz, University College Dubli\n\n**Positions whose lab sits in Kevin's own community:** University of Amsterdam, University of Amsterdam, Politecnico di Torino, Milestone Systems, Tampere University / ELL, Robert Bosch GmbH (Bosch, University Medical Cente\n"
+ "insights": "**Top 10 PIs / positions by personalised PageRank (best connected to Kevin):**\n1. Evangelos Kanoulas (piA, PPR 0.017)\n2. University of Amsterdam (position, PPR 0.017)\n3. Institute of Science and (position, PPR 0.014)\n4. Munich Center for Machine Learning (TUM + LMU) (piA, PPR 0.010)\n5. Andrea Nascetti (piA, PPR 0.010)\n6. KTH Royal Institute of T (position, PPR 0.010)\n7. Xiaoxiang Zhu (piA, PPR 0.009)\n8. Politecnico di Torino (position, PPR 0.009)\n9. Christian Reimers / Markus Reichstein (piA, PPR 0.008)\n10. Shervin Bagheri (piB, PPR 0.008)\n\n**Top 5 brokers (betweenness) among PIs (bridge several of Kevin's topics; good cold-email targets):**\n- Munich Center for Machine Learning (TUM + LMU) (0.077)\n- Christian Reimers / Markus Reichstein (0.036)\n- Xiaoxiang Zhu (0.034)\n- Alexandros Iosifidis (0.030)\n- Milad Asgarimehr / Ehsan Forootan (0.020)\n\n**Communities:**\n- C0: topics computer vision, learning-to-rank, remote sensing; members: Munich Center for Machine Learning (TUM + LMU), Andrea Nascetti, Milestone Systems, Evangelos Kanoulas, University of Amsterdam, Reza Mohammadi, University Medical Cente, Xiaoxiang Zhu\n- C1: topics time series; members: KTH Royal Institute of T, Shervin Bagheri, University of Exeter, KTH Royal Institute of T, Eindhoven University of , Tony Lindeberg, KTH Royal Institute of T, Aarhus University\n- C2: topics -; members: University College Dubli, Alexis Hrysiewicz\n- C3: topics graph signal processing, gnn theory, graph ML; members: ETH Zurich, Norwegian University of , Christoph Stadtfeld, SAP Labs France, DFKI, Telecom Paris, Institut , Julia Vogt, Jhony H. Giraldo\n- C4: topics agentic ai, federated learning, uncertainty quantification; members: Politecnico di Milano, Politecnico di Milano\n- C5: topics Bayesian ML; members: Max Hinne, Forschungszentrum Julich, SUPSI, Institute of Science and, Radboud University, Sergio Bacallado, Marco Mondelli, University of Cambridge\n- C6: topics multimodal, robot learning, geometric deep learning; members: AI4I Turin\n- C7: topics -; members: Aarhus University (Roski, Pedro Carvalho / Julian Merder\n- C8: topics -; members: Inria Centre at Universi, Francois Bremond\n\n**Positions whose lab sits in Kevin's own community:** University of Amsterdam, University of Amsterdam, Politecnico di Torino, Milestone Systems, KTH Royal Institute of T, Tampere University / ELL, Robert Bosch GmbH (Bosch, University Medical Cente\n"
 }

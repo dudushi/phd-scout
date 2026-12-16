@@ -1,9 +1,10 @@
-# Archive (updated 2026-12-15)
+# Archive (updated 2026-12-16)
 
 Positions whose deadline passed or that went stale. They are never re-reported as new. Calls with fit >= 7 keep their lab on the watch list in LABS.md.
 
 | Archived | Fit | Title | Lab / PI | City | Country | Deadline | Reason | Lab kept? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-16 | 7 | [Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)](https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230) | Prof. Alexandros Iosifidis, Computational Intelligence group | Tampere | Finland | 2026-12-15 | deadline passed | yes (watch) |
 | 2026-12-15 | 6 | [CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)](https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems) | UKRI CDT in Machine Learning Systems | Edinburgh | United Kingdom | 2026-12-14 | deadline passed | no |
 | 2026-12-12 | 7 | [PhD Stipend in Satellite Monitoring of Forest Drought Stress (ERC FROND)](https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469) | Dept. of Sustainability and Planning; Asst. Prof. M. Asgarimehr, Prof. E. Forootan | Copenhagen | Denmark | 2026-12-11 | deadline passed | yes (watch) |
 | 2026-12-09 | 4 | [Multiple PhD Positions in Symmetries and their Breaking in Deep Learning](https://www.academictransfer.com/en/jobs/365221/multiple-phd-positions-in-symmetries-and-their-breaking-in-deep-learning/) | AMLab; Dr. N. Iqbal (Simons Foundation grant) | Amsterdam | Netherlands | 2026-12-08 | deadline passed | no |
