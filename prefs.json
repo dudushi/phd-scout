@@ -271,6 +271,38 @@
   "industrial": false,
   "pref": true
  },
+ "ku-pioneer-phd-causality-ml-treatment-decisions": {
+  "hub": "Copenhagen",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "bonn-albarqouni-phd-foundation-vlm-medicine": {
+  "hub": "Brussels",
+  "km": 193,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "kuleuven-faim-msca-3-phds-fair-ai": {
+  "hub": "Brussels",
+  "km": 25,
+  "where": "in",
+  "tier": 3,
+  "industrial": false,
+  "pref": true
+ },
+ "edinburgh-ai4bi-cdt-2027": {
+  "hub": "Dublin",
+  "km": 350,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -494,5 +526,21 @@
   "tier": 2,
   "industrial": false,
   "pref": true
+ },
+ "weichwald-sebastian-copenhagen": {
+  "hub": "Copenhagen",
+  "km": 0,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "albarqouni-shadi-bonn": {
+  "hub": "Brussels",
+  "km": 193,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
  }
 }

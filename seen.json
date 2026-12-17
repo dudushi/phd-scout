@@ -612,5 +612,84 @@
    "multimodal"
   ],
   "industrial": false
+ },
+ {
+  "id": "ku-pioneer-phd-causality-ml-treatment-decisions",
+  "title": "PhD fellowship in causality and machine learning for treatment decisions (Pioneer Centre for AI + SMARTBiomed)",
+  "lab": "Sebastian Weichwald, Erin Gabriel",
+  "url": "https://cphaihub.com/jobs/7060-phd-fellowship-in-causality-and-machine-learning-for",
+  "first_seen": "2026-12-17",
+  "deadline": "2027-01-05",
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Denmark",
+  "source": "web search (cphaihub / freehire copy; apply via jobnet.dk, official ku.dk page not opened)",
+  "institution": "University of Copenhagen",
+  "city": "Copenhagen",
+  "topics": [
+   "causal ml",
+   "representation learning",
+   "statistics"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "bonn-albarqouni-phd-foundation-vlm-medicine",
+  "title": "PhD in AI in Medicine: Foundation Models and Vision-Language Models (CIR/01/2027)",
+  "lab": "Shadi Albarqouni, Computational Imaging Research Lab",
+  "url": "https://albarqouni.github.io/positions/phd-cir012027/",
+  "first_seen": "2026-12-17",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "web search + official lab page",
+  "institution": "University Hospital Bonn / University of Bonn",
+  "city": "Bonn",
+  "topics": [
+   "foundation models",
+   "vision-language",
+   "medical imaging"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "kuleuven-faim-msca-3-phds-fair-ai",
+  "title": "FAIM MSCA Doctoral Network: three PhD positions in fair AI (process mining, causal ML, prescriptive analytics)",
+  "lab": "Jochen De Weerdt, Johannes De Smedt, Wouter Verbeke (LIRIS)",
+  "url": "https://www.kuleuven.be/personeel/jobsite/jobs/60799599",
+  "first_seen": "2026-12-17",
+  "deadline": "2027-03-05",
+  "fit": 5,
+  "chances": "Medium",
+  "country": "Belgium",
+  "source": "LinkedIn job + official KU Leuven page",
+  "institution": "KU Leuven",
+  "city": "Leuven",
+  "topics": [
+   "fair ml",
+   "causal ml",
+   "process mining"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "edinburgh-ai4bi-cdt-2027",
+  "title": "Edinburgh AI4BI CDT (AI for Biomedical Innovation): 2027 entry, at least 12 funded 4-year studentships",
+  "lab": "UKRI AI Centre for Doctoral Training in Biomedical Innovation",
+  "url": "https://ai4bi-cdt.ed.ac.uk/join-our-cdt/how-to-apply",
+  "first_seen": "2026-12-17",
+  "deadline": "2027-01-20",
+  "fit": 6,
+  "chances": "Low",
+  "country": "United Kingdom",
+  "source": "web search + official CDT page (program call)",
+  "institution": "University of Edinburgh",
+  "city": "Edinburgh",
+  "topics": [
+   "biomedical ml",
+   "responsible ai"
+  ],
+  "industrial": false
  }
 ]

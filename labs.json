@@ -623,6 +623,56 @@
   ],
   "hook": "Bayesian edge reinforcement from user feedback as a signal-on-graph summarisation problem.",
   "lifecycle": "active",
-  "first_seen": "2026-12-16"
+  "first_seen": "2026-12-16",
+  "next_check": "2026-12-23"
+ },
+ {
+  "id": "weichwald-sebastian-copenhagen",
+  "pi": "Sebastian Weichwald",
+  "lab": "Causality co-lead, Pioneer Centre for AI; Department of Mathematical Sciences",
+  "institution": "University of Copenhagen",
+  "country": "Denmark",
+  "city": "Copenhagen",
+  "track": "B",
+  "fit": 7,
+  "why": "Causal representation learning and causal ML for decisions (diabetes, CGM data); hiring a PhD fellow (deadline 2027-01-05). Kevin's Bayesian / GLM / bootstrap stack and time-series work give an edge over pure-ML applicants.",
+  "recent_papers": [
+   "recent papers not verified tonight; see group page"
+  ],
+  "page_url": "https://cphaihub.com/jobs/7060-phd-fellowship-in-causality-and-machine-learning-for",
+  "openings_page": "https://www.aicentre.dk/jobs",
+  "last_checked": "2026-12-17",
+  "status": "recruiting: PhD fellowship, apply by 2027-01-05",
+  "topics": [
+   "causal ml"
+  ],
+  "hook": "Decision-aware representations: ranking losses as the objective when summarising high-frequency time series for treatment choice.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-17"
+ },
+ {
+  "id": "albarqouni-shadi-bonn",
+  "pi": "Shadi Albarqouni",
+  "lab": "Computational Imaging Research Lab (CIR), Clinic for Diagnostic and Interventional Radiology",
+  "institution": "University Hospital Bonn / University of Bonn",
+  "country": "Germany",
+  "city": "Bonn",
+  "track": "B",
+  "fit": 6,
+  "why": "Foundation models and vision-language models for medical imaging; open PhD (CIR/01/2027, open until filled). Kevin's dense prediction and multimodal fusion skills transfer; medical domain is new.",
+  "recent_papers": [
+   "recent papers not verified tonight; see lab page"
+  ],
+  "page_url": "https://albarqouni.github.io/",
+  "openings_page": "https://albarqouni.github.io/positions/phd-cir012027/",
+  "last_checked": "2026-12-17",
+  "status": "recruiting: PhD CIR/01/2027, open until filled",
+  "topics": [
+   "medical imaging",
+   "foundation models"
+  ],
+  "hook": "Multimodal fusion lessons from SAR + optical (ISPRS paper) applied to image + report fusion in radiology.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-17"
  }
 ]

@@ -12,9 +12,9 @@
    "url_verified": true,
    "status": "open",
    "current_deadline": "2027-01-08",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-17",
    "position_id": "ista-phd-program-2027",
-   "notes": "CS and Data Science tracks; up to 3 groups | 2026-12-12: confirmed open, 8 Jan 2027 15:00 CET, referees 12 Jan | 2026-12-13: re-confirmed 8 Jan 2027 15:00 CET, start 15 Sep 2027 | 2026-12-15: reconfirmed 8 Jan 2027"
+   "notes": "CS and Data Science tracks; up to 3 groups | 2026-12-12: confirmed open, 8 Jan 2027 15:00 CET, referees 12 Jan | 2026-12-13: re-confirmed 8 Jan 2027 15:00 CET, start 15 Sep 2027 | 2026-12-15: reconfirmed 8 Jan 2027 | 2026-12-17: phd.ista.ac.at: \"Applications for the 2027 PhD Program are now open\"; deadline 8 Jan 2027 unchanged"
   },
   {
    "id": "ellis-phd",
@@ -27,9 +27,9 @@
    "url_verified": true,
    "status": "closed",
    "current_deadline": "2026-10-31",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-17",
    "position_id": null,
-   "notes": "2026 central call closed 31 Oct 2026 (referees to 25 Nov); next portal expected ~Oct 2027 (inference)"
+   "notes": "2026 central call closed 31 Oct 2026 (referees to 25 Nov); next portal expected ~Oct 2027 (inference) | 2026-12-17: 2027 call closed 31 Oct 2026; interviews Jan-Feb 2027; next portal probably Oct 2027"
   },
   {
    "id": "imprs-is",
@@ -342,9 +342,9 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-17",
    "position_id": null,
-   "notes": "43rd cycle call not yet published (2026-12-10); 42nd cycle call was dated March 2026. | 42nd cycle third session 15 Feb 2027; no 43rd cycle call yet"
+   "notes": "43rd cycle call not yet published (2026-12-10); 42nd cycle call was dated March 2026. | 42nd cycle third session 15 Feb 2027; no 43rd cycle call yet | 2026-12-17: no 43rd-cycle call found yet; 42nd cycle session 2 closed 16 Nov 2026 (official page 404 tonight)"
   },
   {
    "id": "unito-phd",
@@ -372,9 +372,9 @@
    "url_verified": true,
    "status": "open",
    "current_deadline": "2027-01-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-17",
    "position_id": "polimi-dads-fediscovery-2027",
-   "notes": "42nd cycle 3rd call opened 14 Dec 2026 (deadline 14 Jan 2027, start 1 Feb 2027); 4th call opens 15 Mar 2027 (deadline 15 Apr 2027). Check every numbered call's scholarship list for ML-core topics (DADS, Information Technology)."
+   "notes": "42nd cycle 3rd call opened 14 Dec 2026 (deadline 14 Jan 2027, start 1 Feb 2027); 4th call opens 15 Mar 2027 (deadline 15 Apr 2027). Check every numbered call's scholarship list for ML-core topics (DADS, Information Technology). | 2026-12-17: 3rd call 14 Jan 2027 re-confirmed via search (polimi page 503)"
   },
   {
    "id": "bocconi-phd",
@@ -415,11 +415,11 @@
    "url": "https://www.phd-ai.it/",
    "typical_window": "~spring-summer each cycle",
    "url_verified": false,
-   "status": "unknown",
+   "status": "closed",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-17",
    "position_id": null,
-   "notes": ""
+   "notes": " | 2026-12-17: open calls for 26/27 all closed (Campus Bio-Medico 7 Sep, Sapienza 17 Jun, Naples 21 Jul, Pisa 10 Aug); AI for Industry (Polito) has no call this year"
   },
   {
    "id": "sissa-ds",
@@ -555,6 +555,36 @@
    "last_checked": null,
    "position_id": null,
    "notes": "added 2026-12-13; ML for Official Statistics lead is unverified"
+  },
+  {
+   "id": "edinburgh-ai4bi",
+   "name": "Edinburgh AI4BI CDT (AI for Biomedical Innovation), 2027 entry",
+   "institution": "University of Edinburgh",
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "url": "https://ai4bi-cdt.ed.ac.uk/join-our-cdt/how-to-apply",
+   "typical_window": "autumn-January",
+   "url_verified": true,
+   "status": "open",
+   "current_deadline": "2027-01-20",
+   "last_checked": "2026-12-17",
+   "position_id": "edinburgh-ai4bi-cdt-2027",
+   "notes": "2026-12-17: official page: deadline 13:00 UK 20 Jan 2027, interviews 1-5 Mar; >=12 funded 4-yr studentships, any nationality; needs 2-page proposal on a current AI4BI project"
+  },
+  {
+   "id": "pioneer-ai-centre",
+   "name": "Pioneer Centre for AI PhD fellowships (Copenhagen)",
+   "institution": "University of Copenhagen",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "url": "https://www.aicentre.dk/phd-fellowships",
+   "typical_window": "deadlines ~Aug (spring start) and ~Feb (fall start); DARA twice a year",
+   "url_verified": true,
+   "status": "unknown",
+   "current_deadline": null,
+   "last_checked": "2026-12-17",
+   "position_id": null,
+   "notes": "2026-12-17: page lists no dates; faculty ads on aicentre.dk/jobs, e.g. causality + ML (5 Jan 2027) tracked; \"PhDs in the Centre\" 31 May 2027 (title only)"
   }
  ]
 }
