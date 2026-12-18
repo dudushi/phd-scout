@@ -104,5 +104,28 @@
   "archived_on": "2026-12-16",
   "archive_reason": "deadline passed",
   "lab_kept": true
+ },
+ {
+  "id": "ai4i-turin-phd-geometric-cross-embodiment-policies",
+  "title": "PhD Position on Geometric Cross-embodiment Policies: Multimodal Representations and Multi-task Models (AI4I, DRIM national PhD)",
+  "lab": "AI4I (Italian Institute of Artificial Intelligence for Industry), PHI Lab",
+  "url": "https://drim.i-rim.it/en/admission/",
+  "first_seen": "2026-12-16",
+  "deadline": "2026-12-17",
+  "fit": 6,
+  "chances": "Low",
+  "country": "Italy",
+  "source": "LinkedIn job + DRIM admission page (deadline); topic card seen on LinkedIn only, ai4i.it page not found",
+  "institution": "AI4I Turin",
+  "city": "Turin",
+  "topics": [
+   "geometric deep learning",
+   "robot learning",
+   "multimodal"
+  ],
+  "industrial": false,
+  "archived_on": "2026-12-18",
+  "archive_reason": "deadline passed",
+  "lab_kept": false
  }
 ]

@@ -263,14 +263,6 @@
   "industrial": false,
   "pref": true
  },
- "ai4i-turin-phd-geometric-cross-embodiment-policies": {
-  "hub": "Turin",
-  "km": 0,
-  "where": "in",
-  "tier": 0,
-  "industrial": false,
-  "pref": true
- },
  "ku-pioneer-phd-causality-ml-treatment-decisions": {
   "hub": "Copenhagen",
   "km": 0,
@@ -300,6 +292,14 @@
   "km": 350,
   "where": "far",
   "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "jena-brenning-geoai-doctoral-2027": {
+  "hub": "Berlin",
+  "km": 217,
+  "where": "far",
+  "tier": 1,
   "industrial": false,
   "pref": false
  },
@@ -342,6 +342,14 @@
   "tier": 2,
   "industrial": false,
   "pref": false
+ },
+ "ai4i-turin-phd-geometric-cross-embodiment-policies": {
+  "hub": "Turin",
+  "km": 0,
+  "where": "in",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
  },
  "zhu-xiaoxiang": {
   "hub": "Munich",
@@ -540,6 +548,14 @@
   "km": 193,
   "where": "far",
   "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "brenning-alexander-jena": {
+  "hub": "Berlin",
+  "km": 217,
+  "where": "far",
+  "tier": 1,
   "industrial": false,
   "pref": false
  }

@@ -648,7 +648,8 @@
   ],
   "hook": "Decision-aware representations: ranking losses as the objective when summarising high-frequency time series for treatment choice.",
   "lifecycle": "active",
-  "first_seen": "2026-12-17"
+  "first_seen": "2026-12-17",
+  "next_check": "2026-12-31"
  },
  {
   "id": "albarqouni-shadi-bonn",
@@ -673,6 +674,32 @@
   ],
   "hook": "Multimodal fusion lessons from SAR + optical (ISPRS paper) applied to image + report fusion in radiology.",
   "lifecycle": "active",
-  "first_seen": "2026-12-17"
+  "first_seen": "2026-12-17",
+  "next_check": "2026-12-31"
+ },
+ {
+  "id": "brenning-alexander-jena",
+  "pi": "Alexander Brenning",
+  "lab": "Chair of Geoinformatics, ELLIS Unit Jena (GENAI-X)",
+  "institution": "Friedrich Schiller University Jena",
+  "country": "Germany",
+  "city": "Jena",
+  "track": "A",
+  "fit": 8,
+  "why": "Spatial machine learning, geostatistics and GeoAI for Earth surface processes and hazards; hiring a doctoral researcher (deadline 2027-01-18). Overlaps Kevin's spatial deforestation forecasting and uncertainty interests.",
+  "recent_papers": [
+   "recent papers not verified tonight; see group page"
+  ],
+  "page_url": "https://www.geographie.uni-jena.de/en/geoinformatics",
+  "openings_page": "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0",
+  "last_checked": "2026-12-18",
+  "status": "recruiting: doctoral researcher GeoAI, apply by 2027-01-18",
+  "topics": [
+   "remote sensing",
+   "spatial ml"
+  ],
+  "hook": "Spatial cross-validation and ranking losses for hazard / deforestation prioritisation: L2R4D ideas applied to susceptibility maps.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-18"
  }
 ]

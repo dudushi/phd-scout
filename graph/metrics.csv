@@ -1,126 +1,126 @@
 node,type,label,degree,weighted_degree,betweenness,closeness,eigenvector,dist_from_kevin,community,reach_ppr
-Kevin,kevin,Kevin,8,16,0.0846,0.3513,0.0239,0,0,0.20523
-T:graph ML,topic,graph ML,17,18,0.1716,0.3028,0.0332,1,1,0.04362
-T:computer vision,topic,computer vision,21,22,0.1858,0.3052,0.0378,1,0,0.06221
-T:remote sensing,topic,remote sensing,18,19,0.1109,0.2917,0.0308,1,0,0.05993
-T:learning-to-rank,topic,learning-to-rank,4,5,0.0014,0.2501,0.0078,1,0,0.03214
-T:Bayesian ML,topic,Bayesian ML,28,29,0.2615,0.3335,0.0493,1,2,0.05578
-T:time series,topic,time series,17,18,0.1064,0.2927,0.0305,1,8,0.04576
-P:kevin-l2r4d,paper,Learning to Rank in 2D: Differ,4,5,0.0036,0.2853,0.0079,1,0,0.03235
-P:kevin-fusion,paper,Multimodal Fusion for Deforest,3,4,0.0024,0.2843,0.0066,1,0,0.02689
-L:zhu-xiaoxiang,piA,Xiaoxiang Zhu,4,4,0.0238,0.267,0.0079,2,0,0.00884
-I:TU Munich,institution,TU Munich,1,1,0.0,0.2006,0.0029,3,0,0.00188
-L:kanoulas-evangelos,piA,Evangelos Kanoulas,5,6,0.007,0.247,0.0096,2,0,0.01705
-I:University of Amsterdam,institution,University of Amsterdam,4,4,0.0038,0.2432,0.0072,3,1,0.00787
-L:trapp-martin,piA,Martin Trapp,3,4,0.0032,0.2591,0.0068,2,8,0.00531
-I:KTH Royal Institute of Technology,institution,KTH Royal Institute of Technology,11,11,0.0234,0.2402,0.0175,3,8,0.01565
-L:nascetti-andrea,piA,Andrea Nascetti,4,5,0.0053,0.2501,0.0082,2,0,0.00954
-L:bagheri-shervin,piB,Shervin Bagheri,4,5,0.0078,0.2707,0.0082,2,8,0.00758
-L:reimers-reichstein-jena,piA,Christian Reimers / Markus Reichstein,4,4,0.0255,0.2833,0.0079,2,2,0.0079
-"I:Max Planck Institute for Biogeochemistry, Jena",institution,"Max Planck Institute for Biogeochemistry, Jena",1,1,0.0,0.2097,0.0029,3,2,0.00168
-L:lindeberg-tony,piB,Tony Lindeberg,3,4,0.002,0.2325,0.007,2,8,0.00628
-L:carvalho-pedro,piB,Pedro Carvalho / Julian Merder,4,5,0.0099,0.2617,0.0089,2,8,0.00736
-I:Aarhus University (Roskilde),institution,Aarhus University (Roskilde),2,2,0.0,0.1981,0.0042,3,8,0.0025
-L:hrysiewicz-alexis,piA,Alexis Hrysiewicz,3,4,0.0064,0.216,0.0078,2,10,0.0068
-I:University College Dublin,institution,University College Dublin,2,2,0.0,0.1707,0.0045,3,10,0.00289
-L:bremond-francois,piB,Francois Bremond,3,4,0.0064,0.2233,0.008,2,9,0.00609
-I:Inria Centre at Universite Cote d'Azur,institution,Inria Centre at Universite Cote d'Azur,2,2,0.0,0.1753,0.0046,3,9,0.00259
-L:stadtfeld-christoph,piA,Christoph Stadtfeld,4,5,0.0076,0.2635,0.0086,2,1,0.00719
-I:ETH Zurich,institution,ETH Zurich,4,4,0.0011,0.2154,0.007,3,1,0.00494
-L:vogt-julia,piB,Julia Vogt,4,5,0.0068,0.2617,0.0084,2,1,0.00734
-L:mohammadi-reza-uva,piA,Reza Mohammadi,3,3,0.0086,0.2661,0.0057,2,1,0.00537
-L:asgarimehr-forootan-aau,piB,Milad Asgarimehr / Ehsan Forootan,3,3,0.0143,0.2352,0.0066,2,8,0.00638
-I:Aalborg University,institution,Aalborg University,1,1,0.0,0.1821,0.0031,3,8,0.00181
-L:kriege-nils-univie,piA,Nils M. Kriege,2,2,0.0129,0.2214,0.0059,2,1,0.00322
-I:University of Vienna,institution,University of Vienna,1,1,0.0,0.1737,0.0037,3,1,0.00137
-L:watch-munich-center-for-machine-learning-tum-lmu,piA,Munich Center for Machine Learning (TUM + LMU),5,5,0.0541,0.3363,0.0094,2,0,0.01026
-I:Munich Center for Machine Learning (TUM + LMU),institution,Munich Center for Machine Learning (TUM + LMU),1,1,0.0,0.2374,0.0028,3,0,0.00174
-L:iosifidis-alexandros-tampere,piA,Alexandros Iosifidis,3,3,0.0211,0.2566,0.0069,2,1,0.00556
-I:Tampere University,institution,Tampere University,1,1,0.0,0.1947,0.0032,3,1,0.00158
-L:lampert-christoph-ista,piA,Christoph H. Lampert,4,5,0.0132,0.2906,0.0082,2,2,0.00747
-I:Institute of Science and Technology Austria (ISTA),institution,Institute of Science and Technology Austria (ISTA),4,4,0.0001,0.2252,0.0068,3,2,0.00477
-L:locatello-francesco-ista,piB,Francesco Locatello,4,5,0.007,0.2823,0.0083,2,2,0.00713
-L:mondelli-marco-ista,piB,Marco Mondelli,3,4,0.0014,0.267,0.0067,2,2,0.00507
-L:hinne-max-radboud,piA,Max Hinne,2,2,0.0064,0.2374,0.0049,2,2,0.00256
-I:Radboud University,institution,Radboud University,2,2,0.0001,0.1842,0.0054,3,2,0.00218
-L:bacallado-sergio-cambridge,piB,Sergio Bacallado,3,3,0.0127,0.2626,0.0064,2,2,0.00475
-I:University of Cambridge,institution,University of Cambridge,2,2,0.0002,0.1991,0.005,3,2,0.00249
-L:giraldo-jhony-telecom-paris,piA,Jhony H. Giraldo,3,4,0.0062,0.2233,0.009,2,1,0.00468
-"I:Telecom Paris, Institut Polytechnique de Paris",institution,"Telecom Paris, Institut Polytechnique de Paris",2,2,0.0,0.176,0.0051,3,1,0.0019
-L:weichwald-sebastian-copenhagen,piB,Sebastian Weichwald,3,4,0.0003,0.0363,0.0114,,5,1e-05
-T:causal ml,topic,causal ml,3,3,0.0026,0.0435,0.0093,,5,1e-05
-I:University of Copenhagen,institution,University of Copenhagen,2,2,0.0,0.0284,0.0061,,5,1e-05
-L:albarqouni-shadi-bonn,piB,Shadi Albarqouni,4,5,0.0002,0.0336,0.0126,,3,1e-05
-T:medical imaging,topic,medical imaging,2,2,0.0,0.0252,0.0055,,3,0.0
-T:foundation models,topic,foundation models,2,2,0.0,0.0252,0.0055,,3,0.0
-I:University Hospital Bonn / University of Bonn,institution,University Hospital Bonn / University of Bonn,2,2,0.0,0.0252,0.0055,,3,0.0
-O:polimi-dads-fediscovery-2027,position,Politecnico di Milano,5,5,0.0443,0.2417,0.0144,2,4,0.00417
-I:Politecnico di Milano,institution,Politecnico di Milano,2,2,0.0003,0.1869,0.0058,3,4,0.00171
-T:federated learning,topic,federated learning,1,1,0.0,0.186,0.0037,3,4,0.00071
-T:uncertainty quantification,topic,uncertainty quantification,1,1,0.0,0.186,0.0037,3,4,0.00071
-T:agentic ai,topic,agentic ai,1,1,0.0,0.186,0.0037,3,4,0.00071
-O:uva-evelyn-2-phds-ai-for-science,position,University of Amsterdam,5,6,0.007,0.247,0.0096,2,0,0.01705
-O:telecom-paris-phd-signal-aware-graph-summarization,position,"Telecom Paris, Institut ",5,6,0.0318,0.2245,0.0142,2,1,0.0064
-T:gnn theory,topic,gnn theory,1,1,0.0,0.1756,0.0032,3,1,0.00091
-T:graph signal processing,topic,graph signal processing,1,1,0.0,0.1756,0.0032,3,1,0.00091
-O:radboud-metabayes-phd-bayesian-model-discovery,position,Radboud University,2,2,0.0064,0.2374,0.0049,2,2,0.00256
-O:ista-phd-program-2027,position,Institute of Science and,7,10,0.0376,0.3088,0.0156,2,2,0.01423
-O:kth-phd-probabilistic-ml-trapp,position,KTH Royal Institute of T,4,5,0.0095,0.2707,0.0083,2,8,0.00726
-O:aarhus-phd-hydrothermal-drought-rs,position,Aarhus University,3,3,0.0143,0.2352,0.0066,2,8,0.00638
-I:Aarhus University,institution,Aarhus University,1,1,0.0,0.1821,0.0031,3,8,0.00181
-O:ku-pioneer-phd-causality-ml-treatment-decisions,position,University of Copenhagen,5,6,0.0023,0.0408,0.0175,,5,2e-05
-T:representation learning,topic,representation learning,1,1,0.0,0.0272,0.0037,,5,0.0
-T:statistics,topic,statistics,1,1,0.0,0.0272,0.0037,,5,0.0
-O:cambridge-astrazeneca-phd-physics-guided-representation-learning-drug-discovery,position,University of Cambridge,2,2,0.0044,0.2374,0.0048,2,2,0.00269
-O:uva-phd-bayesian-statistics-deep-learning,position,University of Amsterdam,3,3,0.0086,0.2661,0.0057,2,1,0.00537
-O:polito-phd-42cycle-third-session,position,Politecnico di Torino,4,4,0.0326,0.2823,0.0081,2,0,0.00872
-I:Politecnico di Torino,institution,Politecnico di Torino,1,1,0.0,0.2091,0.0029,3,0,0.00185
-O:sap-cifre-phd-agentic-kg,position,SAP Labs France,2,2,0.0129,0.2214,0.0059,2,1,0.00322
-I:SAP Labs France,institution,SAP Labs France,1,1,0.0,0.1737,0.0037,3,1,0.00137
-O:julich-ias8-phd-bayesian-dl-live-cell-microscopy,position,Forschungszentrum Julich,3,3,0.0226,0.2754,0.0068,2,2,0.00532
-I:Forschungszentrum Julich,institution,Forschungszentrum Julich,1,1,0.0,0.2053,0.0031,3,2,0.00151
-O:milestone-aau-industrial-phd-efficient-video-analytics,position,Milestone Systems,2,2,0.0129,0.2226,0.0058,2,0,0.00376
-I:Milestone Systems,institution,Milestone Systems,1,1,0.0,0.1745,0.0036,3,0,0.0016
-O:ai4i-turin-phd-geometric-cross-embodiment-policies,position,AI4I Turin,4,4,0.0008,0.0323,0.019,,6,1e-05
-I:AI4I Turin,institution,AI4I Turin,1,1,0.0,0.0184,0.0052,,6,1e-05
-T:geometric deep learning,topic,geometric deep learning,1,1,0.0,0.0184,0.0052,,6,1e-05
-T:robot learning,topic,robot learning,1,1,0.0,0.0184,0.0052,,6,1e-05
-T:multimodal,topic,multimodal,1,1,0.0,0.0184,0.0052,,6,1e-05
-O:kth-phd-probabilistic-ml-fluid-mechanics,position,KTH Royal Institute of T,4,5,0.0078,0.2707,0.0082,2,8,0.00758
-O:kth-licentiate-ai-multisensor-railway,position,KTH Royal Institute of T,4,5,0.0053,0.2501,0.0082,2,0,0.00954
-O:ellis-tampere-multimodal-phd,position,Tampere University / ELL,2,2,0.0129,0.2226,0.0058,2,0,0.00376
-I:Tampere University / ELLIS Institute Finland,institution,Tampere University / ELLIS Institute Finland,1,1,0.0,0.1745,0.0036,3,0,0.0016
-O:aarhus-phd-distributional-regression-env-risk,position,Aarhus University (Roski,4,5,0.0099,0.2617,0.0089,2,8,0.00736
-O:exeter-nerc-gw4-ml-weather-building-blocks,position,University of Exeter,3,3,0.0143,0.2352,0.0066,2,8,0.00638
-I:University of Exeter,institution,University of Exeter,1,1,0.0,0.1821,0.0031,3,8,0.00181
-O:kth-phd-ml-lindeberg-covariant-networks,position,KTH Royal Institute of T,3,4,0.002,0.2325,0.007,2,8,0.00628
-O:edinburgh-ai4bi-cdt-2027,position,University of Edinburgh,3,3,0.0004,0.0242,0.0153,,7,1e-05
-I:University of Edinburgh,institution,University of Edinburgh,1,1,0.0,0.0145,0.0056,,7,1e-05
-T:biomedical ml,topic,biomedical ml,1,1,0.0,0.0145,0.0056,,7,1e-05
-T:responsible ai,topic,responsible ai,1,1,0.0,0.0145,0.0056,,7,1e-05
-O:ntnu-two-phd-ml-trustworthy-distributed-decisions,position,Norwegian University of ,3,3,0.017,0.2626,0.0069,2,1,0.00487
-I:Norwegian University of Science and Technology (NTNU),institution,Norwegian University of Science and Technology (NTNU),1,1,0.0,0.1981,0.0032,3,1,0.00138
-O:dfki-nexbite-3-phds-heilbronn,position,DFKI,2,2,0.0129,0.2214,0.0059,2,1,0.00322
-I:DFKI,institution,DFKI,1,1,0.0,0.1737,0.0037,3,1,0.00137
-O:ethz-phd-ml-medical-data-science-vogt,position,ETH Zurich,4,5,0.0068,0.2617,0.0084,2,1,0.00734
-O:bosch-research-phd-neural-3d-scene-cabin,position,Robert Bosch GmbH (Bosch,2,2,0.0129,0.2226,0.0058,2,0,0.00376
-I:Robert Bosch GmbH (Bosch Research),institution,Robert Bosch GmbH (Bosch Research),1,1,0.0,0.1745,0.0036,3,0,0.0016
-O:bonn-albarqouni-phd-foundation-vlm-medicine,position,University Hospital Bonn,5,6,0.0007,0.0403,0.0154,,3,1e-05
-T:vision-language,topic,vision-language,1,1,0.0,0.0224,0.0034,,3,0.0
-O:kth-licentiate-ai-spatial-planning,position,KTH Royal Institute of T,2,2,0.001,0.2239,0.0039,2,8,0.00389
-O:tue-phd-hybrid-mechanistic-ai-modeling-coronary-artery-disease,position,Eindhoven University of ,2,2,0.0129,0.216,0.0057,2,8,0.00338
-I:Eindhoven University of Technology,institution,Eindhoven University of Technology,1,1,0.0,0.1703,0.0036,3,8,0.00144
-O:inria-stars-phd-plant-insect-foundation,position,Inria Centre at Universi,3,4,0.0064,0.2233,0.008,2,9,0.00609
-O:umcg-phd-safe-semi-autonomous-ai-radiology,position,University Medical Cente,2,2,0.0129,0.2226,0.0058,2,0,0.00376
-I:University Medical Center Groningen,institution,University Medical Center Groningen,1,1,0.0,0.1745,0.0036,3,0,0.0016
-O:kth-phd-scalable-ml,position,KTH Royal Institute of T,2,2,0.001,0.2226,0.004,2,8,0.00337
-O:kuleuven-faim-msca-3-phds-fair-ai,position,KU Leuven,4,4,0.0028,0.0384,0.0151,,5,1e-05
-I:KU Leuven,institution,KU Leuven,1,1,0.0,0.0261,0.0044,,5,0.0
-T:fair ml,topic,fair ml,1,1,0.0,0.0261,0.0044,,5,0.0
-T:process mining,topic,process mining,1,1,0.0,0.0261,0.0044,,5,0.0
-O:ucd-phd-peatland-insar,position,University College Dubli,3,4,0.0064,0.216,0.0078,2,10,0.0068
-O:ethz-phd-statistical-network-modeling-stadtfeld,position,ETH Zurich,4,5,0.0076,0.2635,0.0086,2,1,0.00719
-O:kth-licentiate-compound-climate-risks,position,KTH Royal Institute of T,3,3,0.0034,0.2388,0.0054,2,8,0.00605
-O:supsi-idsia-phd-causal-multi-agent,position,SUPSI,2,2,0.0129,0.2374,0.0057,2,2,0.00256
-I:SUPSI,institution,SUPSI,1,1,0.0,0.1834,0.0036,3,2,0.00109
-O:polimi-phd-online-learning-game-theory,position,Politecnico di Milano,2,2,0.0062,0.2374,0.0051,2,4,0.00236
+Kevin,kevin,Kevin,8,16,0.0955,0.3665,0.024,0,0,0.204
+T:graph ML,topic,graph ML,17,18,0.1822,0.3126,0.0332,1,1,0.04308
+T:computer vision,topic,computer vision,21,22,0.1962,0.3149,0.0379,1,0,0.06105
+T:remote sensing,topic,remote sensing,20,21,0.1758,0.3126,0.0345,1,0,0.06026
+T:learning-to-rank,topic,learning-to-rank,4,5,0.0014,0.2612,0.0078,1,0,0.03177
+T:Bayesian ML,topic,Bayesian ML,28,29,0.2756,0.3421,0.0494,1,5,0.05498
+T:time series,topic,time series,17,18,0.1126,0.3029,0.0305,1,7,0.04476
+P:kevin-l2r4d,paper,Learning to Rank in 2D: Differ,4,5,0.0049,0.3008,0.0079,1,0,0.03187
+P:kevin-fusion,paper,Multimodal Fusion for Deforest,3,4,0.0035,0.2997,0.0066,1,0,0.02647
+L:zhu-xiaoxiang,piA,Xiaoxiang Zhu,4,4,0.0266,0.2823,0.008,2,0,0.00843
+I:TU Munich,institution,TU Munich,1,1,0.0,0.2117,0.0029,3,0,0.00179
+L:kanoulas-evangelos,piA,Evangelos Kanoulas,5,6,0.0088,0.2619,0.0097,2,0,0.0165
+I:University of Amsterdam,institution,University of Amsterdam,4,4,0.0042,0.2543,0.0072,3,1,0.00766
+L:trapp-martin,piA,Martin Trapp,3,4,0.0032,0.2659,0.0068,2,7,0.00518
+I:KTH Royal Institute of Technology,institution,KTH Royal Institute of Technology,11,11,0.0249,0.2514,0.0175,3,7,0.01504
+L:nascetti-andrea,piA,Andrea Nascetti,4,5,0.007,0.2651,0.0082,2,0,0.00903
+L:bagheri-shervin,piB,Shervin Bagheri,4,5,0.0078,0.2769,0.0082,2,7,0.0074
+L:reimers-reichstein-jena,piA,Christian Reimers / Markus Reichstein,4,4,0.032,0.2987,0.0079,2,7,0.00752
+"I:Max Planck Institute for Biogeochemistry, Jena",institution,"Max Planck Institute for Biogeochemistry, Jena",1,1,0.0,0.2208,0.0029,3,7,0.0016
+L:lindeberg-tony,piB,Tony Lindeberg,3,4,0.002,0.2403,0.007,2,7,0.00612
+L:carvalho-pedro,piB,Pedro Carvalho / Julian Merder,4,5,0.0103,0.2684,0.0089,2,5,0.00723
+I:Aarhus University (Roskilde),institution,Aarhus University (Roskilde),2,2,0.0,0.2043,0.0042,3,5,0.00246
+L:hrysiewicz-alexis,piA,Alexis Hrysiewicz,3,4,0.0067,0.2301,0.0079,2,10,0.00618
+I:University College Dublin,institution,University College Dublin,2,2,0.0,0.1813,0.0045,3,10,0.00263
+L:bremond-francois,piB,Francois Bremond,3,4,0.0067,0.2314,0.008,2,8,0.00598
+I:Inria Centre at Universite Cote d'Azur,institution,Inria Centre at Universite Cote d'Azur,2,2,0.0,0.1821,0.0046,3,8,0.00254
+L:stadtfeld-christoph,piA,Christoph Stadtfeld,4,5,0.0077,0.27,0.0086,2,1,0.00709
+I:ETH Zurich,institution,ETH Zurich,4,4,0.0011,0.2208,0.007,3,1,0.00486
+L:vogt-julia,piB,Julia Vogt,4,5,0.007,0.2684,0.0085,2,1,0.00721
+L:mohammadi-reza-uva,piA,Reza Mohammadi,3,3,0.0086,0.2726,0.0057,2,1,0.00527
+L:asgarimehr-forootan-aau,piB,Milad Asgarimehr / Ehsan Forootan,3,3,0.0159,0.2499,0.0067,2,7,0.006
+I:Aalborg University,institution,Aalborg University,1,1,0.0,0.193,0.0031,3,7,0.0017
+L:kriege-nils-univie,piA,Nils M. Kriege,2,2,0.0135,0.2295,0.0059,2,1,0.00318
+I:University of Vienna,institution,University of Vienna,1,1,0.0,0.1806,0.0037,3,1,0.00135
+L:watch-munich-center-for-machine-learning-tum-lmu,piA,Munich Center for Machine Learning (TUM + LMU),5,5,0.0646,0.3517,0.0095,2,0,0.00987
+I:Munich Center for Machine Learning (TUM + LMU),institution,Munich Center for Machine Learning (TUM + LMU),1,1,0.0,0.2485,0.0028,3,0,0.00168
+L:iosifidis-alexandros-tampere,piA,Alexandros Iosifidis,3,3,0.0217,0.2635,0.0069,2,1,0.00546
+I:Tampere University,institution,Tampere University,1,1,0.0,0.201,0.0032,3,1,0.00155
+L:lampert-christoph-ista,piA,Christoph H. Lampert,4,5,0.0134,0.2957,0.0082,2,5,0.00735
+I:Institute of Science and Technology Austria (ISTA),institution,Institute of Science and Technology Austria (ISTA),4,4,0.0001,0.2301,0.0068,3,5,0.00469
+L:locatello-francesco-ista,piB,Francesco Locatello,4,5,0.0071,0.2879,0.0083,2,5,0.00702
+L:mondelli-marco-ista,piB,Marco Mondelli,3,4,0.0015,0.2734,0.0067,2,5,0.00499
+L:hinne-max-radboud,piA,Max Hinne,2,2,0.0067,0.245,0.0049,2,5,0.00252
+I:Radboud University,institution,Radboud University,2,2,0.0001,0.1909,0.0054,3,5,0.00214
+L:bacallado-sergio-cambridge,piB,Sergio Bacallado,3,3,0.0131,0.2692,0.0064,2,5,0.00469
+I:University of Cambridge,institution,University of Cambridge,2,2,0.0002,0.2052,0.005,3,5,0.00246
+L:giraldo-jhony-telecom-paris,piA,Jhony H. Giraldo,3,4,0.0066,0.2314,0.009,2,1,0.00462
+"I:Telecom Paris, Institut Polytechnique de Paris",institution,"Telecom Paris, Institut Polytechnique de Paris",2,2,0.0,0.1829,0.0051,3,1,0.00188
+L:weichwald-sebastian-copenhagen,piB,Sebastian Weichwald,3,4,0.0003,0.0363,0.0114,,9,2e-05
+T:causal ml,topic,causal ml,3,3,0.0026,0.0435,0.0093,,9,1e-05
+I:University of Copenhagen,institution,University of Copenhagen,2,2,0.0,0.0284,0.0061,,9,1e-05
+L:albarqouni-shadi-bonn,piB,Shadi Albarqouni,4,5,0.0002,0.0336,0.0126,,2,2e-05
+T:medical imaging,topic,medical imaging,2,2,0.0,0.0252,0.0055,,2,1e-05
+T:foundation models,topic,foundation models,2,2,0.0,0.0252,0.0055,,2,1e-05
+I:University Hospital Bonn / University of Bonn,institution,University Hospital Bonn / University of Bonn,2,2,0.0,0.0252,0.0055,,2,1e-05
+L:brenning-alexander-jena,piA,Alexander Brenning,4,5,0.0132,0.232,0.0102,2,3,0.00625
+T:spatial ml,topic,spatial ml,2,2,0.0,0.1829,0.0047,3,3,0.00208
+I:Friedrich Schiller University Jena,institution,Friedrich Schiller University Jena,2,2,0.0,0.1829,0.0047,3,3,0.00208
+O:polimi-dads-fediscovery-2027,position,Politecnico di Milano,5,5,0.0466,0.2492,0.0145,2,4,0.00411
+I:Politecnico di Milano,institution,Politecnico di Milano,2,2,0.0003,0.1934,0.0058,3,4,0.00169
+T:federated learning,topic,federated learning,1,1,0.0,0.1926,0.0037,3,4,0.0007
+T:uncertainty quantification,topic,uncertainty quantification,1,1,0.0,0.1926,0.0037,3,4,0.0007
+T:agentic ai,topic,agentic ai,1,1,0.0,0.1926,0.0037,3,4,0.0007
+O:uva-evelyn-2-phds-ai-for-science,position,University of Amsterdam,5,6,0.0088,0.2619,0.0097,2,0,0.0165
+O:telecom-paris-phd-signal-aware-graph-summarization,position,"Telecom Paris, Institut ",5,6,0.0334,0.2326,0.0142,2,1,0.00632
+T:gnn theory,topic,gnn theory,1,1,0.0,0.1825,0.0032,3,1,0.00089
+T:graph signal processing,topic,graph signal processing,1,1,0.0,0.1825,0.0032,3,1,0.00089
+O:radboud-metabayes-phd-bayesian-model-discovery,position,Radboud University,2,2,0.0067,0.245,0.0049,2,5,0.00252
+O:ista-phd-program-2027,position,Institute of Science and,7,10,0.0379,0.3126,0.0156,2,5,0.01401
+O:kth-phd-probabilistic-ml-trapp,position,KTH Royal Institute of T,4,5,0.0095,0.2769,0.0084,2,7,0.00709
+O:jena-brenning-geoai-doctoral-2027,position,Friedrich Schiller Unive,5,6,0.0267,0.2326,0.0126,2,3,0.0072
+T:uncertainty,topic,uncertainty,1,1,0.0,0.1825,0.003,3,3,0.00102
+O:aarhus-phd-hydrothermal-drought-rs,position,Aarhus University,3,3,0.0159,0.2499,0.0067,2,7,0.006
+I:Aarhus University,institution,Aarhus University,1,1,0.0,0.193,0.0031,3,7,0.0017
+O:ku-pioneer-phd-causality-ml-treatment-decisions,position,University of Copenhagen,5,6,0.0023,0.0408,0.0175,,9,3e-05
+T:representation learning,topic,representation learning,1,1,0.0,0.0272,0.0037,,9,0.0
+T:statistics,topic,statistics,1,1,0.0,0.0272,0.0037,,9,0.0
+O:cambridge-astrazeneca-phd-physics-guided-representation-learning-drug-discovery,position,University of Cambridge,2,2,0.0046,0.245,0.0048,2,5,0.00266
+O:uva-phd-bayesian-statistics-deep-learning,position,University of Amsterdam,3,3,0.0086,0.2726,0.0057,2,1,0.00527
+O:polito-phd-42cycle-third-session,position,Politecnico di Torino,4,4,0.0382,0.2977,0.0081,2,0,0.00834
+I:Politecnico di Torino,institution,Politecnico di Torino,1,1,0.0,0.2203,0.0029,3,0,0.00177
+O:sap-cifre-phd-agentic-kg,position,SAP Labs France,2,2,0.0135,0.2295,0.0059,2,1,0.00318
+I:SAP Labs France,institution,SAP Labs France,1,1,0.0,0.1806,0.0037,3,1,0.00135
+O:julich-ias8-phd-bayesian-dl-live-cell-microscopy,position,Forschungszentrum Julich,3,3,0.0233,0.2814,0.0068,2,5,0.00523
+I:Forschungszentrum Julich,institution,Forschungszentrum Julich,1,1,0.0,0.2112,0.0031,3,5,0.00148
+O:milestone-aau-industrial-phd-efficient-video-analytics,position,Milestone Systems,2,2,0.0135,0.2308,0.0058,2,0,0.00369
+I:Milestone Systems,institution,Milestone Systems,1,1,0.0,0.1813,0.0037,3,0,0.00157
+O:kth-phd-probabilistic-ml-fluid-mechanics,position,KTH Royal Institute of T,4,5,0.0078,0.2769,0.0082,2,7,0.0074
+O:kth-licentiate-ai-multisensor-railway,position,KTH Royal Institute of T,4,5,0.007,0.2651,0.0082,2,0,0.00903
+O:ellis-tampere-multimodal-phd,position,Tampere University / ELL,2,2,0.0135,0.2308,0.0058,2,0,0.00369
+I:Tampere University / ELLIS Institute Finland,institution,Tampere University / ELLIS Institute Finland,1,1,0.0,0.1813,0.0037,3,0,0.00157
+O:aarhus-phd-distributional-regression-env-risk,position,Aarhus University (Roski,4,5,0.0103,0.2684,0.0089,2,5,0.00723
+O:exeter-nerc-gw4-ml-weather-building-blocks,position,University of Exeter,3,3,0.0159,0.2499,0.0067,2,7,0.006
+I:University of Exeter,institution,University of Exeter,1,1,0.0,0.193,0.0031,3,7,0.0017
+O:kth-phd-ml-lindeberg-covariant-networks,position,KTH Royal Institute of T,3,4,0.002,0.2403,0.007,2,7,0.00612
+O:edinburgh-ai4bi-cdt-2027,position,University of Edinburgh,3,3,0.0004,0.0242,0.0154,,6,3e-05
+I:University of Edinburgh,institution,University of Edinburgh,1,1,0.0,0.0145,0.0055,,6,0.0
+T:biomedical ml,topic,biomedical ml,1,1,0.0,0.0145,0.0055,,6,0.0
+T:responsible ai,topic,responsible ai,1,1,0.0,0.0145,0.0055,,6,0.0
+O:ntnu-two-phd-ml-trustworthy-distributed-decisions,position,Norwegian University of ,3,3,0.0177,0.2692,0.0069,2,1,0.0048
+I:Norwegian University of Science and Technology (NTNU),institution,Norwegian University of Science and Technology (NTNU),1,1,0.0,0.2043,0.0032,3,1,0.00136
+O:dfki-nexbite-3-phds-heilbronn,position,DFKI,2,2,0.0135,0.2295,0.0059,2,1,0.00318
+I:DFKI,institution,DFKI,1,1,0.0,0.1806,0.0037,3,1,0.00135
+O:ethz-phd-ml-medical-data-science-vogt,position,ETH Zurich,4,5,0.007,0.2684,0.0085,2,1,0.00721
+O:bosch-research-phd-neural-3d-scene-cabin,position,Robert Bosch GmbH (Bosch,2,2,0.0135,0.2308,0.0058,2,0,0.00369
+I:Robert Bosch GmbH (Bosch Research),institution,Robert Bosch GmbH (Bosch Research),1,1,0.0,0.1813,0.0037,3,0,0.00157
+O:bonn-albarqouni-phd-foundation-vlm-medicine,position,University Hospital Bonn,5,6,0.0007,0.0403,0.0154,,2,2e-05
+T:vision-language,topic,vision-language,1,1,0.0,0.0224,0.0034,,2,0.0
+O:kth-licentiate-ai-spatial-planning,position,KTH Royal Institute of T,2,2,0.0015,0.2383,0.004,2,7,0.0036
+O:tue-phd-hybrid-mechanistic-ai-modeling-coronary-artery-disease,position,Eindhoven University of ,2,2,0.0135,0.2242,0.0057,2,7,0.00331
+I:Eindhoven University of Technology,institution,Eindhoven University of Technology,1,1,0.0,0.1773,0.0036,3,7,0.00141
+O:inria-stars-phd-plant-insect-foundation,position,Inria Centre at Universi,3,4,0.0067,0.2314,0.008,2,8,0.00598
+O:umcg-phd-safe-semi-autonomous-ai-radiology,position,University Medical Cente,2,2,0.0135,0.2308,0.0058,2,0,0.00369
+I:University Medical Center Groningen,institution,University Medical Center Groningen,1,1,0.0,0.1813,0.0037,3,0,0.00157
+O:kth-phd-scalable-ml,position,KTH Royal Institute of T,2,2,0.001,0.2308,0.004,2,7,0.00328
+O:kuleuven-faim-msca-3-phds-fair-ai,position,KU Leuven,4,4,0.0028,0.0384,0.0151,,9,2e-05
+I:KU Leuven,institution,KU Leuven,1,1,0.0,0.0261,0.0044,,9,0.0
+T:fair ml,topic,fair ml,1,1,0.0,0.0261,0.0044,,9,0.0
+T:process mining,topic,process mining,1,1,0.0,0.0261,0.0044,,9,0.0
+O:ucd-phd-peatland-insar,position,University College Dubli,3,4,0.0067,0.2301,0.0079,2,10,0.00618
+O:ethz-phd-statistical-network-modeling-stadtfeld,position,ETH Zurich,4,5,0.0077,0.27,0.0086,2,1,0.00709
+O:kth-licentiate-compound-climate-risks,position,KTH Royal Institute of T,3,3,0.0049,0.2536,0.0054,2,7,0.00571
+O:supsi-idsia-phd-causal-multi-agent,position,SUPSI,2,2,0.0135,0.245,0.0057,2,5,0.00252
+I:SUPSI,institution,SUPSI,1,1,0.0,0.19,0.0036,3,5,0.00107
+O:polimi-phd-online-learning-game-theory,position,Politecnico di Milano,2,2,0.0065,0.245,0.0051,2,4,0.00233

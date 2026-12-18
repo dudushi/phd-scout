@@ -594,26 +594,6 @@
   "industrial": false
  },
  {
-  "id": "ai4i-turin-phd-geometric-cross-embodiment-policies",
-  "title": "PhD Position on Geometric Cross-embodiment Policies: Multimodal Representations and Multi-task Models (AI4I, DRIM national PhD)",
-  "lab": "AI4I (Italian Institute of Artificial Intelligence for Industry), PHI Lab",
-  "url": "https://drim.i-rim.it/en/admission/",
-  "first_seen": "2026-12-16",
-  "deadline": "2026-12-17",
-  "fit": 6,
-  "chances": "Low",
-  "country": "Italy",
-  "source": "LinkedIn job + DRIM admission page (deadline); topic card seen on LinkedIn only, ai4i.it page not found",
-  "institution": "AI4I Turin",
-  "city": "Turin",
-  "topics": [
-   "geometric deep learning",
-   "robot learning",
-   "multimodal"
-  ],
-  "industrial": false
- },
- {
   "id": "ku-pioneer-phd-causality-ml-treatment-decisions",
   "title": "PhD fellowship in causality and machine learning for treatment decisions (Pioneer Centre for AI + SMARTBiomed)",
   "lab": "Sebastian Weichwald, Erin Gabriel",
@@ -689,6 +669,26 @@
   "topics": [
    "biomedical ml",
    "responsible ai"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "jena-brenning-geoai-doctoral-2027",
+  "title": "Doctoral Researcher in Geoinformatics (GeoAI, spatial machine learning; GENAI-X project)",
+  "lab": "Alexander Brenning, Chair of Geoinformatics (ELLIS Unit Jena)",
+  "url": "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0",
+  "first_seen": "2026-12-18",
+  "deadline": "2027-01-18",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "EGU jobs board + official Jena job page",
+  "institution": "Friedrich Schiller University Jena",
+  "city": "Jena",
+  "topics": [
+   "remote sensing",
+   "spatial ml",
+   "uncertainty"
   ],
   "industrial": false
  }
