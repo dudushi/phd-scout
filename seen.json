@@ -691,5 +691,64 @@
    "uncertainty"
   ],
   "industrial": false
+ },
+ {
+  "id": "bosch-phd-explainable-multimodal-medical-diagnostics-2026-12",
+  "title": "PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems",
+  "lab": "Bosch Research (Vivalytic microfluidic diagnostics), industrial PhD",
+  "url": "https://de.linkedin.com/jobs/view/phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems-at-bosch-4502924631",
+  "first_seen": "2026-12-19",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job (official Bosch page not found; apply via Bosch careers, HR contact in LinkedIn ad)",
+  "institution": "Robert Bosch GmbH",
+  "city": "Renningen",
+  "topics": [
+   "multimodal",
+   "explainability",
+   "uncertainty"
+  ],
+  "industrial": true
+ },
+ {
+  "id": "jku-linz-phd-ai-neuroscience-2027",
+  "title": "Universitaetsassistent*in (PhD position) for AI in Neuroscience (Transformative Healthcare with AI)",
+  "lab": "Ramona Leenings, Dept. of Neurology, Medical Faculty",
+  "url": "https://at.linkedin.com/jobs/view/universit%C3%A4tsassistent-in-mit-diplom-master-ph-d-position-f%C3%BCr-ki-in-den-neurowissenschaften-at-johannes-kepler-universit%C3%A4t-linz-4492792825",
+  "first_seen": "2026-12-19",
+  "deadline": "2027-01-05",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Austria",
+  "source": "LinkedIn job (content verified in the posting; JKU portal link not shown)",
+  "institution": "Johannes Kepler University Linz",
+  "city": "Linz",
+  "topics": [
+   "medical imaging",
+   "time series",
+   "uncertainty"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "porsche-phd-ai-large-physics-models-occupant-protection",
+  "title": "Doktorand (m/w/d) Kuenstliche Intelligenz und Large Physics Modelle im Insassenschutz (2 years, fixed term)",
+  "lab": "Porsche AG, vehicle safety, industrial PhD",
+  "url": "https://de.linkedin.com/jobs/view/doktorand-m-w-d-k%C3%BCnstliche-intelligenz-und-large-physics-modelle-im-insassenschutz-bef%C3%BCr-2-jahre-at-porsche-ag-4502547542",
+  "first_seen": "2026-12-19",
+  "deadline": null,
+  "fit": 5,
+  "chances": "Low",
+  "country": "Germany",
+  "source": "LinkedIn job (Porsche careers link not shown)",
+  "institution": "Porsche AG",
+  "city": "Stuttgart",
+  "topics": [
+   "physics ml",
+   "surrogate models"
+  ],
+  "industrial": true
  }
 ]

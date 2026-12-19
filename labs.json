@@ -700,6 +700,32 @@
   ],
   "hook": "Spatial cross-validation and ranking losses for hazard / deforestation prioritisation: L2R4D ideas applied to susceptibility maps.",
   "lifecycle": "active",
-  "first_seen": "2026-12-18"
+  "first_seen": "2026-12-18",
+  "next_check": "2026-12-25"
+ },
+ {
+  "id": "leenings-ramona-jku",
+  "pi": "Ramona Leenings",
+  "lab": "Transformative Healthcare with AI, Dept. of Neurology",
+  "institution": "Johannes Kepler University Linz",
+  "country": "Austria",
+  "city": "Linz",
+  "track": "B",
+  "fit": 5,
+  "why": "Clinical ML group building brain-health models from MRI and EEG; hiring a PhD (deadline 2027-01-05). Track B: Kevin's dense prediction and uncertainty skills transfer to neuroimaging, an edge over applicants without segmentation experience. Recent papers not verified tonight.",
+  "recent_papers": [
+   "recent papers not verified tonight; see group page"
+  ],
+  "page_url": "https://www.jku.at/",
+  "openings_page": "https://at.linkedin.com/jobs/view/4492792825",
+  "last_checked": "2026-12-19",
+  "status": "recruiting: PhD AI in neuroscience, apply by 2027-01-05",
+  "topics": [
+   "medical imaging",
+   "time series"
+  ],
+  "hook": "Normative modelling with calibrated uncertainty for brain-age style markers, reusing U-Net / ranking losses.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-19"
  }
 ]

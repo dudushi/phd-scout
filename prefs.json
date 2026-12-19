@@ -303,6 +303,30 @@
   "industrial": false,
   "pref": false
  },
+ "bosch-phd-explainable-multimodal-medical-diagnostics-2026-12": {
+  "hub": "Zurich",
+  "km": 157,
+  "where": "far",
+  "tier": 2,
+  "industrial": true,
+  "pref": true
+ },
+ "jku-linz-phd-ai-neuroscience-2027": {
+  "hub": "Vienna",
+  "km": 155,
+  "where": "far",
+  "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "porsche-phd-ai-large-physics-models-occupant-protection": {
+  "hub": "Zurich",
+  "km": 163,
+  "where": "far",
+  "tier": 2,
+  "industrial": true,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -556,6 +580,14 @@
   "km": 217,
   "where": "far",
   "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "leenings-ramona-jku": {
+  "hub": "Vienna",
+  "km": 155,
+  "where": "far",
+  "tier": 3,
   "industrial": false,
   "pref": false
  }

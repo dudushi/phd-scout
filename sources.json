@@ -5,7 +5,7 @@
   "url": "https://www.linkedin.com/jobs-guest/",
   "kind": "LinkedIn job",
   "added": "2026-12-04",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 10,
   "hits_last_30d": 10
@@ -27,7 +27,7 @@
   "url": "https://ellis.eu/research/jobs",
   "kind": "network",
   "added": "2026-12-04",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 3,
   "hits_last_30d": 3
@@ -60,7 +60,7 @@
   "url": "",
   "kind": "search",
   "added": "2026-12-04",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -137,7 +137,7 @@
   "url": "https://www.egu.eu/jobs/",
   "kind": "society job board",
   "added": "2026-12-04",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 2,
   "hits_last_30d": 2
@@ -181,7 +181,7 @@
   "url": "https://t.me/s/phdfinder",
   "kind": "social feed",
   "added": "2026-12-05",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 1,
   "hits_last_30d": 1
@@ -192,7 +192,7 @@
   "url": "https://mastodon.social/tags/phdposition.rss",
   "kind": "social feed",
   "added": "2026-12-06",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -236,7 +236,7 @@
   "url": "https://www.abg.asso.fr",
   "kind": "national portal",
   "added": "2026-12-09",
-  "last_used": "2026-12-18",
+  "last_used": "2026-12-19",
   "reachable": true,
   "hits_total": 0,
   "hits_last_30d": 0
@@ -306,5 +306,16 @@
   "reachable": true,
   "hits_total": 4,
   "hits_last_30d": 4
+ },
+ {
+  "id": "irisa-obelix",
+  "name": "IRISA OBELIX team PhD offers via search (NEW 2026-12-19)",
+  "url": "https://www-obelix.irisa.fr",
+  "kind": "lab page",
+  "added": "2026-12-19",
+  "last_used": "2026-12-19",
+  "reachable": true,
+  "hits_total": 1,
+  "hits_last_30d": 1
  }
 ]
