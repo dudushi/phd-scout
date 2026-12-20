@@ -327,6 +327,30 @@
   "industrial": true,
   "pref": true
  },
+ "lund-ai4grids-3-phd-mathstat-2027": {
+  "hub": "Copenhagen",
+  "km": 39,
+  "where": "near",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "chalmers-phd-geometric-deep-learning-wasp-2027": {
+  "hub": "Copenhagen",
+  "km": 229,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "aarhus-phd-physical-ai-robot-learning-2027": {
+  "hub": "Copenhagen",
+  "km": 157,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -588,6 +612,30 @@
   "km": 155,
   "where": "far",
   "tier": 3,
+  "industrial": false,
+  "pref": false
+ },
+ "lindstrom-erik-lund": {
+  "hub": "Copenhagen",
+  "km": 39,
+  "where": "near",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "persson-daniel-chalmers": {
+  "hub": "Copenhagen",
+  "km": 229,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "bozorgtabar-behzad-aarhus": {
+  "hub": "Copenhagen",
+  "km": 157,
+  "where": "far",
+  "tier": 1,
   "industrial": false,
   "pref": false
  }

@@ -726,6 +726,82 @@
   ],
   "hook": "Normative modelling with calibrated uncertainty for brain-age style markers, reusing U-Net / ranking losses.",
   "lifecycle": "active",
-  "first_seen": "2026-12-19"
+  "first_seen": "2026-12-19",
+  "next_check": "2027-01-18"
+ },
+ {
+  "id": "lindstrom-erik-lund",
+  "pi": "Erik Lindstrom",
+  "lab": "Mathematical Statistics, Centre for Mathematical Sciences (AI4GRIDS)",
+  "institution": "Lund University",
+  "country": "Sweden",
+  "city": "Lund",
+  "track": "A",
+  "fit": 6,
+  "why": "Supervisor of the AI4GRIDS jump-model and forecast-combination PhDs (hiring now, 3 positions from 2027-03-01); statistical ML for time series and probabilistic forecasting links to Kevin's Bayesian inference and time-series foundation models. Recent papers not verified tonight.",
+  "recent_papers": [
+   "recent papers not verified tonight; see group page"
+  ],
+  "page_url": "https://www.lu.se/lucat/group/v1000668",
+  "openings_page": "https://se.linkedin.com/jobs/view/4503470625",
+  "last_checked": "2026-12-20",
+  "status": "recruiting: 3 PhDs AI4GRIDS, deadline not stated",
+  "topics": [
+   "time series",
+   "Bayesian ML"
+  ],
+  "hook": "Compare a patched time-series foundation model against deep jump models on intraday electricity prices.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "persson-daniel-chalmers",
+  "pi": "Daniel Persson",
+  "lab": "GAPinDNNs, Algebra and Geometry (geometric deep learning)",
+  "institution": "Chalmers University of Technology",
+  "country": "Sweden",
+  "city": "Gothenburg",
+  "track": "B",
+  "fit": 5,
+  "why": "Project leader of 'The New Frontier of Geometric Deep Learning' (WASP NEST); hiring a PhD (deadline 2027-02-22). Track B: Kevin's GNN experience and dense prediction transfer to equivariant architectures and weather applications; mathematical depth is the gap. Recent papers not verified tonight.",
+  "recent_papers": [
+   "recent papers not verified tonight; see group page"
+  ],
+  "page_url": "https://se.linkedin.com/jobs/view/4502467130",
+  "openings_page": "https://se.linkedin.com/jobs/view/4502467130",
+  "last_checked": "2026-12-20",
+  "status": "recruiting: PhD geometric deep learning, apply by 2027-02-22",
+  "topics": [
+   "geometric deep learning",
+   "graph ML"
+  ],
+  "hook": "Equivariant networks for satellite imagery (rotation / scale symmetries in dense prediction).",
+  "lifecycle": "active",
+  "first_seen": "2026-12-20"
+ },
+ {
+  "id": "bozorgtabar-behzad-aarhus",
+  "pi": "Behzad Bozorgtabar",
+  "lab": "Adaptive and Agentic AI (A3) Lab, Electrical and Computer Engineering",
+  "institution": "Aarhus University",
+  "country": "Denmark",
+  "city": "Aarhus",
+  "track": "B",
+  "fit": 5,
+  "why": "Runs robot foundation model and world-model research; hiring a PhD (deadline 2027-01-31). Track B: Kevin's vision backbones and efficient adaptation work transfer to vision-language-action models. Recent papers not verified tonight.",
+  "recent_papers": [
+   "recent papers not verified tonight; see group page"
+  ],
+  "page_url": "https://www.jobindex.dk/jobannonce/r14158965/phd-in-physical-ai-robot-learning",
+  "openings_page": "https://www.jobindex.dk/jobannonce/r14158965/phd-in-physical-ai-robot-learning",
+  "last_checked": "2026-12-20",
+  "status": "recruiting: PhD physical AI, apply by 2027-01-31",
+  "topics": [
+   "robotics",
+   "foundation models"
+  ],
+  "hook": "Non-uniform tokenisation of sensor streams for robot foundation models.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-20"
  }
 ]

@@ -750,5 +750,65 @@
    "surrogate models"
   ],
   "industrial": true
+ },
+ {
+  "id": "lund-ai4grids-3-phd-mathstat-2027",
+  "title": "Tre doktorander i Matematisk Statistik (three PhD positions, AI4GRIDS Nordic consortium)",
+  "lab": "Erik Lindstrom, Division of Mathematical Statistics, Centre for Mathematical Sciences (AI4GRIDS with DTU and NTNU, Novo Nordisk Foundation)",
+  "url": "https://se.linkedin.com/jobs/view/tre-doktorander-i-matematisk-statistik-at-lund-university-4503470625",
+  "first_seen": "2026-12-20",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "LinkedIn job (official Lund varbi page not found; deadline not shown in the guest view)",
+  "institution": "Lund University",
+  "city": "Lund",
+  "topics": [
+   "time series",
+   "Bayesian ML",
+   "remote sensing",
+   "energy"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "chalmers-phd-geometric-deep-learning-wasp-2027",
+  "title": "Doctoral student in Geometric Deep Learning (The New Frontier of Geometric Deep Learning, WASP NEST)",
+  "lab": "Daniel Persson, Division of Algebra and Geometry (GAPinDNNs group)",
+  "url": "https://se.linkedin.com/jobs/view/doctoral-student-in-geometric-deep-learning-at-chalmers-university-of-technology-4502467130",
+  "first_seen": "2026-12-20",
+  "deadline": "2027-02-22",
+  "fit": 6,
+  "chances": "Low",
+  "country": "Sweden",
+  "source": "LinkedIn job (full ad read; apply via Chalmers recruitment page)",
+  "institution": "Chalmers University of Technology",
+  "city": "Gothenburg",
+  "topics": [
+   "geometric deep learning",
+   "graph ML"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "aarhus-phd-physical-ai-robot-learning-2027",
+  "title": "PhD in Physical AI and Robot Learning (Adaptive and Agentic AI Lab)",
+  "lab": "Behzad Bozorgtabar, A3 Lab, Dept. of Electrical and Computer Engineering",
+  "url": "https://www.jobindex.dk/jobannonce/r14158965/phd-in-physical-ai-robot-learning",
+  "first_seen": "2026-12-20",
+  "deadline": "2027-01-31",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Denmark",
+  "source": "other (Jobindex.dk, opened and read; found through search)",
+  "institution": "Aarhus University",
+  "city": "Aarhus",
+  "topics": [
+   "robotics",
+   "foundation models",
+   "computer vision"
+  ],
+  "industrial": false
  }
 ]

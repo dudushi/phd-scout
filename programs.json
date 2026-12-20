@@ -27,7 +27,7 @@
    "url_verified": true,
    "status": "closed",
    "current_deadline": "2026-10-31",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-20",
    "position_id": null,
    "notes": "2026 central call closed 31 Oct 2026 (referees to 25 Nov); next portal expected ~Oct 2027 (inference) | 2026-12-17: 2027 call closed 31 Oct 2026; interviews Jan-Feb 2027; next portal probably Oct 2027"
   },
@@ -297,7 +297,7 @@
    "url_verified": false,
    "status": "unknown",
    "current_deadline": null,
-   "last_checked": null,
+   "last_checked": "2026-12-20",
    "position_id": null,
    "notes": ""
   },
@@ -341,8 +341,8 @@
    "typical_window": "main call ~spring-summer; extra calls during the year",
    "url_verified": false,
    "status": "unknown",
-   "current_deadline": null,
-   "last_checked": "2026-12-17",
+   "current_deadline": "2027-02-15",
+   "last_checked": "2026-12-20",
    "position_id": null,
    "notes": "43rd cycle call not yet published (2026-12-10); 42nd cycle call was dated March 2026. | 42nd cycle third session 15 Feb 2027; no 43rd cycle call yet | 2026-12-17: no 43rd-cycle call found yet; 42nd cycle session 2 closed 16 Nov 2026 (official page 404 tonight)"
   },
@@ -585,6 +585,19 @@
    "last_checked": "2026-12-17",
    "position_id": null,
    "notes": "2026-12-17: page lists no dates; faculty ads on aicentre.dk/jobs, e.g. causality + ML (5 Jan 2027) tracked; \"PhDs in the Centre\" 31 May 2027 (title only)"
+  },
+  {
+   "id": "edinburgh-cdt-mls",
+   "name": "Edinburgh CDT in Machine Learning Systems (Sept 2027 entry)",
+   "institution": "University of Edinburgh",
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "url": "https://mlsystems.uk/",
+   "typical_window": "applications from autumn, rounds to spring",
+   "status": "unknown",
+   "current_deadline": null,
+   "last_checked": "2026-12-20",
+   "url_verified": false
   }
  ]
 }
