@@ -1,9 +1,10 @@
-# Archive (updated 2026-12-21)
+# Archive (updated 2026-12-22)
 
 Positions whose deadline passed or that went stale. They are never re-reported as new. Calls with fit >= 7 keep their lab on the watch list in LABS.md.
 
 | Archived | Fit | Title | Lab / PI | City | Country | Deadline | Reason | Lab kept? |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22 | 6 | [Doctoral student in probabilistic machine learning for fluid mechanics](https://www.kth.se/lediga-jobb/982870?l=en) | Prof. S. Bagheri, FLOW, Fluids and Surfaces Group | Stockholm | Sweden | 2026-12-21 | deadline passed | no |
 | 2026-12-18 | 6 | [PhD Position on Geometric Cross-embodiment Policies: Multimodal Representations and Multi-task Models (AI4I, DRIM national PhD)](https://drim.i-rim.it/en/admission/) | AI4I (Italian Institute of Artificial Intelligence for Industry), PHI Lab | Turin | Italy | 2026-12-17 | deadline passed | no |
 | 2026-12-16 | 7 | [Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology (ELLIS Institute Finland)](https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230) | Prof. Alexandros Iosifidis, Computational Intelligence group | Tampere | Finland | 2026-12-15 | deadline passed | yes (watch) |
 | 2026-12-15 | 6 | [CDT in Machine Learning Systems, fully funded 4-year PhD programme (2027 entry)](https://study.ed.ac.uk/programmes/postgraduate-research/1118-centre-for-doctoral-training-in-machine-learning-systems) | UKRI CDT in Machine Learning Systems | Edinburgh | United Kingdom | 2026-12-14 | deadline passed | no |

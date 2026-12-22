@@ -37,24 +37,6 @@
   "city": "Amsterdam"
  },
  {
-  "id": "kth-phd-probabilistic-ml-fluid-mechanics",
-  "title": "Doctoral student in probabilistic machine learning for fluid mechanics",
-  "lab": "Prof. S. Bagheri, FLOW, Fluids and Surfaces Group",
-  "url": "https://www.kth.se/lediga-jobb/982870?l=en",
-  "first_seen": "2026-12-04",
-  "deadline": "2026-12-21",
-  "fit": 6,
-  "chances": "Medium",
-  "country": "Sweden",
-  "source": "other (KTH vacancies, new channel)",
-  "institution": "KTH Royal Institute of Technology",
-  "topics": [
-   "bayesian ml",
-   "time series"
-  ],
-  "city": "Stockholm"
- },
- {
   "id": "kth-phd-scalable-ml",
   "title": "Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW)",
   "lab": "Prof. M. Johansson, EECS",
@@ -321,7 +303,7 @@
   "lab": "Prof. J. Vogt, Medical Data Science Group",
   "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",
   "first_seen": "2026-12-04",
-  "deadline": null,
+  "deadline": "2027-01-19",
   "fit": 6,
   "chances": "Low",
   "country": "Switzerland",
@@ -331,7 +313,8 @@
   "topics": [
    "time series",
    "bayesian ml"
-  ]
+  ],
+  "last_verified": "2026-12-22"
  },
  {
   "id": "aarhus-phd-hydrothermal-drought-rs",
@@ -810,6 +793,128 @@
    "robotics",
    "foundation models",
    "computer vision"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "tum-phd-causal-representation-learning-buchholz-2027",
+  "title": "Promotionsstelle im Bereich des maschinellen Lernens (causal representation learning, Emmy Noether group)",
+  "lab": "Simon Buchholz (Emmy Noether group) with Prof. Niki Kilbertus, AI for Scientific Modeling",
+  "url": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
+  "first_seen": "2026-12-22",
+  "deadline": "2027-01-01",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "other (phdfinder lead; official TUM posting opened and read)",
+  "institution": "TU Munich",
+  "city": "Munich",
+  "topics": [
+   "causal ML",
+   "Bayesian ML",
+   "foundation models"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "dtu-phd-context-aware-ai-traveller-behaviour-2027",
+  "title": "PhD scholarship in Context-Aware AI for Identifying Traveller Behaviour (DTU Management)",
+  "lab": "Management Science Division, DTU Management",
+  "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8868",
+  "first_seen": "2026-12-22",
+  "deadline": "2027-01-15",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Denmark",
+  "source": "LinkedIn job (LinkedIn card, official DTU Oracle page via phdfinder, deadline read there)",
+  "institution": "DTU - Technical University of Denmark",
+  "city": "Lyngby",
+  "topics": [
+   "mobility",
+   "LLMs",
+   "time series",
+   "reinforcement learning"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "siemens-sisw-trainfast-phd-ai-battery-degradation",
+  "title": "PhD Position: AI-driven computational models for battery degradation (MSCA TRAIN-FAST, Siemens Digital Industries Software, degree at Politecnico di Torino)",
+  "lab": "Siemens Industry Software NV (Simulation and Test Solutions) with Politecnico di Torino",
+  "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525391",
+  "first_seen": "2026-12-22",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Belgium",
+  "source": "LinkedIn job (official Siemens page opened; deadline only 'no later than January 2027')",
+  "institution": "Siemens Digital Industries Software",
+  "city": "Leuven",
+  "topics": [
+   "energy",
+   "digital twin",
+   "time series"
+  ],
+  "industrial": true
+ },
+ {
+  "id": "polito-trainfast-phd-battery-soh-soc-ai-2027",
+  "title": "PhD in AI-based battery state-of-health / state-of-charge prediction under ultra-fast charging (MSCA TRAIN-FAST, Politecnico di Torino)",
+  "lab": "Department of Control and Computer Engineering (contact Sara Vinco)",
+  "url": "https://euraxess.ec.europa.eu/jobs/488185",
+  "first_seen": "2026-12-22",
+  "deadline": "2027-02-05",
+  "fit": 6,
+  "chances": "Low",
+  "country": "Italy",
+  "source": "other (phdfinder lead, EURAXESS link; requirements read on the aggregator copy, official EURAXESS page not re-opened)",
+  "institution": "Politecnico di Torino",
+  "city": "Turin",
+  "topics": [
+   "energy",
+   "time series",
+   "digital twin"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "thales-phd-multimodal-generative-models-limited-data",
+  "title": "Doctorant: modeles generatifs multimodaux pour la synthese, l'amelioration et le transfert inter-modal de donnees visuelles en contexte de donnees limitees",
+  "lab": "AI and Advanced Perception laboratory, Thales Research and Technology (CortAIx Labs)",
+  "url": "https://fr.linkedin.com/jobs/view/doctorant-mod%C3%A8les-g%C3%A9n%C3%A9ratifs-multimodaux-pour-la-synth%C3%A8se-l-am%C3%A9lioration-et-le-transfert-inter-modal-de-donn%C3%A9es-visuelles-en-contexte-de-donn%C3%A9es-limit%C3%A9es-h-f-at-thales-4470662086",
+  "first_seen": "2026-12-22",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "France",
+  "source": "LinkedIn job (guest page read; official Thales page not found; an aggregator suggests first posted about 3 months ago, so it may be filled soon)",
+  "institution": "Thales",
+  "city": "Palaiseau",
+  "topics": [
+   "generative models",
+   "computer vision",
+   "remote sensing"
+  ],
+  "industrial": true
+ },
+ {
+  "id": "kit-phd-data-efficient-ai-manufacturing-sensor-fusion",
+  "title": "PhD Position (f/m/d) in Data-Efficient AI for Manufacturing: Sensor Fusion and Optimization",
+  "lab": "Karlsruhe Institute of Technology (KIT), manufacturing AI group",
+  "url": "https://de.linkedin.com/jobs/view/phd-position-f-m-d-in-data-efficient-ai-for-manufacturing-sensor-fusion-and-optimization-at-karlsruhe-institute-of-technology-kit-4504032499",
+  "first_seen": "2026-12-22",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job (full ad read; official KIT page and deadline not found)",
+  "institution": "Karlsruhe Institute of Technology (KIT)",
+  "city": "Karlsruhe",
+  "topics": [
+   "Bayesian ML",
+   "sensor fusion",
+   "foundation models",
+   "manufacturing"
   ],
   "industrial": false
  }

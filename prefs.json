@@ -15,14 +15,6 @@
   "industrial": false,
   "pref": true
  },
- "kth-phd-probabilistic-ml-fluid-mechanics": {
-  "hub": "Stockholm",
-  "km": 0,
-  "where": "in",
-  "tier": 2,
-  "industrial": false,
-  "pref": true
- },
  "kth-phd-scalable-ml": {
   "hub": "Stockholm",
   "km": 0,
@@ -351,6 +343,54 @@
   "industrial": false,
   "pref": false
  },
+ "tum-phd-causal-representation-learning-buchholz-2027": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "dtu-phd-context-aware-ai-traveller-behaviour-2027": {
+  "hub": "Copenhagen",
+  "km": 11,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "siemens-sisw-trainfast-phd-ai-battery-degradation": {
+  "hub": "Brussels",
+  "km": 25,
+  "where": "in",
+  "tier": 3,
+  "industrial": true,
+  "pref": true
+ },
+ "polito-trainfast-phd-battery-soh-soc-ai-2027": {
+  "hub": "Turin",
+  "km": 0,
+  "where": "in",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "thales-phd-multimodal-generative-models-limited-data": {
+  "hub": "Paris",
+  "km": 18,
+  "where": "in",
+  "tier": 2,
+  "industrial": true,
+  "pref": true
+ },
+ "kit-phd-data-efficient-ai-manufacturing-sensor-fusion": {
+  "hub": "Zurich",
+  "km": 182,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -396,6 +436,14 @@
   "km": 0,
   "where": "in",
   "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-phd-probabilistic-ml-fluid-mechanics": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
   "industrial": false,
   "pref": true
  },
@@ -638,5 +686,13 @@
   "tier": 1,
   "industrial": false,
   "pref": false
+ },
+ "buchholz-simon-tum": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
  }
 }

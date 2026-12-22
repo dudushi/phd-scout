@@ -24,7 +24,7 @@
   "first_seen": "2026-12-04",
   "city": "Munich",
   "lifecycle": "active",
-  "next_check": "2026-12-19"
+  "next_check": "2026-12-28"
  },
  {
   "id": "kanoulas-evangelos",
@@ -51,7 +51,7 @@
   "first_seen": "2026-12-04",
   "city": "Amsterdam",
   "lifecycle": "active",
-  "next_check": "2026-12-19"
+  "next_check": "2026-12-28"
  },
  {
   "id": "trapp-martin",
@@ -76,7 +76,7 @@
   "first_seen": "2026-12-04",
   "city": "Stockholm",
   "lifecycle": "active",
-  "next_check": "2026-12-19"
+  "next_check": "2026-12-28"
  },
  {
   "id": "nascetti-andrea",
@@ -102,7 +102,7 @@
   "first_seen": "2026-12-04",
   "city": "Stockholm",
   "lifecycle": "active",
-  "next_check": "2026-12-18"
+  "next_check": "2027-01-04"
  },
  {
   "id": "bagheri-shervin",
@@ -128,7 +128,7 @@
   "first_seen": "2026-12-04",
   "city": "Stockholm",
   "lifecycle": "active",
-  "next_check": "2026-12-18"
+  "next_check": "2027-01-04"
  },
  {
   "id": "reimers-reichstein-jena",
@@ -156,7 +156,7 @@
   "first_seen": "2026-12-04",
   "city": "Jena",
   "lifecycle": "active",
-  "next_check": "2026-12-18"
+  "next_check": "2027-01-04"
  },
  {
   "id": "lindeberg-tony",
@@ -181,7 +181,7 @@
   "first_seen": "2026-12-04",
   "city": "Stockholm",
   "lifecycle": "active",
-  "next_check": "2026-12-18"
+  "next_check": "2027-01-04"
  },
  {
   "id": "carvalho-pedro",
@@ -309,7 +309,7 @@
   "first_seen": "2026-12-04",
   "city": "Zurich",
   "lifecycle": "active",
-  "next_check": "2026-12-18"
+  "next_check": "2027-01-04"
  },
  {
   "id": "mohammadi-reza-uva",
@@ -335,7 +335,7 @@
   "city": "Amsterdam",
   "lifecycle": "active",
   "first_seen": "2026-12-05",
-  "next_check": "2026-12-19"
+  "next_check": "2027-01-04"
  },
  {
   "id": "asgarimehr-forootan-aau",
@@ -361,7 +361,7 @@
   "city": "Copenhagen",
   "lifecycle": "watch",
   "first_seen": "2026-12-05",
-  "next_check": "2026-12-19",
+  "next_check": "2027-01-04",
   "past_calls": [
    {
     "id": "aau-phd-forest-drought-gnss-r-frond",
@@ -395,7 +395,7 @@
   "city": "Vienna",
   "lifecycle": "active",
   "first_seen": "2026-12-06",
-  "next_check": "2026-12-20"
+  "next_check": "2027-01-04"
  },
  {
   "id": "watch-munich-center-for-machine-learning-tum-lmu",
@@ -806,5 +806,32 @@
   "lifecycle": "active",
   "first_seen": "2026-12-20",
   "next_check": "2027-01-19"
+ },
+ {
+  "id": "buchholz-simon-tum",
+  "pi": "Simon Buchholz (with Niki Kilbertus)",
+  "lab": "Emmy Noether group 'Causality and Representation Learning for Interventional Foundation Models', AI for Scientific Modeling (Informatik 24)",
+  "institution": "TU Munich",
+  "country": "Germany",
+  "city": "Munich",
+  "track": "B",
+  "fit": 7,
+  "why": "Causal and identifiable representation learning plus theory of foundation-model representations; hiring a PhD now (deadline 2027-01-01). Track B: Kevin's uncertainty, ranking and multimodal-fusion skills give a practical angle (invariant representations across sensors and regions) that most theory applicants lack.",
+  "recent_papers": [
+   "Robustness of Nonlinear Representation Learning (2025, with Schoelkopf)",
+   "Algorithmic causal structure emerging through compression (2025, CLeaR)",
+   "Interaction Asymmetry: a general principle for learning composable abstractions (ICLR 2025)"
+  ],
+  "page_url": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
+  "openings_page": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
+  "last_checked": "2026-12-22",
+  "status": "recruiting: PhD ML, apply by 2027-01-01",
+  "topics": [
+   "causal ML",
+   "foundation models"
+  ],
+  "hook": "Causal / invariant representations that stay stable across satellite sensors and regions (distribution shift in Earth observation).",
+  "lifecycle": "active",
+  "first_seen": "2026-12-22"
  }
 ]

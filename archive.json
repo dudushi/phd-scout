@@ -127,5 +127,26 @@
   "archived_on": "2026-12-18",
   "archive_reason": "deadline passed",
   "lab_kept": false
+ },
+ {
+  "id": "kth-phd-probabilistic-ml-fluid-mechanics",
+  "title": "Doctoral student in probabilistic machine learning for fluid mechanics",
+  "lab": "Prof. S. Bagheri, FLOW, Fluids and Surfaces Group",
+  "url": "https://www.kth.se/lediga-jobb/982870?l=en",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-21",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (KTH vacancies, new channel)",
+  "institution": "KTH Royal Institute of Technology",
+  "topics": [
+   "bayesian ml",
+   "time series"
+  ],
+  "city": "Stockholm",
+  "archived_on": "2026-12-22",
+  "archive_reason": "deadline passed",
+  "lab_kept": false
  }
 ]
