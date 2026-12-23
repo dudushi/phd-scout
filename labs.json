@@ -832,6 +832,33 @@
   ],
   "hook": "Causal / invariant representations that stay stable across satellite sensors and regions (distribution shift in Earth observation).",
   "lifecycle": "active",
-  "first_seen": "2026-12-22"
+  "first_seen": "2026-12-22",
+  "next_check": "2027-01-05"
+ },
+ {
+  "id": "vats-ekta-uppsala",
+  "pi": "Ekta Vats",
+  "lab": "Uppsala Vision, Language and Learning group (Division of Systems and Control)",
+  "institution": "Uppsala University",
+  "country": "Sweden",
+  "city": "Uppsala",
+  "track": "B",
+  "fit": 7,
+  "why": "Multimodal learning and uncertainty quantification for medical and biological imaging; hiring a WASP / DDLS PhD now (deadline 2027-01-04). Transfer: Kevin's multimodal fusion paper and Bayesian uncertainty skills.",
+  "recent_papers": [
+   "recent paper titles not verified tonight; see group page"
+  ],
+  "page_url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=997533",
+  "openings_page": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=997533",
+  "last_checked": "2026-12-23",
+  "status": "recruiting: PhD multimodal learning, apply by 2027-01-04",
+  "topics": [
+   "multimodal",
+   "uncertainty",
+   "medical imaging"
+  ],
+  "hook": "Calibrated multimodal fusion with ranking-style losses for rare-phenotype discovery.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-23"
  }
 ]

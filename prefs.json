@@ -391,6 +391,22 @@
   "industrial": false,
   "pref": false
  },
+ "uu-phd-multimodal-learning-uq-zebrafish-vats-2027": {
+  "hub": "Stockholm",
+  "km": 64,
+  "where": "near",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "chalmers-phd-neuro-symbolic-ai-molecular-discovery-2027": {
+  "hub": "Copenhagen",
+  "km": 229,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -691,6 +707,14 @@
   "hub": "Munich",
   "km": 0,
   "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "vats-ekta-uppsala": {
+  "hub": "Stockholm",
+  "km": 64,
+  "where": "near",
   "tier": 2,
   "industrial": false,
   "pref": true

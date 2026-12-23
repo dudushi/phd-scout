@@ -917,5 +917,47 @@
    "manufacturing"
   ],
   "industrial": false
+ },
+ {
+  "id": "uu-phd-multimodal-learning-uq-zebrafish-vats-2027",
+  "title": "Doctoral student in Machine Learning focusing on Multimodal Learning (Trustworthy Multimodal AI for Rare Cardiovascular Phenotype Discovery in Zebrafish; WASP / DDLS)",
+  "lab": "Uppsala Vision, Language and Learning group, Ekta Vats (with Thomas Juan), Division of Systems and Control",
+  "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=997533",
+  "first_seen": "2026-12-23",
+  "deadline": "2027-01-04",
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (WASP positions board, new channel; official Uppsala link taken from the WASP page, Uppsala page itself not opened)",
+  "institution": "Uppsala University",
+  "city": "Uppsala",
+  "topics": [
+   "computer vision",
+   "multimodal",
+   "uncertainty",
+   "medical imaging"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "chalmers-phd-neuro-symbolic-ai-molecular-discovery-2027",
+  "title": "Doctoral student in Neuro-Symbolic AI for Molecular Discovery (PFAS photocatalysts; WASP)",
+  "lab": "Division of Data Science and AI, Department of Computer Science and Engineering",
+  "url": "https://www.chalmers.se/om-chalmers/arbeta-hos-oss/lediga-tjanster/?rmpage=job&rmjob=15194&rmlang=UK",
+  "first_seen": "2026-12-23",
+  "deadline": "2027-01-10",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Sweden",
+  "source": "other (WASP positions board, new channel; official Chalmers link from the WASP page, Chalmers page not opened)",
+  "institution": "Chalmers University of Technology",
+  "city": "Gothenburg",
+  "topics": [
+   "generative models",
+   "reinforcement learning",
+   "drug discovery",
+   "materials"
+  ],
+  "industrial": false
  }
 ]
