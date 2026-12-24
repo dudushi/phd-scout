@@ -407,6 +407,30 @@
   "industrial": false,
   "pref": false
  },
+ "jena-giscience-geoai-doctoral-2027": {
+  "hub": "Berlin",
+  "km": 217,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
+ "delft-phd-distributed-sensor-fusion-bayesian-2027": {
+  "hub": "Amsterdam",
+  "km": 54,
+  "where": "near",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027": {
+  "hub": "Zurich",
+  "km": 157,
+  "where": "far",
+  "tier": 2,
+  "industrial": true,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -716,6 +740,14 @@
   "km": 64,
   "where": "near",
   "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "rajan-raj-thilak-delft": {
+  "hub": "Amsterdam",
+  "km": 54,
+  "where": "near",
+  "tier": 1,
   "industrial": false,
   "pref": true
  }

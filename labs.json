@@ -859,6 +859,32 @@
   ],
   "hook": "Calibrated multimodal fusion with ranking-style losses for rare-phenotype discovery.",
   "lifecycle": "active",
-  "first_seen": "2026-12-23"
+  "first_seen": "2026-12-23",
+  "next_check": "2027-01-06"
+ },
+ {
+  "id": "rajan-raj-thilak-delft",
+  "pi": "Raj Thilak Rajan",
+  "lab": "Signal processing / sensor fusion for autonomous systems, Faculty EEMCS",
+  "institution": "Delft University of Technology",
+  "country": "Netherlands",
+  "city": "Delft",
+  "track": "B",
+  "fit": 6,
+  "why": "Named contact of the TU Delft robust Bayesian sensor-fusion PhD (deadline 2027-02-01). Prior ads from the same group cover distributed sensor fusion for swarms and drone systems. Transfer: Kevin's Bayesian inference and multimodal fusion paper; gap is the filtering theory background.",
+  "recent_papers": [
+   "recent paper titles not verified tonight; see TU Delft profile"
+  ],
+  "page_url": "https://www.academictransfer.com/en/jobs/366641/phd-position-distributed-sensor-fusion-for-resilient-autonomous-systems/",
+  "openings_page": "https://www.academictransfer.com/en/jobs/366641/phd-position-distributed-sensor-fusion-for-resilient-autonomous-systems/",
+  "last_checked": "2026-12-24",
+  "status": "recruiting: PhD sensor fusion, apply by 2027-02-01",
+  "topics": [
+   "bayesian",
+   "sensor fusion"
+  ],
+  "hook": "Missing-modality robust fusion for EO time series: Bayesian inference when SAR or optical acquisitions drop out.",
+  "lifecycle": "active",
+  "first_seen": "2026-12-24"
  }
 ]

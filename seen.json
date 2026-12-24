@@ -959,5 +959,67 @@
    "materials"
   ],
   "industrial": false
+ },
+ {
+  "id": "jena-giscience-geoai-doctoral-2027",
+  "title": "Doctoral Researcher in Geoinformatics / GeoAI (spatial machine learning, uncertainty, geohazards; ELLIS Unit Jena)",
+  "lab": "Geographic Information Science group (no PI named in the ad), ELLIS Unit Jena",
+  "url": "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0",
+  "first_seen": "2026-12-24",
+  "deadline": "2027-01-18",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "other (ELLIS jobs board, page opened; Jena posting linked from it, not opened separately)",
+  "institution": "Friedrich Schiller University Jena",
+  "city": "Jena",
+  "topics": [
+   "remote sensing",
+   "geospatial",
+   "uncertainty",
+   "spatial ML"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "delft-phd-distributed-sensor-fusion-bayesian-2027",
+  "title": "PhD Position Distributed Sensor Fusion for Resilient Autonomous Systems (robust Bayesian optimisation, explainable statistical ML)",
+  "lab": "Raj Thilak Rajan (contact; group not named in the ad), Faculty EEMCS",
+  "url": "https://www.academictransfer.com/en/jobs/366641/phd-position-distributed-sensor-fusion-for-resilient-autonomous-systems/",
+  "first_seen": "2026-12-24",
+  "deadline": "2027-02-01",
+  "fit": 6,
+  "chances": "Low",
+  "country": "Netherlands",
+  "source": "LinkedIn job (found), official AcademicTransfer page opened",
+  "institution": "Delft University of Technology",
+  "city": "Delft",
+  "topics": [
+   "bayesian",
+   "sensor fusion",
+   "statistics",
+   "optimization"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027",
+  "title": "PhD: Holistic Explainable AI for Multimodal Medical Diagnostic Systems (Bosch Vivalytic)",
+  "lab": "Bosch Research, Vivalytic diagnostics platform",
+  "url": "https://de.linkedin.com/jobs/view/phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems-at-bosch-4502924631",
+  "first_seen": "2026-12-24",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job (card and detail read); also on remotely.de; no deadline stated and no official Bosch page opened",
+  "institution": "Robert Bosch GmbH",
+  "city": "Renningen",
+  "topics": [
+   "explainable AI",
+   "multimodal",
+   "medical diagnostics"
+  ],
+  "industrial": true
  }
 ]

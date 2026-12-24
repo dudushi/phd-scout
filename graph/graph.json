@@ -5,11 +5,11 @@
    "label": "Kevin",
    "color": {
     "background": "#e6edf3",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
    "size": 30,
-   "title": "Kevin Elezi\ntype: kevin  community: 2\nPPR 0.1989  betweenness 0.091  degree 8",
+   "title": "Kevin Elezi\ntype: kevin  community: 0\nPPR 0.1984  betweenness 0.100  degree 8",
    "url": "",
    "shape": "star",
    "font": {
@@ -22,11 +22,11 @@
    "label": "graph ML",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 28.192735071519124,
-   "title": "topic\ntype: topic  community: 3\nPPR 0.0410  betweenness 0.178  degree 19",
+   "size": 28.102490579199014,
+   "title": "topic\ntype: topic  community: 12\nPPR 0.0408  betweenness 0.181  degree 19",
    "url": "",
    "shape": "dot",
    "font": {
@@ -39,11 +39,11 @@
    "label": "computer vision",
    "color": {
     "background": "#8b949e",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 34.60823908093281,
-   "title": "topic\ntype: topic  community: 8\nPPR 0.0579  betweenness 0.227  degree 24",
+   "size": 34.41352060701399,
+   "title": "topic\ntype: topic  community: 0\nPPR 0.0574  betweenness 0.242  degree 24",
    "url": "",
    "shape": "dot",
    "font": {
@@ -56,11 +56,11 @@
    "label": "remote sensing",
    "color": {
     "background": "#8b949e",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 34.256674548819106,
-   "title": "topic\ntype: topic  community: 2\nPPR 0.0569  betweenness 0.141  degree 22",
+   "size": 34.15582042271427,
+   "title": "topic\ntype: topic  community: 0\nPPR 0.0567  betweenness 0.168  degree 23",
    "url": "",
    "shape": "dot",
    "font": {
@@ -73,11 +73,11 @@
    "label": "learning-to-rank",
    "color": {
     "background": "#8b949e",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 23.951946582003607,
-   "title": "topic\ntype: topic  community: 2\nPPR 0.0305  betweenness 0.001  degree 4",
+   "size": 23.889983371736946,
+   "title": "topic\ntype: topic  community: 0\nPPR 0.0304  betweenness 0.001  degree 4",
    "url": "",
    "shape": "dot",
    "font": {
@@ -93,8 +93,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 32.11505005804669,
-   "title": "topic\ntype: topic  community: 5\nPPR 0.0512  betweenness 0.283  degree 31",
+   "size": 31.944668135568786,
+   "title": "topic\ntype: topic  community: 12\nPPR 0.0507  betweenness 0.381  degree 31",
    "url": "",
    "shape": "dot",
    "font": {
@@ -107,11 +107,11 @@
    "label": "time series",
    "color": {
     "background": "#8b949e",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 29.440215997032848,
-   "title": "topic\ntype: topic  community: 2\nPPR 0.0442  betweenness 0.211  degree 23",
+   "size": 29.26242434541588,
+   "title": "topic\ntype: topic  community: 7\nPPR 0.0437  betweenness 0.212  degree 23",
    "url": "",
    "shape": "dot",
    "font": {
@@ -124,11 +124,11 @@
    "label": "Learning to Rank in 2D: Differ",
    "color": {
     "background": "#3fb950",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 23.893964786053836,
-   "title": "Learning to Rank in 2D: Differentiable Spatial Prioritization for Deforestation Forecast (IEEE JSTARS 2026)\ntype: paper  community: 2\nPPR 0.0304  betweenness 0.003  degree 4",
+   "size": 23.813082972190237,
+   "title": "Learning to Rank in 2D: Differentiable Spatial Prioritization for Deforestation Forecast (IEEE JSTARS 2026)\ntype: paper  community: 0\nPPR 0.0302  betweenness 0.003  degree 4",
    "url": "",
    "shape": "dot",
    "font": {
@@ -141,11 +141,11 @@
    "label": "Multimodal Fusion for Deforest",
    "color": {
     "background": "#3fb950",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 21.682656850322484,
-   "title": "Multimodal Fusion for Deforestation Detection (ISPRS Annals 2026)\ntype: paper  community: 2\nPPR 0.0252  betweenness 0.002  degree 3",
+   "size": 21.609657186636873,
+   "title": "Multimodal Fusion for Deforestation Detection (ISPRS Annals 2026)\ntype: paper  community: 0\nPPR 0.0250  betweenness 0.002  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -158,11 +158,11 @@
    "label": "Xiaoxiang Zhu",
    "color": {
     "background": "#58a6ff",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.496796216943862,
-   "title": "Xiaoxiang Zhu - TU Munich (fit 9, no opening visible on page tonight; apply via MCML)\ntype: piA  community: 2\nPPR 0.0063  betweenness 0.027  degree 4",
+   "size": 12.412677836813678,
+   "title": "Xiaoxiang Zhu - TU Munich (fit 9, no opening visible on page tonight; apply via MCML)\ntype: piA  community: 0\nPPR 0.0061  betweenness 0.026  degree 4",
    "url": "https://www.asg.ed.tum.de/sipeo/jobs",
    "shape": "dot",
    "font": {
@@ -175,11 +175,11 @@
    "label": "TU Munich",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 9.97451811374755,
-   "title": "TU Munich\ntype: institution  community: 1\nPPR 0.0022  betweenness 0.005  degree 3",
+   "size": 9.938396335515778,
+   "title": "TU Munich\ntype: institution  community: 3\nPPR 0.0022  betweenness 0.005  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -192,11 +192,11 @@
    "label": "Evangelos Kanoulas",
    "color": {
     "background": "#58a6ff",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 17.00654353391786,
-   "title": "Evangelos Kanoulas - University of Amsterdam (fit 8, recruiting (deadline 2027-01-15))\ntype: piA  community: 8\nPPR 0.0149  betweenness 0.006  degree 5",
+   "size": 16.899471031314242,
+   "title": "Evangelos Kanoulas - University of Amsterdam (fit 8, recruiting (deadline 2027-01-15))\ntype: piA  community: 0\nPPR 0.0147  betweenness 0.006  degree 5",
    "url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
    "shape": "dot",
    "font": {
@@ -209,11 +209,11 @@
    "label": "University of Amsterdam",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.803920192212512,
-   "title": "University of Amsterdam\ntype: institution  community: 8\nPPR 0.0068  betweenness 0.003  degree 4",
+   "size": 12.755660624797184,
+   "title": "University of Amsterdam\ntype: institution  community: 0\nPPR 0.0067  betweenness 0.003  degree 4",
    "url": "",
    "shape": "dot",
    "font": {
@@ -229,8 +229,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.310600812535489,
-   "title": "Martin Trapp - KTH Royal Institute of Technology (fit 8, recruiting: WASP PhD in Probabilistic ML, deadline 2027-01-15 (verified))\ntype: piA  community: 0\nPPR 0.0043  betweenness 0.003  degree 3",
+   "size": 11.274954961541864,
+   "title": "Martin Trapp - KTH Royal Institute of Technology (fit 8, recruiting: WASP PhD in Probabilistic ML, deadline 2027-01-15 (verified))\ntype: piA  community: 7\nPPR 0.0042  betweenness 0.003  degree 3",
    "url": "https://www.kth.se/lediga-jobb/993487?l=en",
    "shape": "dot",
    "font": {
@@ -246,8 +246,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 15.28399270503376,
-   "title": "KTH Royal Institute of Technology\ntype: institution  community: 0\nPPR 0.0115  betweenness 0.014  degree 10",
+   "size": 15.161376278567051,
+   "title": "KTH Royal Institute of Technology\ntype: institution  community: 7\nPPR 0.0112  betweenness 0.015  degree 10",
    "url": "",
    "shape": "dot",
    "font": {
@@ -263,8 +263,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 13.26856405092294,
-   "title": "Andrea Nascetti - KTH Royal Institute of Technology (fit 7, recruiting (licentiate, 2026-12-24))\ntype: piA  community: 0\nPPR 0.0076  betweenness 0.004  degree 4",
+   "size": 13.154681068259634,
+   "title": "Andrea Nascetti - KTH Royal Institute of Technology (fit 7, recruiting (licentiate, 2026-12-24))\ntype: piA  community: 0\nPPR 0.0074  betweenness 0.004  degree 4",
    "url": "https://www.kth.se/lediga-jobb/992477?l=en",
    "shape": "dot",
    "font": {
@@ -280,8 +280,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.074121291358159,
-   "title": "Shervin Bagheri - KTH Royal Institute of Technology (fit 6, recruiting (2026-12-21))\ntype: piB  community: 0\nPPR 0.0039  betweenness 0.009  degree 3",
+   "size": 11.04322138033616,
+   "title": "Shervin Bagheri - KTH Royal Institute of Technology (fit 6, recruiting (2026-12-21))\ntype: piB  community: 7\nPPR 0.0038  betweenness 0.011  degree 3",
    "url": "https://www.kth.se/lediga-jobb/982870?l=en",
    "shape": "dot",
    "font": {
@@ -294,11 +294,11 @@
    "label": "Christian Reimers / Markus Reichstein",
    "color": {
     "background": "#58a6ff",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.419080514792011,
-   "title": "Christian Reimers / Markus Reichstein - Max Planck Institute for Biogeochemistry, Jena (fit 7, no opening verified tonight)\ntype: piA  community: 2\nPPR 0.0061  betweenness 0.025  degree 4",
+   "size": 12.330364734890294,
+   "title": "Christian Reimers / Markus Reichstein - Max Planck Institute for Biogeochemistry, Jena (fit 7, no opening verified tonight)\ntype: piA  community: 7\nPPR 0.0060  betweenness 0.032  degree 4",
    "url": "https://www.bgc-jena.mpg.de/en/bgi/amles",
    "shape": "dot",
    "font": {
@@ -311,11 +311,11 @@
    "label": "Max Planck Institute for Biogeochemistry, Jena",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.279954138706408,
-   "title": "Max Planck Institute for Biogeochemistry, Jena\ntype: institution  community: 2\nPPR 0.0013  betweenness 0.000  degree 1",
+   "size": 9.25431546506456,
+   "title": "Max Planck Institute for Biogeochemistry, Jena\ntype: institution  community: 7\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -328,11 +328,11 @@
    "label": "Tony Lindeberg",
    "color": {
     "background": "#d29922",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.820874502376462,
-   "title": "Tony Lindeberg - KTH Royal Institute of Technology (fit 6, recruiting (deadline 2027-01-18))\ntype: piB  community: 8\nPPR 0.0051  betweenness 0.001  degree 3",
+   "size": 11.780748447566271,
+   "title": "Tony Lindeberg - KTH Royal Institute of Technology (fit 6, recruiting (deadline 2027-01-18))\ntype: piB  community: 7\nPPR 0.0050  betweenness 0.001  degree 3",
    "url": "https://www.kth.se/lediga-jobb/993494?l=en",
    "shape": "dot",
    "font": {
@@ -345,11 +345,11 @@
    "label": "Pedro Carvalho / Julian Merder",
    "color": {
     "background": "#d29922",
-    "border": "#79c0ff"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.149736543950905,
-   "title": "Pedro Carvalho / Julian Merder - Aarhus University (Roskilde) (fit 5, recruiting (deadline 2027-01-03))\ntype: piB  community: 5\nPPR 0.0057  betweenness 0.010  degree 4",
+   "size": 12.117454521915116,
+   "title": "Pedro Carvalho / Julian Merder - Aarhus University (Roskilde) (fit 5, recruiting (deadline 2027-01-03))\ntype: piB  community: 7\nPPR 0.0056  betweenness 0.012  degree 4",
    "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/advancing-environmental-risk-prediction-through-distributional-regression",
    "shape": "dot",
    "font": {
@@ -362,11 +362,11 @@
    "label": "Aarhus University (Roskilde)",
    "color": {
     "background": "#484f58",
-    "border": "#79c0ff"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.750571826520265,
-   "title": "Aarhus University (Roskilde)\ntype: institution  community: 5\nPPR 0.0019  betweenness 0.000  degree 2",
+   "size": 9.7369764069705,
+   "title": "Aarhus University (Roskilde)\ntype: institution  community: 7\nPPR 0.0019  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -379,11 +379,11 @@
    "label": "Alexis Hrysiewicz",
    "color": {
     "background": "#58a6ff",
-    "border": "#3fb950"
+    "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 11.950227369553298,
-   "title": "Alexis Hrysiewicz - University College Dublin (fit 4, recruiting (open until filled))\ntype: piA  community: 2\nPPR 0.0053  betweenness 0.005  degree 3",
+   "size": 11.803130509716922,
+   "title": "Alexis Hrysiewicz - University College Dublin (fit 4, recruiting (open until filled))\ntype: piA  community: 11\nPPR 0.0051  betweenness 0.005  degree 3",
    "url": "https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/",
    "shape": "dot",
    "font": {
@@ -396,11 +396,11 @@
    "label": "University College Dublin",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 9.99211142893131,
-   "title": "University College Dublin\ntype: institution  community: 2\nPPR 0.0023  betweenness 0.000  degree 2",
+   "size": 9.917919453786356,
+   "title": "University College Dublin\ntype: institution  community: 11\nPPR 0.0022  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -413,11 +413,11 @@
    "label": "Francois Bremond",
    "color": {
     "background": "#d29922",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.744774352152552,
-   "title": "Francois Bremond - Inria Centre at Universite Cote d'Azur (fit 5, recruiting (deadline 2027-01-04); also other STARS posts (video generation, action detection))\ntype: piB  community: 8\nPPR 0.0050  betweenness 0.005  degree 3",
+   "size": 11.717184937894194,
+   "title": "Francois Bremond - Inria Centre at Universite Cote d'Azur (fit 5, recruiting (deadline 2027-01-04); also other STARS posts (video generation, action detection))\ntype: piB  community: 0\nPPR 0.0049  betweenness 0.005  degree 3",
    "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
    "shape": "dot",
    "font": {
@@ -430,11 +430,11 @@
    "label": "Inria Centre at Universite Cote d'Azur",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.888497923855569,
-   "title": "Inria Centre at Universite Cote d'Azur\ntype: institution  community: 8\nPPR 0.0021  betweenness 0.000  degree 2",
+   "size": 9.874570859877647,
+   "title": "Inria Centre at Universite Cote d'Azur\ntype: institution  community: 0\nPPR 0.0021  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -447,11 +447,11 @@
    "label": "Christoph Stadtfeld",
    "color": {
     "background": "#58a6ff",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 12.328144598838255,
-   "title": "Christoph Stadtfeld - ETH Zurich (fit 5, recruiting (reviews from 2026-12-14, until filled))\ntype: piA  community: 3\nPPR 0.0060  betweenness 0.007  degree 4",
+   "size": 12.302684901801927,
+   "title": "Christoph Stadtfeld - ETH Zurich (fit 5, recruiting (reviews from 2026-12-14, until filled))\ntype: piA  community: 12\nPPR 0.0059  betweenness 0.008  degree 4",
    "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",
    "shape": "dot",
    "font": {
@@ -464,11 +464,11 @@
    "label": "ETH Zurich",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 11.121666994920133,
-   "title": "ETH Zurich\ntype: institution  community: 3\nPPR 0.0040  betweenness 0.001  degree 4",
+   "size": 11.100820177516185,
+   "title": "ETH Zurich\ntype: institution  community: 12\nPPR 0.0039  betweenness 0.001  degree 4",
    "url": "",
    "shape": "dot",
    "font": {
@@ -481,11 +481,11 @@
    "label": "Julia Vogt",
    "color": {
     "background": "#d29922",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 12.171767194159607,
-   "title": "Julia Vogt - ETH Zurich (fit 6, recruiting (rolling after 2026-11-22))\ntype: piB  community: 3\nPPR 0.0057  betweenness 0.008  degree 4",
+   "size": 12.14033023771168,
+   "title": "Julia Vogt - ETH Zurich (fit 6, recruiting (rolling after 2026-11-22))\ntype: piB  community: 12\nPPR 0.0057  betweenness 0.010  degree 4",
    "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",
    "shape": "dot",
    "font": {
@@ -498,11 +498,11 @@
    "label": "Reza Mohammadi",
    "color": {
     "background": "#58a6ff",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.478170707262574,
-   "title": "Reza Mohammadi - University of Amsterdam (fit 7, recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified))\ntype: piA  community: 8\nPPR 0.0045  betweenness 0.008  degree 3",
+   "size": 11.453585566354747,
+   "title": "Reza Mohammadi - University of Amsterdam (fit 7, recruiting: Bayesian statistics + deep learning PhD, deadline 2027-01-15 (verified))\ntype: piA  community: 0\nPPR 0.0045  betweenness 0.009  degree 3",
    "url": "https://werkenbij.uva.nl/en/vacancies/phd-in-bayesian-statistics-and-deep-learning-netherlands-15691",
    "shape": "dot",
    "font": {
@@ -515,11 +515,11 @@
    "label": "Milad Asgarimehr / Ehsan Forootan",
    "color": {
     "background": "#d29922",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.650274798012811,
-   "title": "Milad Asgarimehr / Ehsan Forootan - Aalborg University (fit 6, recruiting: PhD closes 2026-12-11 (verified))\ntype: piB  community: 2\nPPR 0.0048  betweenness 0.013  degree 3",
+   "size": 11.559418647893155,
+   "title": "Milad Asgarimehr / Ehsan Forootan - Aalborg University (fit 6, recruiting: PhD closes 2026-12-11 (verified))\ntype: piB  community: 7\nPPR 0.0047  betweenness 0.013  degree 3",
    "url": "https://www.vacancies.aau.dk/phd-positions/show-vacancy/vacancyId/994469",
    "shape": "dot",
    "font": {
@@ -532,11 +532,11 @@
    "label": "Aalborg University",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.330882009749143,
-   "title": "Aalborg University\ntype: institution  community: 2\nPPR 0.0014  betweenness 0.000  degree 1",
+   "size": 9.29781667108481,
+   "title": "Aalborg University\ntype: institution  community: 7\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -549,11 +549,11 @@
    "label": "Nils M. Kriege",
    "color": {
     "background": "#58a6ff",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 10.31005914806636,
-   "title": "Nils M. Kriege - University of Vienna (fit 7, call seen closed (20 Nov 2026); watch for next call)\ntype: piA  community: 3\nPPR 0.0027  betweenness 0.011  degree 2",
+   "size": 10.299534185465165,
+   "title": "Nils M. Kriege - University of Vienna (fit 7, call seen closed (20 Nov 2026); watch for next call)\ntype: piA  community: 12\nPPR 0.0027  betweenness 0.011  degree 2",
    "url": "https://kriegegroup.univie.ac.at/open-phd-position/",
    "shape": "dot",
    "font": {
@@ -566,11 +566,11 @@
    "label": "University of Vienna",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.164931202133246,
-   "title": "University of Vienna\ntype: institution  community: 3\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.159711639711023,
+   "title": "University of Vienna\ntype: institution  community: 12\nPPR 0.0012  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -583,11 +583,11 @@
    "label": "Munich Center for Machine Learning (TUM + LMU)",
    "color": {
     "background": "#58a6ff",
-    "border": "#f778ba"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 13.67281204031485,
-   "title": "Munich Center for Machine Learning (TUM + LMU) - Munich Center for Machine Learning (TUM + LMU) (fit 8, past call expired; watching for the next)\ntype: piA  community: 3\nPPR 0.0084  betweenness 0.052  degree 5",
+   "size": 13.585697856736775,
+   "title": "Munich Center for Machine Learning (TUM + LMU) - Munich Center for Machine Learning (TUM + LMU) (fit 8, past call expired; watching for the next)\ntype: piA  community: 0\nPPR 0.0082  betweenness 0.061  degree 5",
    "url": "https://mcml.ai/opportunities/",
    "shape": "dot",
    "font": {
@@ -600,11 +600,11 @@
    "label": "Munich Center for Machine Learning (TUM + LMU)",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.374471882431989,
-   "title": "Munich Center for Machine Learning (TUM + LMU)\ntype: institution  community: 3\nPPR 0.0014  betweenness 0.000  degree 1",
+   "size": 9.353412165253687,
+   "title": "Munich Center for Machine Learning (TUM + LMU)\ntype: institution  community: 0\nPPR 0.0014  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -617,11 +617,11 @@
    "label": "Alexandros Iosifidis",
    "color": {
     "background": "#58a6ff",
-    "border": "#f778ba"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.359665568170735,
-   "title": "Alexandros Iosifidis - Tampere University (fit 7, recruiting (deadline 2026-12-15))\ntype: piA  community: 3\nPPR 0.0044  betweenness 0.024  degree 3",
+   "size": 11.33832801082167,
+   "title": "Alexandros Iosifidis - Tampere University (fit 7, recruiting (deadline 2026-12-15))\ntype: piA  community: 7\nPPR 0.0043  betweenness 0.022  degree 3",
    "url": "https://www.tuni.fi/en/research/computational-intelligence-group-coin",
    "shape": "dot",
    "font": {
@@ -634,11 +634,11 @@
    "label": "Tampere University",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.224910288226944,
-   "title": "Tampere University\ntype: institution  community: 3\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.217211955274887,
+   "title": "Tampere University\ntype: institution  community: 7\nPPR 0.0012  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -654,8 +654,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 12.444121285988746,
-   "title": "Christoph H. Lampert - Institute of Science and Technology Austria (ISTA) (fit 7, ISTA PhD call open to 2027-01-08)\ntype: piA  community: 5\nPPR 0.0062  betweenness 0.012  degree 4",
+   "size": 12.413483552950554,
+   "title": "Christoph H. Lampert - Institute of Science and Technology Austria (ISTA) (fit 7, ISTA PhD call open to 2027-01-08)\ntype: piA  community: 12\nPPR 0.0061  betweenness 0.016  degree 4",
    "url": "https://ista.ac.at/en/lampert-group",
    "shape": "dot",
    "font": {
@@ -671,8 +671,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 11.114685038754441,
-   "title": "Institute of Science and Technology Austria (ISTA)\ntype: institution  community: 5\nPPR 0.0040  betweenness 0.000  degree 4",
+   "size": 11.094407455140232,
+   "title": "Institute of Science and Technology Austria (ISTA)\ntype: institution  community: 12\nPPR 0.0039  betweenness 0.000  degree 4",
    "url": "",
    "shape": "dot",
    "font": {
@@ -688,8 +688,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 12.313900880198112,
-   "title": "Francesco Locatello - Institute of Science and Technology Austria (ISTA) (fit 7, ISTA PhD call open to 2027-01-08)\ntype: piB  community: 5\nPPR 0.0060  betweenness 0.007  degree 4",
+   "size": 12.287792960621072,
+   "title": "Francesco Locatello - Institute of Science and Technology Austria (ISTA) (fit 7, ISTA PhD call open to 2027-01-08)\ntype: piB  community: 12\nPPR 0.0059  betweenness 0.008  degree 4",
    "url": "https://research-explorer.ista.ac.at/",
    "shape": "dot",
    "font": {
@@ -705,8 +705,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 11.27036193662475,
-   "title": "Marco Mondelli - Institute of Science and Technology Austria (ISTA) (fit 6, ISTA PhD call open to 2027-01-08)\ntype: piB  community: 5\nPPR 0.0042  betweenness 0.001  degree 3",
+   "size": 11.24850295788662,
+   "title": "Marco Mondelli - Institute of Science and Technology Austria (ISTA) (fit 6, ISTA PhD call open to 2027-01-08)\ntype: piB  community: 12\nPPR 0.0042  betweenness 0.001  degree 3",
    "url": "https://ista.ac.at/en/mondelli-group",
    "shape": "dot",
    "font": {
@@ -722,8 +722,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.894135577659874,
-   "title": "Max Hinne - Radboud University (fit 8, recruiting: MetaBayes PhD closes 2027-01-07)\ntype: piA  community: 5\nPPR 0.0021  betweenness 0.005  degree 2",
+   "size": 9.88060505337519,
+   "title": "Max Hinne - Radboud University (fit 8, recruiting: MetaBayes PhD closes 2027-01-07)\ntype: piA  community: 12\nPPR 0.0021  betweenness 0.005  degree 2",
    "url": "https://mhinne.github.io/",
    "shape": "dot",
    "font": {
@@ -739,8 +739,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.663065758370438,
-   "title": "Radboud University\ntype: institution  community: 5\nPPR 0.0018  betweenness 0.000  degree 2",
+   "size": 9.651300389338395,
+   "title": "Radboud University\ntype: institution  community: 12\nPPR 0.0018  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -756,8 +756,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 11.130045862636427,
-   "title": "Sergio Bacallado - University of Cambridge (fit 7, recruiting: studentship closes 2027-01-06 (Home fees))\ntype: piB  community: 5\nPPR 0.0040  betweenness 0.011  degree 3",
+   "size": 11.111882455829512,
+   "title": "Sergio Bacallado - University of Cambridge (fit 7, recruiting: studentship closes 2027-01-06 (Home fees))\ntype: piB  community: 12\nPPR 0.0040  betweenness 0.012  degree 3",
    "url": "https://www.statslab.cam.ac.uk/",
    "shape": "dot",
    "font": {
@@ -773,8 +773,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.862387354994194,
-   "title": "University of Cambridge\ntype: institution  community: 5\nPPR 0.0021  betweenness 0.000  degree 2",
+   "size": 9.85085120725439,
+   "title": "University of Cambridge\ntype: institution  community: 12\nPPR 0.0021  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -787,11 +787,11 @@
    "label": "Jhony H. Giraldo",
    "color": {
     "background": "#58a6ff",
-    "border": "#f778ba"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 11.111774907565202,
-   "title": "Jhony H. Giraldo - Telecom Paris, Institut Polytechnique de Paris (fit 8, recruiting: SIGMA PhD, apply by 2026-12-31 (rolling))\ntype: piA  community: 3\nPPR 0.0040  betweenness 0.005  degree 3",
+   "size": 11.097585096041275,
+   "title": "Jhony H. Giraldo - Telecom Paris, Institut Polytechnique de Paris (fit 8, recruiting: SIGMA PhD, apply by 2026-12-31 (rolling))\ntype: piA  community: 6\nPPR 0.0039  betweenness 0.005  degree 3",
    "url": "https://jhonygiraldo.github.io/",
    "shape": "dot",
    "font": {
@@ -804,11 +804,11 @@
    "label": "Telecom Paris, Institut Polytechnique de Paris",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 9.513282944503992,
-   "title": "Telecom Paris, Institut Polytechnique de Paris\ntype: institution  community: 3\nPPR 0.0016  betweenness 0.000  degree 2",
+   "size": 9.506372238631824,
+   "title": "Telecom Paris, Institut Polytechnique de Paris\ntype: institution  community: 6\nPPR 0.0016  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -821,11 +821,11 @@
    "label": "Sebastian Weichwald",
    "color": {
     "background": "#d29922",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.040250368715993,
-   "title": "Sebastian Weichwald - University of Copenhagen (fit 7, recruiting: PhD fellowship, apply by 2027-01-05)\ntype: piB  community: 10\nPPR 0.0000  betweenness 0.000  degree 3",
+   "size": 8.077833456769353,
+   "title": "Sebastian Weichwald - University of Copenhagen (fit 7, recruiting: PhD fellowship, apply by 2027-01-05)\ntype: piB  community: 1\nPPR 0.0000  betweenness 0.000  degree 3",
    "url": "https://cphaihub.com/jobs/7060-phd-fellowship-in-causality-and-machine-learning-for",
    "shape": "dot",
    "font": {
@@ -838,11 +838,11 @@
    "label": "causal ml",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.031533434380847,
-   "title": "topic\ntype: topic  community: 10\nPPR 0.0000  betweenness 0.001  degree 3",
+   "size": 8.056241757853003,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0000  betweenness 0.041  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -855,11 +855,11 @@
    "label": "University of Copenhagen",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.022992674948828,
-   "title": "University of Copenhagen\ntype: institution  community: 10\nPPR 0.0000  betweenness 0.000  degree 2",
+   "size": 8.045571309834905,
+   "title": "University of Copenhagen\ntype: institution  community: 1\nPPR 0.0000  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -872,11 +872,11 @@
    "label": "Shadi Albarqouni",
    "color": {
     "background": "#d29922",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 9.342242335664881,
-   "title": "Shadi Albarqouni - University Hospital Bonn / University of Bonn (fit 6, recruiting: PhD CIR/01/2027, open until filled)\ntype: piB  community: 1\nPPR 0.0014  betweenness 0.007  degree 4",
+   "size": 9.306304373848697,
+   "title": "Shadi Albarqouni - University Hospital Bonn / University of Bonn (fit 6, recruiting: PhD CIR/01/2027, open until filled)\ntype: piB  community: 3\nPPR 0.0013  betweenness 0.010  degree 4",
    "url": "https://albarqouni.github.io/",
    "shape": "dot",
    "font": {
@@ -889,11 +889,11 @@
    "label": "medical imaging",
    "color": {
     "background": "#8b949e",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 10.26177703029904,
-   "title": "topic\ntype: topic  community: 6\nPPR 0.0027  betweenness 0.028  degree 6",
+   "size": 10.220128998867313,
+   "title": "topic\ntype: topic  community: 8\nPPR 0.0026  betweenness 0.033  degree 6",
    "url": "",
    "shape": "dot",
    "font": {
@@ -906,11 +906,11 @@
    "label": "foundation models",
    "color": {
     "background": "#8b949e",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 10.467846406916532,
-   "title": "topic\ntype: topic  community: 1\nPPR 0.0030  betweenness 0.034  degree 7",
+   "size": 10.379917667498855,
+   "title": "topic\ntype: topic  community: 3\nPPR 0.0028  betweenness 0.050  degree 7",
    "url": "",
    "shape": "dot",
    "font": {
@@ -923,11 +923,11 @@
    "label": "University Hospital Bonn / University of Bonn",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 8.557191635792995,
-   "title": "University Hospital Bonn / University of Bonn\ntype: institution  community: 1\nPPR 0.0005  betweenness 0.000  degree 2",
+   "size": 8.542326182629544,
+   "title": "University Hospital Bonn / University of Bonn\ntype: institution  community: 3\nPPR 0.0004  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -943,8 +943,8 @@
     "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 11.847641251646076,
-   "title": "Alexander Brenning - Friedrich Schiller University Jena (fit 8, recruiting: doctoral researcher GeoAI, apply by 2027-01-18)\ntype: piA  community: 4\nPPR 0.0052  betweenness 0.009  degree 4",
+   "size": 12.39661726092746,
+   "title": "Alexander Brenning - Friedrich Schiller University Jena (fit 8, recruiting: doctoral researcher GeoAI, apply by 2027-01-18)\ntype: piA  community: 4\nPPR 0.0061  betweenness 0.008  degree 5",
    "url": "https://www.geographie.uni-jena.de/en/geoinformatics",
    "shape": "dot",
    "font": {
@@ -960,8 +960,8 @@
     "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 9.573966682706473,
-   "title": "topic\ntype: topic  community: 4\nPPR 0.0017  betweenness 0.000  degree 2",
+   "size": 9.410267466884605,
+   "title": "topic\ntype: topic  community: 4\nPPR 0.0015  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -977,8 +977,8 @@
     "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 9.573966682706473,
-   "title": "Friedrich Schiller University Jena\ntype: institution  community: 4\nPPR 0.0017  betweenness 0.000  degree 2",
+   "size": 9.921217835419489,
+   "title": "Friedrich Schiller University Jena\ntype: institution  community: 4\nPPR 0.0022  betweenness 0.000  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -991,11 +991,11 @@
    "label": "Ramona Leenings",
    "color": {
     "background": "#d29922",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 10.160725969298424,
-   "title": "Ramona Leenings - Johannes Kepler University Linz (fit 5, recruiting: PhD AI in neuroscience, apply by 2027-01-05)\ntype: piB  community: 6\nPPR 0.0025  betweenness 0.014  degree 3",
+   "size": 10.139269690995633,
+   "title": "Ramona Leenings - Johannes Kepler University Linz (fit 5, recruiting: PhD AI in neuroscience, apply by 2027-01-05)\ntype: piB  community: 8\nPPR 0.0025  betweenness 0.013  degree 3",
    "url": "https://www.jku.at/",
    "shape": "dot",
    "font": {
@@ -1008,11 +1008,11 @@
    "label": "Johannes Kepler University Linz",
    "color": {
     "background": "#484f58",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 9.304962337809458,
-   "title": "Johannes Kepler University Linz\ntype: institution  community: 6\nPPR 0.0013  betweenness 0.000  degree 2",
+   "size": 9.293911251011956,
+   "title": "Johannes Kepler University Linz\ntype: institution  community: 8\nPPR 0.0013  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1025,11 +1025,11 @@
    "label": "Erik Lindstrom",
    "color": {
     "background": "#58a6ff",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.06342437772134,
-   "title": "Erik Lindstrom - Lund University (fit 6, recruiting: 3 PhDs AI4GRIDS, deadline not stated)\ntype: piA  community: 2\nPPR 0.0039  betweenness 0.009  degree 3",
+   "size": 11.034836095987101,
+   "title": "Erik Lindstrom - Lund University (fit 6, recruiting: 3 PhDs AI4GRIDS, deadline not stated)\ntype: piA  community: 7\nPPR 0.0038  betweenness 0.010  degree 3",
    "url": "https://www.lu.se/lucat/group/v1000668",
    "shape": "dot",
    "font": {
@@ -1042,11 +1042,11 @@
    "label": "Lund University",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.981907081362523,
-   "title": "Lund University\ntype: institution  community: 2\nPPR 0.0023  betweenness 0.000  degree 2",
+   "size": 9.954207392901036,
+   "title": "Lund University\ntype: institution  community: 7\nPPR 0.0022  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1059,11 +1059,11 @@
    "label": "Daniel Persson",
    "color": {
     "background": "#d29922",
-    "border": "#f778ba"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 10.565206954912622,
-   "title": "Daniel Persson - Chalmers University of Technology (fit 5, recruiting: PhD geometric deep learning, apply by 2027-02-22)\ntype: piB  community: 3\nPPR 0.0031  betweenness 0.014  degree 3",
+   "size": 10.551890517362576,
+   "title": "Daniel Persson - Chalmers University of Technology (fit 5, recruiting: PhD geometric deep learning, apply by 2027-02-22)\ntype: piB  community: 2\nPPR 0.0031  betweenness 0.014  degree 3",
    "url": "https://se.linkedin.com/jobs/view/4502467130",
    "shape": "dot",
    "font": {
@@ -1076,11 +1076,11 @@
    "label": "geometric deep learning",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 9.628223694492966,
-   "title": "topic\ntype: topic  community: 3\nPPR 0.0018  betweenness 0.000  degree 2",
+   "size": 9.620171287096055,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0018  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1093,11 +1093,11 @@
    "label": "Chalmers University of Technology",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 9.931776891484356,
-   "title": "Chalmers University of Technology\ntype: institution  community: 3\nPPR 0.0022  betweenness 0.010  degree 3",
+   "size": 9.919413342280539,
+   "title": "Chalmers University of Technology\ntype: institution  community: 2\nPPR 0.0022  betweenness 0.010  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1110,11 +1110,11 @@
    "label": "Behzad Bozorgtabar",
    "color": {
     "background": "#d29922",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 10.293440100273372,
-   "title": "Behzad Bozorgtabar - Aarhus University (fit 5, recruiting: PhD physical AI, apply by 2027-01-31)\ntype: piB  community: 1\nPPR 0.0027  betweenness 0.002  degree 4",
+   "size": 10.248236839626667,
+   "title": "Behzad Bozorgtabar - Aarhus University (fit 5, recruiting: PhD physical AI, apply by 2027-01-31)\ntype: piB  community: 3\nPPR 0.0026  betweenness 0.003  degree 4",
    "url": "https://www.jobindex.dk/jobannonce/r14158965/phd-in-physical-ai-robot-learning",
    "shape": "dot",
    "font": {
@@ -1127,11 +1127,11 @@
    "label": "robotics",
    "color": {
     "background": "#8b949e",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 9.09804206172937,
-   "title": "topic\ntype: topic  community: 1\nPPR 0.0011  betweenness 0.000  degree 2",
+   "size": 9.079166312117097,
+   "title": "topic\ntype: topic  community: 3\nPPR 0.0011  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1144,11 +1144,11 @@
    "label": "Aarhus University",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 10.015897477626714,
-   "title": "Aarhus University\ntype: institution  community: 1\nPPR 0.0023  betweenness 0.005  degree 3",
+   "size": 9.973670683355511,
+   "title": "Aarhus University\ntype: institution  community: 3\nPPR 0.0022  betweenness 0.004  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1161,11 +1161,11 @@
    "label": "Simon Buchholz (with Niki Kilbertus)",
    "color": {
     "background": "#d29922",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 10.076652628623222,
-   "title": "Simon Buchholz (with Niki Kilbertus) - TU Munich (fit 7, recruiting: PhD ML, apply by 2027-01-01)\ntype: piB  community: 1\nPPR 0.0024  betweenness 0.002  degree 4",
+   "size": 10.035385941290185,
+   "title": "Simon Buchholz (with Niki Kilbertus) - TU Munich (fit 7, recruiting: PhD ML, apply by 2027-01-01)\ntype: piB  community: 3\nPPR 0.0023  betweenness 0.002  degree 4",
    "url": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
    "shape": "dot",
    "font": {
@@ -1178,11 +1178,11 @@
    "label": "causal ML",
    "color": {
     "background": "#8b949e",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 8.95911818350566,
-   "title": "topic\ntype: topic  community: 1\nPPR 0.0009  betweenness 0.000  degree 2",
+   "size": 8.942107680320373,
+   "title": "topic\ntype: topic  community: 3\nPPR 0.0009  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1195,11 +1195,11 @@
    "label": "Ekta Vats",
    "color": {
     "background": "#d29922",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 10.154021690829486,
-   "title": "Ekta Vats - Uppsala University (fit 7, recruiting: PhD multimodal learning, apply by 2027-01-04)\ntype: piB  community: 6\nPPR 0.0025  betweenness 0.004  degree 5",
+   "size": 10.076513877961943,
+   "title": "Ekta Vats - Uppsala University (fit 7, recruiting: PhD multimodal learning, apply by 2027-01-04)\ntype: piB  community: 8\nPPR 0.0024  betweenness 0.008  degree 5",
    "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=997533",
    "shape": "dot",
    "font": {
@@ -1212,11 +1212,11 @@
    "label": "multimodal",
    "color": {
     "background": "#8b949e",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 9.123579936321422,
-   "title": "topic\ntype: topic  community: 6\nPPR 0.0011  betweenness 0.007  degree 3",
+   "size": 9.180268777153383,
+   "title": "topic\ntype: topic  community: 8\nPPR 0.0012  betweenness 0.037  degree 4",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1229,11 +1229,11 @@
    "label": "uncertainty",
    "color": {
     "background": "#8b949e",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 10.184844289520921,
-   "title": "topic\ntype: topic  community: 6\nPPR 0.0025  betweenness 0.031  degree 5",
+   "size": 10.553037647131372,
+   "title": "topic\ntype: topic  community: 8\nPPR 0.0031  betweenness 0.037  degree 6",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1246,11 +1246,79 @@
    "label": "Uppsala University",
    "color": {
     "background": "#484f58",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.917175615611512,
-   "title": "Uppsala University\ntype: institution  community: 6\nPPR 0.0009  betweenness 0.000  degree 2",
+   "size": 8.890141864836755,
+   "title": "Uppsala University\ntype: institution  community: 8\nPPR 0.0008  betweenness 0.000  degree 2",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "L:rajan-raj-thilak-delft",
+   "label": "Raj Thilak Rajan",
+   "color": {
+    "background": "#d29922",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.48105431339687,
+   "title": "Raj Thilak Rajan - Delft University of Technology (fit 6, recruiting: PhD sensor fusion, apply by 2027-02-01)\ntype: piB  community: 10\nPPR 0.0004  betweenness 0.010  degree 4",
+   "url": "https://www.academictransfer.com/en/jobs/366641/phd-position-distributed-sensor-fusion-for-resilient-autonomous-systems/",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:bayesian",
+   "label": "bayesian",
+   "color": {
+    "background": "#8b949e",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.194814507060943,
+   "title": "topic\ntype: topic  community: 10\nPPR 0.0001  betweenness 0.000  degree 2",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:sensor fusion",
+   "label": "sensor fusion",
+   "color": {
+    "background": "#8b949e",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.65737973427538,
+   "title": "topic\ntype: topic  community: 10\nPPR 0.0006  betweenness 0.145  degree 3",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "I:Delft University of Technology",
+   "label": "Delft University of Technology",
+   "color": {
+    "background": "#484f58",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.194814507060943,
+   "title": "Delft University of Technology\ntype: institution  community: 10\nPPR 0.0001  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1266,8 +1334,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 10.799430264985785,
-   "title": "PhD in Data Analytics and Decision Sciences (42nd cycle, TEF scholarship): FEDiscovery – Federated Agentic Knowledge and Experimentation for Biodiscovery | fit 9 | chances Medium | deadline 2027-01-14\ntype: position  community: 5\nPPR 0.0035  betweenness 0.036  degree 5",
+   "size": 10.779102953240645,
+   "title": "PhD in Data Analytics and Decision Sciences (42nd cycle, TEF scholarship): FEDiscovery – Federated Agentic Knowledge and Experimentation for Biodiscovery | fit 9 | chances Medium | deadline 2027-01-14\ntype: position  community: 5\nPPR 0.0034  betweenness 0.037  degree 5",
    "url": "https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions",
    "shape": "box",
    "font": {
@@ -1283,7 +1351,7 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.373740778640569,
+   "size": 9.364057026205973,
    "title": "Politecnico di Milano\ntype: institution  community: 5\nPPR 0.0014  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
@@ -1300,7 +1368,7 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 8.678186841027337,
+   "size": 8.673415524973816,
    "title": "topic\ntype: topic  community: 5\nPPR 0.0006  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
@@ -1317,7 +1385,7 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 8.678186841027337,
+   "size": 8.673415524973816,
    "title": "topic\ntype: topic  community: 5\nPPR 0.0006  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
@@ -1334,7 +1402,7 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 8.678186841027337,
+   "size": 8.673415524973816,
    "title": "topic\ntype: topic  community: 5\nPPR 0.0006  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
@@ -1348,11 +1416,11 @@
    "label": "University of Amsterdam",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 17.006543533917863,
-   "title": "Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | fit 9 | chances Medium | deadline 2027-01-15\ntype: position  community: 8\nPPR 0.0149  betweenness 0.006  degree 5",
+   "size": 16.899471031314242,
+   "title": "Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks | fit 9 | chances Medium | deadline 2027-01-15\ntype: position  community: 0\nPPR 0.0147  betweenness 0.006  degree 5",
    "url": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
    "shape": "box",
    "font": {
@@ -1365,11 +1433,11 @@
    "label": "Telecom Paris, Institut ",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 11.995651952777294,
-   "title": "Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees) | fit 8 | chances Medium | deadline 2026-12-31\ntype: position  community: 3\nPPR 0.0054  betweenness 0.026  degree 5",
+   "size": 11.977372890918238,
+   "title": "Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees) | fit 8 | chances Medium | deadline 2026-12-31\ntype: position  community: 6\nPPR 0.0054  betweenness 0.026  degree 5",
    "url": "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf",
    "shape": "box",
    "font": {
@@ -1382,11 +1450,11 @@
    "label": "gnn theory",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 8.836705318729916,
-   "title": "topic\ntype: topic  community: 3\nPPR 0.0008  betweenness 0.000  degree 1",
+   "size": 8.83287961583938,
+   "title": "topic\ntype: topic  community: 6\nPPR 0.0008  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1399,11 +1467,11 @@
    "label": "graph signal processing",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 8.836705318729916,
-   "title": "topic\ntype: topic  community: 3\nPPR 0.0008  betweenness 0.000  degree 1",
+   "size": 8.83287961583938,
+   "title": "topic\ntype: topic  community: 6\nPPR 0.0008  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1416,11 +1484,11 @@
    "label": "TU Munich",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 10.853722288060832,
-   "title": "Promotionsstelle im Bereich des maschinellen Lernens (causal representation learning, Emmy Noether group) | fit 8 | chances Medium | deadline 2027-01-01\ntype: position  community: 1\nPPR 0.0036  betweenness 0.028  degree 5",
+   "size": 10.807865974612074,
+   "title": "Promotionsstelle im Bereich des maschinellen Lernens (causal representation learning, Emmy Noether group) | fit 8 | chances Medium | deadline 2027-01-01\ntype: position  community: 3\nPPR 0.0035  betweenness 0.027  degree 5",
    "url": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
    "shape": "box",
    "font": {
@@ -1436,8 +1504,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.894135577659874,
-   "title": "PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition) | fit 8 | chances Medium | deadline 2027-01-07\ntype: position  community: 5\nPPR 0.0021  betweenness 0.005  degree 2",
+   "size": 9.88060505337519,
+   "title": "PhD Position: MetaBayes, Automated Bayesian Model Discovery (Donders Centre for Cognition) | fit 8 | chances Medium | deadline 2027-01-07\ntype: position  community: 12\nPPR 0.0021  betweenness 0.005  degree 2",
    "url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-metabayes-automated-bayesian-model-discovery-at-the-donders-centre-for-cognition",
    "shape": "box",
    "font": {
@@ -1453,8 +1521,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 15.469707304708624,
-   "title": "ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) | fit 8 | chances Low | deadline 2027-01-08\ntype: position  community: 5\nPPR 0.0118  betweenness 0.036  degree 7",
+   "size": 15.421606353681486,
+   "title": "ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) | fit 8 | chances Low | deadline 2027-01-08\ntype: position  community: 12\nPPR 0.0117  betweenness 0.039  degree 7",
    "url": "https://phd.pages.ista.ac.at/apply/",
    "shape": "box",
    "font": {
@@ -1470,8 +1538,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.175236513584922,
-   "title": "Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making) | fit 8 | chances Medium | deadline 2027-01-15\ntype: position  community: 0\nPPR 0.0057  betweenness 0.011  degree 4",
+   "size": 12.132308212597536,
+   "title": "Doctoral student in Probabilistic Machine Learning (WASP; uncertainty, Bayesian methods and tractable models for sequential decision-making) | fit 8 | chances Medium | deadline 2027-01-15\ntype: position  community: 7\nPPR 0.0056  betweenness 0.013  degree 4",
    "url": "https://www.kth.se/lediga-jobb/993487?l=en",
    "shape": "box",
    "font": {
@@ -1487,10 +1555,61 @@
     "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 12.181012151678729,
-   "title": "Doctoral Researcher in Geoinformatics (GeoAI, spatial machine learning; GENAI-X project) | fit 8 | chances Medium | deadline 2027-01-18\ntype: position  community: 4\nPPR 0.0057  betweenness 0.021  degree 5",
+   "size": 11.84938192879235,
+   "title": "Doctoral Researcher in Geoinformatics (GeoAI, spatial machine learning; GENAI-X project) | fit 8 | chances Medium | deadline 2027-01-18\ntype: position  community: 4\nPPR 0.0052  betweenness 0.016  degree 5",
    "url": "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0",
    "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:jena-giscience-geoai-doctoral-2027",
+   "label": "Friedrich Schiller Unive",
+   "color": {
+    "background": "#ff7b72",
+    "border": "#a371f7"
+   },
+   "borderWidth": 3,
+   "size": 12.176856827479185,
+   "title": "Doctoral Researcher in Geoinformatics / GeoAI (spatial machine learning, uncertainty, geohazards; ELLIS Unit Jena) | fit 8 | chances Medium | deadline 2027-01-18\ntype: position  community: 4\nPPR 0.0057  betweenness 0.031  degree 6",
+   "url": "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:geospatial",
+   "label": "geospatial",
+   "color": {
+    "background": "#8b949e",
+    "border": "#a371f7"
+   },
+   "borderWidth": 3,
+   "size": 8.77320671782698,
+   "title": "topic\ntype: topic  community: 4\nPPR 0.0007  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:spatial ML",
+   "label": "spatial ML",
+   "color": {
+    "background": "#8b949e",
+    "border": "#a371f7"
+   },
+   "borderWidth": 3,
+   "size": 8.77320671782698,
+   "title": "topic\ntype: topic  community: 4\nPPR 0.0007  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
    "font": {
     "face": "serif",
     "size": 11
@@ -1501,11 +1620,11 @@
    "label": "Uppsala University",
    "color": {
     "background": "#ff7b72",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 11.240474535955784,
-   "title": "Doctoral student in Machine Learning focusing on Multimodal Learning (Trustworthy Multimodal AI for Rare Cardiovascular Phenotype Discovery in Zebrafish; WASP / DDLS) | fit 7 | chances Medium | deadline 2027-01-04\ntype: position  community: 6\nPPR 0.0042  betweenness 0.051  degree 6",
+   "size": 11.15924136349777,
+   "title": "Doctoral student in Machine Learning focusing on Multimodal Learning (Trustworthy Multimodal AI for Rare Cardiovascular Phenotype Discovery in Zebrafish; WASP / DDLS) | fit 7 | chances Medium | deadline 2027-01-04\ntype: position  community: 8\nPPR 0.0040  betweenness 0.072  degree 6",
    "url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=997533",
    "shape": "box",
    "font": {
@@ -1518,11 +1637,11 @@
    "label": "University of Copenhagen",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.055701850343068,
-   "title": "PhD fellowship in causality and machine learning for treatment decisions (Pioneer Centre for AI + SMARTBiomed) | fit 7 | chances Medium | deadline 2027-01-05\ntype: position  community: 10\nPPR 0.0000  betweenness 0.001  degree 5",
+   "size": 8.130274239341256,
+   "title": "PhD fellowship in causality and machine learning for treatment decisions (Pioneer Centre for AI + SMARTBiomed) | fit 7 | chances Medium | deadline 2027-01-05\ntype: position  community: 1\nPPR 0.0001  betweenness 0.082  degree 5",
    "url": "https://cphaihub.com/jobs/7060-phd-fellowship-in-causality-and-machine-learning-for",
    "shape": "box",
    "font": {
@@ -1535,11 +1654,11 @@
    "label": "representation learning",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.01320125303341,
-   "title": "topic\ntype: topic  community: 10\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.02847137090387,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1552,11 +1671,11 @@
    "label": "statistics",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.01320125303341,
-   "title": "topic\ntype: topic  community: 10\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.122768233062109,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0001  betweenness 0.091  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1572,8 +1691,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.976884580925105,
-   "title": "AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics) | fit 7 | chances Low | deadline 2027-01-06\ntype: position  community: 5\nPPR 0.0022  betweenness 0.004  degree 2",
+   "size": 9.963451416278774,
+   "title": "AstraZeneca-funded PhD: Physics-Guided Representation Learning for Drug Discovery (Pure Maths and Mathematical Statistics) | fit 7 | chances Low | deadline 2027-01-06\ntype: position  community: 12\nPPR 0.0022  betweenness 0.004  degree 2",
    "url": "https://www.cambridgenetwork.co.uk/jobs/astrazeneca-funded-non-clinical-phd-studentship-fixed-term-physics-guided-representation",
    "shape": "box",
    "font": {
@@ -1586,11 +1705,11 @@
    "label": "Aarhus University",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 11.337509043494814,
-   "title": "PhD: New paradigm to disentangle hydrothermal stresses and assess regional agricultural vulnerability to drought-heatwave events | fit 7 | chances Medium | deadline 2027-01-10\ntype: position  community: 2\nPPR 0.0043  betweenness 0.012  degree 3",
+   "size": 11.256434687888962,
+   "title": "PhD: New paradigm to disentangle hydrothermal stresses and assess regional agricultural vulnerability to drought-heatwave events | fit 7 | chances Medium | deadline 2027-01-10\ntype: position  community: 3\nPPR 0.0042  betweenness 0.012  degree 3",
    "url": "https://www.jobindex.dk/jobannonce/r14086889/new-paradigm-to-disentangle-hydrothermal-stresses-and-assess-regional-agricultural-vulnerability-to-drought-heatwave-events",
    "shape": "box",
    "font": {
@@ -1603,11 +1722,11 @@
    "label": "University of Amsterdam",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.478170707262574,
-   "title": "PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes) | fit 7 | chances Medium | deadline 2027-01-15\ntype: position  community: 8\nPPR 0.0045  betweenness 0.008  degree 3",
+   "size": 11.453585566354747,
+   "title": "PhD in Bayesian Statistics and Deep Learning (Bayesian structure learning + tabular foundation models, cardiac surgery outcomes) | fit 7 | chances Medium | deadline 2027-01-15\ntype: position  community: 0\nPPR 0.0045  betweenness 0.009  degree 3",
    "url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
    "shape": "box",
    "font": {
@@ -1620,11 +1739,11 @@
    "label": "Politecnico di Torino",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.792948591308342,
-   "title": "PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI) | fit 7 | chances Medium | deadline 2027-02-15\ntype: position  community: 2\nPPR 0.0068  betweenness 0.029  degree 4",
+   "size": 12.711698221576823,
+   "title": "PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI) | fit 7 | chances Medium | deadline 2027-02-15\ntype: position  community: 0\nPPR 0.0066  betweenness 0.029  degree 4",
    "url": "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso",
    "shape": "box",
    "font": {
@@ -1637,11 +1756,11 @@
    "label": "Politecnico di Torino",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.016640836961058,
-   "title": "Politecnico di Torino\ntype: institution  community: 2\nPPR 0.0023  betweenness 0.002  degree 2",
+   "size": 9.986614948248707,
+   "title": "Politecnico di Torino\ntype: institution  community: 7\nPPR 0.0023  betweenness 0.002  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1654,11 +1773,11 @@
    "label": "SAP Labs France",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 10.31005914806636,
-   "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | fit 7 | chances Medium | deadline not stated\ntype: position  community: 3\nPPR 0.0027  betweenness 0.011  degree 2",
+   "size": 10.299534185465165,
+   "title": "PhD Student: Agentic AI, Knowledge Graphs, LLMs and Autonomous Query Reasoning (CIFRE, 3 years) | fit 7 | chances Medium | deadline not stated\ntype: position  community: 12\nPPR 0.0027  betweenness 0.011  degree 2",
    "url": "https://fr.linkedin.com/jobs/view/phd-student-agentic-ai-knowledge-graphs-llms-autonomous-query-reasoning-f-m-at-sap-4496636358",
    "shape": "box",
    "font": {
@@ -1671,11 +1790,11 @@
    "label": "SAP Labs France",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.164931202133246,
-   "title": "SAP Labs France\ntype: institution  community: 3\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.159711639711023,
+   "title": "SAP Labs France\ntype: institution  community: 12\nPPR 0.0012  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1688,11 +1807,11 @@
    "label": "Forschungszentrum Julich",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 11.375962821358325,
-   "title": "PhD Position: Applied Bayesian Deep Learning in Live-Cell Microscopy (BeLIeve, Helmholtz) | fit 7 | chances Medium | deadline not stated\ntype: position  community: 8\nPPR 0.0044  betweenness 0.020  degree 3",
+   "size": 11.351450008994407,
+   "title": "PhD Position: Applied Bayesian Deep Learning in Live-Cell Microscopy (BeLIeve, Helmholtz) | fit 7 | chances Medium | deadline not stated\ntype: position  community: 12\nPPR 0.0043  betweenness 0.023  degree 3",
    "url": "https://recruiting.fz-juelich.de/jobposting/30f8f17c6d44f390983ac23eb251ee17e6780b1e?ref=helmholtz",
    "shape": "box",
    "font": {
@@ -1705,11 +1824,11 @@
    "label": "Forschungszentrum Julich",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.230869750876249,
-   "title": "Forschungszentrum Julich\ntype: institution  community: 8\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.22197520349128,
+   "title": "Forschungszentrum Julich\ntype: institution  community: 12\nPPR 0.0012  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1722,11 +1841,11 @@
    "label": "Milestone Systems",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.546315467730548,
-   "title": "Industrial PhD: Next-Generation Video Analytics Using Efficient AI | fit 7 | chances Medium | deadline not stated\ntype: position  community: 8\nPPR 0.0031  betweenness 0.011  degree 2",
+   "size": 10.527567099344244,
+   "title": "Industrial PhD: Next-Generation Video Analytics Using Efficient AI | fit 7 | chances Medium | deadline not stated\ntype: position  community: 0\nPPR 0.0031  betweenness 0.011  degree 2",
    "url": "https://www.linkedin.com/jobs/view/4501324584",
    "shape": "box",
    "font": {
@@ -1739,11 +1858,11 @@
    "label": "Milestone Systems",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.28410868337503,
-   "title": "Milestone Systems\ntype: institution  community: 8\nPPR 0.0013  betweenness 0.000  degree 1",
+   "size": 9.274686937777593,
+   "title": "Milestone Systems\ntype: institution  community: 0\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1756,11 +1875,11 @@
    "label": "Robert Bosch GmbH",
    "color": {
     "background": "#ff7b72",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 9.172465391052263,
-   "title": "PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems | fit 7 | chances Medium | deadline not stated\ntype: position  community: 6\nPPR 0.0012  betweenness 0.021  degree 4",
+   "size": 9.05273553235163,
+   "title": "PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems | fit 7 | chances Medium | deadline not stated\ntype: position  community: 8\nPPR 0.0010  betweenness 0.022  degree 4",
    "url": "https://de.linkedin.com/jobs/view/phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems-at-bosch-4502924631",
    "shape": "box",
    "font": {
@@ -1773,11 +1892,11 @@
    "label": "Robert Bosch GmbH",
    "color": {
     "background": "#484f58",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.339581387032473,
-   "title": "Robert Bosch GmbH\ntype: institution  community: 6\nPPR 0.0002  betweenness 0.000  degree 1",
+   "size": 8.44708432171471,
+   "title": "Robert Bosch GmbH\ntype: institution  community: 8\nPPR 0.0004  betweenness 0.001  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1790,11 +1909,11 @@
    "label": "explainability",
    "color": {
     "background": "#8b949e",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.339581387032473,
-   "title": "topic\ntype: topic  community: 6\nPPR 0.0002  betweenness 0.000  degree 1",
+   "size": 8.305080169096625,
+   "title": "topic\ntype: topic  community: 8\nPPR 0.0002  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1807,11 +1926,11 @@
    "label": "Lund University",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.786129917493508,
-   "title": "Tre doktorander i Matematisk Statistik (three PhD positions, AI4GRIDS Nordic consortium) | fit 7 | chances Medium | deadline not stated\ntype: position  community: 2\nPPR 0.0068  betweenness 0.030  degree 5",
+   "size": 12.697413260628672,
+   "title": "Tre doktorander i Matematisk Statistik (three PhD positions, AI4GRIDS Nordic consortium) | fit 7 | chances Medium | deadline not stated\ntype: position  community: 7\nPPR 0.0066  betweenness 0.037  degree 5",
    "url": "https://se.linkedin.com/jobs/view/tre-doktorander-i-matematisk-statistik-at-lund-university-4503470625",
    "shape": "box",
    "font": {
@@ -1824,11 +1943,11 @@
    "label": "energy",
    "color": {
     "background": "#8b949e",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.362262288957389,
-   "title": "topic\ntype: topic  community: 2\nPPR 0.0028  betweenness 0.002  degree 3",
+   "size": 10.329073201976136,
+   "title": "topic\ntype: topic  community: 7\nPPR 0.0028  betweenness 0.002  degree 3",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1841,11 +1960,11 @@
    "label": "Thales",
    "color": {
     "background": "#ff7b72",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 12.241239867898141,
-   "title": "Doctorant: modeles generatifs multimodaux pour la synthese, l'amelioration et le transfert inter-modal de donnees visuelles en contexte de donnees limitees | fit 7 | chances Medium | deadline not stated\ntype: position  community: 7\nPPR 0.0058  betweenness 0.036  degree 4",
+   "size": 12.146257160281824,
+   "title": "Doctorant: modeles generatifs multimodaux pour la synthese, l'amelioration et le transfert inter-modal de donnees visuelles en contexte de donnees limitees | fit 7 | chances Medium | deadline not stated\ntype: position  community: 2\nPPR 0.0057  betweenness 0.036  degree 4",
    "url": "https://fr.linkedin.com/jobs/view/doctorant-mod%C3%A8les-g%C3%A9n%C3%A9ratifs-multimodaux-pour-la-synth%C3%A8se-l-am%C3%A9lioration-et-le-transfert-inter-modal-de-donn%C3%A9es-visuelles-en-contexte-de-donn%C3%A9es-limit%C3%A9es-h-f-at-thales-4470662086",
    "shape": "box",
    "font": {
@@ -1858,11 +1977,11 @@
    "label": "Thales",
    "color": {
     "background": "#484f58",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 9.228408623456742,
-   "title": "Thales\ntype: institution  community: 7\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.201029505611361,
+   "title": "Thales\ntype: institution  community: 2\nPPR 0.0012  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1875,11 +1994,11 @@
    "label": "generative models",
    "color": {
     "background": "#8b949e",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 9.551391090638338,
-   "title": "topic\ntype: topic  community: 7\nPPR 0.0017  betweenness 0.015  degree 2",
+   "size": 9.52065536112412,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0016  betweenness 0.015  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1895,8 +2014,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 13.26856405092294,
-   "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring | fit 6 | chances Medium | deadline 2026-12-24\ntype: position  community: 0\nPPR 0.0076  betweenness 0.004  degree 4",
+   "size": 13.154681068259634,
+   "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring | fit 6 | chances Medium | deadline 2026-12-24\ntype: position  community: 0\nPPR 0.0074  betweenness 0.004  degree 4",
    "url": "https://www.kth.se/lediga-jobb/992477?l=en",
    "shape": "box",
    "font": {
@@ -1909,11 +2028,11 @@
    "label": "Tampere University / ELL",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.546315467730548,
-   "title": "PhD in Multimodal Learning, Foundation Models and Agentic Systems | fit 6 | chances Medium | deadline 2026-12-31\ntype: position  community: 8\nPPR 0.0031  betweenness 0.011  degree 2",
+   "size": 10.527567099344244,
+   "title": "PhD in Multimodal Learning, Foundation Models and Agentic Systems | fit 6 | chances Medium | deadline 2026-12-31\ntype: position  community: 0\nPPR 0.0031  betweenness 0.011  degree 2",
    "url": "https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found",
    "shape": "box",
    "font": {
@@ -1926,11 +2045,11 @@
    "label": "Tampere University / ELLIS Institute Finland",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.28410868337503,
-   "title": "Tampere University / ELLIS Institute Finland\ntype: institution  community: 8\nPPR 0.0013  betweenness 0.000  degree 1",
+   "size": 9.274686937777593,
+   "title": "Tampere University / ELLIS Institute Finland\ntype: institution  community: 0\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -1943,11 +2062,11 @@
    "label": "Aarhus University (Roski",
    "color": {
     "background": "#ff7b72",
-    "border": "#79c0ff"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 12.149736543950905,
-   "title": "PhD in Advancing Environmental Risk Prediction through Distributional Regression (ML-enhanced, aquatic ecosystems) | fit 6 | chances Medium | deadline 2027-01-03\ntype: position  community: 5\nPPR 0.0057  betweenness 0.010  degree 4",
+   "size": 12.117454521915116,
+   "title": "PhD in Advancing Environmental Risk Prediction through Distributional Regression (ML-enhanced, aquatic ecosystems) | fit 6 | chances Medium | deadline 2027-01-03\ntype: position  community: 7\nPPR 0.0056  betweenness 0.012  degree 4",
    "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/advancing-environmental-risk-prediction-through-distributional-regression",
    "shape": "box",
    "font": {
@@ -1960,11 +2079,11 @@
    "label": "Johannes Kepler Universi",
    "color": {
     "background": "#ff7b72",
-    "border": "#ff7b72"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 10.453875339645002,
-   "title": "Universitaetsassistent*in (PhD position) for AI in Neuroscience (Transformative Healthcare with AI) | fit 6 | chances Medium | deadline 2027-01-05\ntype: position  community: 6\nPPR 0.0029  betweenness 0.031  degree 4",
+   "size": 10.436649485487152,
+   "title": "Universitaetsassistent*in (PhD position) for AI in Neuroscience (Transformative Healthcare with AI) | fit 6 | chances Medium | deadline 2027-01-05\ntype: position  community: 8\nPPR 0.0029  betweenness 0.031  degree 4",
    "url": "https://at.linkedin.com/jobs/view/universit%C3%A4tsassistent-in-mit-diplom-master-ph-d-position-f%C3%BCr-ki-in-den-neurowissenschaften-at-johannes-kepler-universit%C3%A4t-linz-4492792825",
    "shape": "box",
    "font": {
@@ -1977,11 +2096,11 @@
    "label": "University of Exeter",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.650274798012811,
-   "title": "NERC GW4+ DTP PhD studentship (Sept 2027 entry): Machine Learning the Building Blocks of the Weather Forecast | fit 6 | chances Low | deadline 2027-01-07\ntype: position  community: 2\nPPR 0.0048  betweenness 0.013  degree 3",
+   "size": 11.559418647893155,
+   "title": "NERC GW4+ DTP PhD studentship (Sept 2027 entry): Machine Learning the Building Blocks of the Weather Forecast | fit 6 | chances Low | deadline 2027-01-07\ntype: position  community: 7\nPPR 0.0047  betweenness 0.013  degree 3",
    "url": "https://www.exeter.ac.uk/study/funding/award/?id=6071",
    "shape": "box",
    "font": {
@@ -1994,11 +2113,11 @@
    "label": "University of Exeter",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.330882009749143,
-   "title": "University of Exeter\ntype: institution  community: 2\nPPR 0.0014  betweenness 0.000  degree 1",
+   "size": 9.29781667108481,
+   "title": "University of Exeter\ntype: institution  community: 7\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2011,11 +2130,11 @@
    "label": "Chalmers University of T",
    "color": {
     "background": "#ff7b72",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 10.133960824926525,
-   "title": "Doctoral student in Neuro-Symbolic AI for Molecular Discovery (PFAS photocatalysts; WASP) | fit 6 | chances Medium | deadline 2027-01-10\ntype: position  community: 7\nPPR 0.0025  betweenness 0.025  degree 5",
+   "size": 10.105229284796376,
+   "title": "Doctoral student in Neuro-Symbolic AI for Molecular Discovery (PFAS photocatalysts; WASP) | fit 6 | chances Medium | deadline 2027-01-10\ntype: position  community: 2\nPPR 0.0024  betweenness 0.025  degree 5",
    "url": "https://www.chalmers.se/om-chalmers/arbeta-hos-oss/lediga-tjanster/?rmpage=job&rmjob=15194&rmlang=UK",
    "shape": "box",
    "font": {
@@ -2028,11 +2147,11 @@
    "label": "reinforcement learning",
    "color": {
     "background": "#8b949e",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 9.050889579914907,
-   "title": "topic\ntype: topic  community: 7\nPPR 0.0010  betweenness 0.010  degree 2",
+   "size": 9.040187388068123,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0010  betweenness 0.009  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2045,11 +2164,11 @@
    "label": "drug discovery",
    "color": {
     "background": "#8b949e",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.516797955854592,
-   "title": "topic\ntype: topic  community: 7\nPPR 0.0004  betweenness 0.000  degree 1",
+   "size": 8.510332035212105,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0004  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2062,11 +2181,11 @@
    "label": "materials",
    "color": {
     "background": "#8b949e",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.516797955854592,
-   "title": "topic\ntype: topic  community: 7\nPPR 0.0004  betweenness 0.000  degree 1",
+   "size": 8.510332035212105,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0004  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2079,11 +2198,11 @@
    "label": "DTU - Technical Universi",
    "color": {
     "background": "#ff7b72",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 10.837561890452495,
-   "title": "PhD scholarship in Context-Aware AI for Identifying Traveller Behaviour (DTU Management) | fit 6 | chances Medium | deadline 2027-01-15\ntype: position  community: 7\nPPR 0.0035  betweenness 0.048  degree 5",
+   "size": 10.811670860915218,
+   "title": "PhD scholarship in Context-Aware AI for Identifying Traveller Behaviour (DTU Management) | fit 6 | chances Medium | deadline 2027-01-15\ntype: position  community: 2\nPPR 0.0035  betweenness 0.048  degree 5",
    "url": "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8868",
    "shape": "box",
    "font": {
@@ -2096,11 +2215,11 @@
    "label": "DTU - Technical University of Denmark",
    "color": {
     "background": "#484f58",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.687332470144195,
-   "title": "DTU - Technical University of Denmark\ntype: institution  community: 7\nPPR 0.0006  betweenness 0.000  degree 1",
+   "size": 8.681452274433376,
+   "title": "DTU - Technical University of Denmark\ntype: institution  community: 2\nPPR 0.0006  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2113,11 +2232,11 @@
    "label": "mobility",
    "color": {
     "background": "#8b949e",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.687332470144195,
-   "title": "topic\ntype: topic  community: 7\nPPR 0.0006  betweenness 0.000  degree 1",
+   "size": 8.681452274433376,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0006  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2130,11 +2249,11 @@
    "label": "LLMs",
    "color": {
     "background": "#8b949e",
-    "border": "#58a6ff"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.687332470144195,
-   "title": "topic\ntype: topic  community: 7\nPPR 0.0006  betweenness 0.000  degree 1",
+   "size": 8.681452274433376,
+   "title": "topic\ntype: topic  community: 2\nPPR 0.0006  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2147,11 +2266,11 @@
    "label": "KTH Royal Institute of T",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.820874502376462,
-   "title": "Doctoral student in Machine Learning (covariant deep networks under geometric image transformations) | fit 6 | chances Medium | deadline 2027-01-18\ntype: position  community: 8\nPPR 0.0051  betweenness 0.001  degree 3",
+   "size": 11.780748447566271,
+   "title": "Doctoral student in Machine Learning (covariant deep networks under geometric image transformations) | fit 6 | chances Medium | deadline 2027-01-18\ntype: position  community: 7\nPPR 0.0050  betweenness 0.001  degree 3",
    "url": "https://www.kth.se/lediga-jobb/993494?l=en",
    "shape": "box",
    "font": {
@@ -2164,11 +2283,11 @@
    "label": "ETH Zurich",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 12.171767194159607,
-   "title": "Doctoral Student in Machine Learning and Medical Data Science | fit 6 | chances Low | deadline 2027-01-19\ntype: position  community: 3\nPPR 0.0057  betweenness 0.008  degree 4",
+   "size": 12.14033023771168,
+   "title": "Doctoral Student in Machine Learning and Medical Data Science | fit 6 | chances Low | deadline 2027-01-19\ntype: position  community: 12\nPPR 0.0057  betweenness 0.010  degree 4",
    "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6",
    "shape": "box",
    "font": {
@@ -2184,7 +2303,7 @@
     "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.064290076970982,
+   "size": 8.028923548884311,
    "title": "Edinburgh AI4BI CDT (AI for Biomedical Innovation): 2027 entry, at least 12 funded 4-year studentships | fit 6 | chances Low | deadline 2027-01-20\ntype: position  community: 9\nPPR 0.0000  betweenness 0.000  degree 3",
    "url": "https://ai4bi-cdt.ed.ac.uk/join-our-cdt/how-to-apply",
    "shape": "box",
@@ -2201,7 +2320,7 @@
     "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.011085363488233,
+   "size": 8.028923548884311,
    "title": "University of Edinburgh\ntype: institution  community: 9\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
@@ -2218,7 +2337,7 @@
     "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.011085363488233,
+   "size": 8.028923548884311,
    "title": "topic\ntype: topic  community: 9\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
@@ -2235,7 +2354,7 @@
     "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 8.011085363488233,
+   "size": 8.028923548884311,
    "title": "topic\ntype: topic  community: 9\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
@@ -2249,11 +2368,11 @@
    "label": "Norwegian University of ",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 11.191634224583987,
-   "title": "Two PhD Candidates in Machine Learning for Trustworthy Distributed Decision-Making (aiD centre) | fit 6 | chances Medium | deadline 2027-01-24\ntype: position  community: 3\nPPR 0.0041  betweenness 0.015  degree 3",
+   "size": 11.173525015155032,
+   "title": "Two PhD Candidates in Machine Learning for Trustworthy Distributed Decision-Making (aiD centre) | fit 6 | chances Medium | deadline 2027-01-24\ntype: position  community: 12\nPPR 0.0041  betweenness 0.016  degree 3",
    "url": "https://www.linkedin.com/jobs/view/4499715714",
    "shape": "box",
    "font": {
@@ -2266,11 +2385,11 @@
    "label": "Norwegian University of Science and Technology (NTNU)",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.163647191794986,
-   "title": "Norwegian University of Science and Technology (NTNU)\ntype: institution  community: 3\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.157112827457656,
+   "title": "Norwegian University of Science and Technology (NTNU)\ntype: institution  community: 12\nPPR 0.0011  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2283,13 +2402,47 @@
    "label": "Aarhus University",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 11.359368442997537,
-   "title": "PhD in Physical AI and Robot Learning (Adaptive and Agentic AI Lab) | fit 6 | chances Medium | deadline 2027-01-31\ntype: position  community: 1\nPPR 0.0044  betweenness 0.028  degree 5",
+   "size": 11.307786838540888,
+   "title": "PhD in Physical AI and Robot Learning (Adaptive and Agentic AI Lab) | fit 6 | chances Medium | deadline 2027-01-31\ntype: position  community: 3\nPPR 0.0043  betweenness 0.030  degree 5",
    "url": "https://www.jobindex.dk/jobannonce/r14158965/phd-in-physical-ai-robot-learning",
    "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
+   "label": "Delft University of Tech",
+   "color": {
+    "background": "#ff7b72",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.57352920838119,
+   "title": "PhD Position Distributed Sensor Fusion for Resilient Autonomous Systems (robust Bayesian optimisation, explainable statistical ML) | fit 6 | chances Low | deadline 2027-02-01\ntype: position  community: 10\nPPR 0.0005  betweenness 0.120  degree 6",
+   "url": "https://www.academictransfer.com/en/jobs/366641/phd-position-distributed-sensor-fusion-for-resilient-autonomous-systems/",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:optimization",
+   "label": "optimization",
+   "color": {
+    "background": "#8b949e",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.106689606166439,
+   "title": "topic\ntype: topic  community: 10\nPPR 0.0001  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
    "font": {
     "face": "serif",
     "size": 11
@@ -2300,11 +2453,11 @@
    "label": "Politecnico di Torino",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.163114220414105,
-   "title": "PhD in AI-based battery state-of-health / state-of-charge prediction under ultra-fast charging (MSCA TRAIN-FAST, Politecnico di Torino) | fit 6 | chances Low | deadline 2027-02-05\ntype: position  community: 2\nPPR 0.0040  betweenness 0.010  degree 4",
+   "size": 11.12639914163085,
+   "title": "PhD in AI-based battery state-of-health / state-of-charge prediction under ultra-fast charging (MSCA TRAIN-FAST, Politecnico di Torino) | fit 6 | chances Low | deadline 2027-02-05\ntype: position  community: 7\nPPR 0.0040  betweenness 0.010  degree 4",
    "url": "https://euraxess.ec.europa.eu/jobs/488185",
    "shape": "box",
    "font": {
@@ -2317,11 +2470,11 @@
    "label": "digital twin",
    "color": {
     "background": "#8b949e",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.546970177171241,
-   "title": "topic\ntype: topic  community: 2\nPPR 0.0017  betweenness 0.000  degree 2",
+   "size": 9.53000507911621,
+   "title": "topic\ntype: topic  community: 7\nPPR 0.0016  betweenness 0.000  degree 2",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2334,11 +2487,11 @@
    "label": "Chalmers University of T",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#3fb950"
    },
    "borderWidth": 3,
-   "size": 10.565206954912622,
-   "title": "Doctoral student in Geometric Deep Learning (The New Frontier of Geometric Deep Learning, WASP NEST) | fit 6 | chances Low | deadline 2027-02-22\ntype: position  community: 3\nPPR 0.0031  betweenness 0.014  degree 3",
+   "size": 10.551890517362576,
+   "title": "Doctoral student in Geometric Deep Learning (The New Frontier of Geometric Deep Learning, WASP NEST) | fit 6 | chances Low | deadline 2027-02-22\ntype: position  community: 2\nPPR 0.0031  betweenness 0.014  degree 3",
    "url": "https://se.linkedin.com/jobs/view/doctoral-student-in-geometric-deep-learning-at-chalmers-university-of-technology-4502467130",
    "shape": "box",
    "font": {
@@ -2351,11 +2504,11 @@
    "label": "DFKI",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 10.31005914806636,
-   "title": "3 PhD candidates: AI for next-generation food technology (explainable GNNs on a microbiome-gut-brain knowledge graph, agentic recommenders) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 3\nPPR 0.0027  betweenness 0.011  degree 2",
+   "size": 10.299534185465165,
+   "title": "3 PhD candidates: AI for next-generation food technology (explainable GNNs on a microbiome-gut-brain knowledge graph, agentic recommenders) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 12\nPPR 0.0027  betweenness 0.011  degree 2",
    "url": "https://de.linkedin.com/jobs/view/doktorand-innen-phd-candidates-m-w-d-x-at-deutsches-forschungszentrum-f%C3%BCr-k%C3%BCnstliche-intelligenz-dfki-4495305697",
    "shape": "box",
    "font": {
@@ -2368,11 +2521,11 @@
    "label": "DFKI",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.164931202133246,
-   "title": "DFKI\ntype: institution  community: 3\nPPR 0.0012  betweenness 0.000  degree 1",
+   "size": 9.159711639711023,
+   "title": "DFKI\ntype: institution  community: 12\nPPR 0.0012  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2385,11 +2538,11 @@
    "label": "Robert Bosch GmbH (Bosch",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.546315467730548,
-   "title": "PhD: Neural 3D Scene Representations for the Automotive Cabin (Bosch Research) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 8\nPPR 0.0031  betweenness 0.011  degree 2",
+   "size": 10.527567099344244,
+   "title": "PhD: Neural 3D Scene Representations for the Automotive Cabin (Bosch Research) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 0\nPPR 0.0031  betweenness 0.011  degree 2",
    "url": "https://www.linkedin.com/jobs/view/4499016685",
    "shape": "box",
    "font": {
@@ -2402,11 +2555,11 @@
    "label": "Robert Bosch GmbH (Bosch Research)",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.28410868337503,
-   "title": "Robert Bosch GmbH (Bosch Research)\ntype: institution  community: 8\nPPR 0.0013  betweenness 0.000  degree 1",
+   "size": 9.274686937777593,
+   "title": "Robert Bosch GmbH (Bosch Research)\ntype: institution  community: 0\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2419,11 +2572,11 @@
    "label": "University Hospital Bonn",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 9.503390047470917,
-   "title": "PhD in AI in Medicine: Foundation Models and Vision-Language Models (CIR/01/2027) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 1\nPPR 0.0016  betweenness 0.018  degree 5",
+   "size": 9.463150845251175,
+   "title": "PhD in AI in Medicine: Foundation Models and Vision-Language Models (CIR/01/2027) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 3\nPPR 0.0015  betweenness 0.021  degree 5",
    "url": "https://albarqouni.github.io/positions/phd-cir012027/",
    "shape": "box",
    "font": {
@@ -2436,11 +2589,11 @@
    "label": "vision-language",
    "color": {
     "background": "#8b949e",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 8.314815876542216,
-   "title": "topic\ntype: topic  community: 1\nPPR 0.0002  betweenness 0.000  degree 1",
+   "size": 8.30641931003741,
+   "title": "topic\ntype: topic  community: 3\nPPR 0.0002  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2453,11 +2606,11 @@
    "label": "Siemens Digital Industri",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.971661068023815,
-   "title": "PhD Position: AI-driven computational models for battery degradation (MSCA TRAIN-FAST, Siemens Digital Industries Software, degree at Politecnico di Torino) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 2\nPPR 0.0037  betweenness 0.017  degree 4",
+   "size": 10.940340158430706,
+   "title": "PhD Position: AI-driven computational models for battery degradation (MSCA TRAIN-FAST, Siemens Digital Industries Software, degree at Politecnico di Torino) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 7\nPPR 0.0037  betweenness 0.017  degree 4",
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525391",
    "shape": "box",
    "font": {
@@ -2470,11 +2623,11 @@
    "label": "Siemens Digital Industries Software",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 8.860661853539701,
-   "title": "Siemens Digital Industries Software\ntype: institution  community: 2\nPPR 0.0008  betweenness 0.000  degree 1",
+   "size": 8.851709792365156,
+   "title": "Siemens Digital Industries Software\ntype: institution  community: 7\nPPR 0.0008  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2487,11 +2640,11 @@
    "label": "Karlsruhe Institute of T",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 10.515731460372749,
-   "title": "PhD Position (f/m/d) in Data-Efficient AI for Manufacturing: Sensor Fusion and Optimization | fit 6 | chances Medium | deadline not stated\ntype: position  community: 1\nPPR 0.0030  betweenness 0.042  degree 5",
+   "size": 10.226708341169136,
+   "title": "PhD Position (f/m/d) in Data-Efficient AI for Manufacturing: Sensor Fusion and Optimization | fit 6 | chances Medium | deadline not stated\ntype: position  community: 10\nPPR 0.0026  betweenness 0.183  degree 5",
    "url": "https://de.linkedin.com/jobs/view/phd-position-f-m-d-in-data-efficient-ai-for-manufacturing-sensor-fusion-and-optimization-at-karlsruhe-institute-of-technology-kit-4504032499",
    "shape": "box",
    "font": {
@@ -2504,28 +2657,11 @@
    "label": "Karlsruhe Institute of Technology (KIT)",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#f778ba"
    },
    "borderWidth": 3,
-   "size": 8.609506320897642,
-   "title": "Karlsruhe Institute of Technology (KIT)\ntype: institution  community: 1\nPPR 0.0005  betweenness 0.000  degree 1",
-   "url": "",
-   "shape": "dot",
-   "font": {
-    "face": "serif",
-    "size": 11
-   }
-  },
-  {
-   "id": "T:sensor fusion",
-   "label": "sensor fusion",
-   "color": {
-    "background": "#8b949e",
-    "border": "#d29922"
-   },
-   "borderWidth": 3,
-   "size": 8.609506320897642,
-   "title": "topic\ntype: topic  community: 1\nPPR 0.0005  betweenness 0.000  degree 1",
+   "size": 8.539624046631904,
+   "title": "Karlsruhe Institute of Technology (KIT)\ntype: institution  community: 10\nPPR 0.0004  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2538,11 +2674,62 @@
    "label": "manufacturing",
    "color": {
     "background": "#8b949e",
+    "border": "#f778ba"
+   },
+   "borderWidth": 3,
+   "size": 8.539624046631904,
+   "title": "topic\ntype: topic  community: 10\nPPR 0.0004  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "O:bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027",
+   "label": "Robert Bosch GmbH",
+   "color": {
+    "background": "#ff7b72",
     "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.609506320897642,
-   "title": "topic\ntype: topic  community: 1\nPPR 0.0005  betweenness 0.000  degree 1",
+   "size": 8.710575785467563,
+   "title": "PhD: Holistic Explainable AI for Multimodal Medical Diagnostic Systems (Bosch Vivalytic) | fit 6 | chances Medium | deadline not stated\ntype: position  community: 8\nPPR 0.0006  betweenness 0.023  degree 4",
+   "url": "https://de.linkedin.com/jobs/view/phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems-at-bosch-4502924631",
+   "shape": "box",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:explainable AI",
+   "label": "explainable AI",
+   "color": {
+    "background": "#8b949e",
+    "border": "#d29922"
+   },
+   "borderWidth": 3,
+   "size": 8.206079518862198,
+   "title": "topic\ntype: topic  community: 8\nPPR 0.0001  betweenness 0.000  degree 1",
+   "url": "",
+   "shape": "dot",
+   "font": {
+    "face": "serif",
+    "size": 11
+   }
+  },
+  {
+   "id": "T:medical diagnostics",
+   "label": "medical diagnostics",
+   "color": {
+    "background": "#8b949e",
+    "border": "#d29922"
+   },
+   "borderWidth": 3,
+   "size": 8.206079518862198,
+   "title": "topic\ntype: topic  community: 8\nPPR 0.0001  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2558,8 +2745,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.544464604442918,
-   "title": "Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning | fit 5 | chances Medium | deadline 2026-12-24\ntype: position  community: 0\nPPR 0.0031  betweenness 0.001  degree 2",
+   "size": 10.466170874199985,
+   "title": "Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning | fit 5 | chances Medium | deadline 2026-12-24\ntype: position  community: 7\nPPR 0.0030  betweenness 0.001  degree 2",
    "url": "https://www.kth.se/lediga-jobb/991843?l=en",
    "shape": "box",
    "font": {
@@ -2572,11 +2759,11 @@
    "label": "Eindhoven University of ",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.119885857501707,
-   "title": "PhD in Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease (OHS-IMPACT) | fit 5 | chances Medium | deadline 2027-01-03\ntype: position  community: 2\nPPR 0.0025  betweenness 0.011  degree 2",
+   "size": 10.10210875479105,
+   "title": "PhD in Next-Generation Mechanistic/AI (hybrid) Modeling for Coronary Artery Disease (OHS-IMPACT) | fit 5 | chances Medium | deadline 2027-01-03\ntype: position  community: 7\nPPR 0.0024  betweenness 0.011  degree 2",
    "url": "https://www.academictransfer.com/en/jobs/366281/phd-in-next-generation-mechanisticai-hybrid-modeling-for-coronary-artery-disease/",
    "shape": "box",
    "font": {
@@ -2589,11 +2776,11 @@
    "label": "Eindhoven University of Technology",
    "color": {
     "background": "#484f58",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.069022624758931,
-   "title": "Eindhoven University of Technology\ntype: institution  community: 2\nPPR 0.0010  betweenness 0.000  degree 1",
+   "size": 9.060153519364137,
+   "title": "Eindhoven University of Technology\ntype: institution  community: 7\nPPR 0.0010  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2606,11 +2793,11 @@
    "label": "Inria Centre at Universi",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.744774352152552,
-   "title": "PhD: Foundational models for understanding plant-insect interactions using video-monitoring tools (IPIDEO) | fit 5 | chances Medium | deadline 2027-01-04\ntype: position  community: 8\nPPR 0.0050  betweenness 0.005  degree 3",
+   "size": 11.717184937894194,
+   "title": "PhD: Foundational models for understanding plant-insect interactions using video-monitoring tools (IPIDEO) | fit 5 | chances Medium | deadline 2027-01-04\ntype: position  community: 0\nPPR 0.0049  betweenness 0.005  degree 3",
    "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
    "shape": "box",
    "font": {
@@ -2623,11 +2810,11 @@
    "label": "University Medical Cente",
    "color": {
     "background": "#ff7b72",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.546315467730548,
-   "title": "PhD position: Safe deployment of semi-autonomous AI in radiology (prostate MRI) | fit 5 | chances Medium | deadline 2027-01-06\ntype: position  community: 8\nPPR 0.0031  betweenness 0.011  degree 2",
+   "size": 10.527567099344244,
+   "title": "PhD position: Safe deployment of semi-autonomous AI in radiology (prostate MRI) | fit 5 | chances Medium | deadline 2027-01-06\ntype: position  community: 0\nPPR 0.0031  betweenness 0.011  degree 2",
    "url": "https://www.academictransfer.com/nl/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology",
    "shape": "box",
    "font": {
@@ -2640,11 +2827,11 @@
    "label": "University Medical Center Groningen",
    "color": {
     "background": "#484f58",
-    "border": "#d29922"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 9.28410868337503,
-   "title": "University Medical Center Groningen\ntype: institution  community: 8\nPPR 0.0013  betweenness 0.000  degree 1",
+   "size": 9.274686937777593,
+   "title": "University Medical Center Groningen\ntype: institution  community: 0\nPPR 0.0013  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2660,8 +2847,8 @@
     "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 10.181410204035728,
-   "title": "Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW) | fit 5 | chances Medium | deadline 2027-01-15\ntype: position  community: 0\nPPR 0.0025  betweenness 0.001  degree 2",
+   "size": 10.156051344202682,
+   "title": "Doctoral student in scalable machine learning ('Turning the Air into an AI Computer', KAW) | fit 5 | chances Medium | deadline 2027-01-15\ntype: position  community: 7\nPPR 0.0025  betweenness 0.001  degree 2",
    "url": "https://www.kth.se/lediga-jobb/992485?l=en",
    "shape": "box",
    "font": {
@@ -2674,11 +2861,11 @@
    "label": "KU Leuven",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.04131165985452,
-   "title": "FAIM MSCA Doctoral Network: three PhD positions in fair AI (process mining, causal ML, prescriptive analytics) | fit 5 | chances Medium | deadline 2027-03-05\ntype: position  community: 10\nPPR 0.0000  betweenness 0.001  degree 4",
+   "size": 8.052566727010005,
+   "title": "FAIM MSCA Doctoral Network: three PhD positions in fair AI (process mining, causal ML, prescriptive analytics) | fit 5 | chances Medium | deadline 2027-03-05\ntype: position  community: 1\nPPR 0.0000  betweenness 0.031  degree 4",
    "url": "https://www.kuleuven.be/personeel/jobsite/jobs/60799599",
    "shape": "box",
    "font": {
@@ -2691,11 +2878,11 @@
    "label": "KU Leuven",
    "color": {
     "background": "#484f58",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.012869806817164,
-   "title": "KU Leuven\ntype: institution  community: 10\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.01743047593472,
+   "title": "KU Leuven\ntype: institution  community: 1\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2708,11 +2895,11 @@
    "label": "fair ml",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.012869806817164,
-   "title": "topic\ntype: topic  community: 10\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.01743047593472,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2725,11 +2912,11 @@
    "label": "process mining",
    "color": {
     "background": "#8b949e",
-    "border": "#f778ba"
+    "border": "#d29922"
    },
    "borderWidth": 3,
-   "size": 8.012869806817164,
-   "title": "topic\ntype: topic  community: 10\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.01743047593472,
+   "title": "topic\ntype: topic  community: 1\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2742,11 +2929,11 @@
    "label": "University College Dubli",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#a371f7"
    },
    "borderWidth": 3,
-   "size": 11.950227369553298,
-   "title": "PhD Scholarship: Modelling of peatland surface displacements from InSAR observations | fit 5 | chances Medium | deadline not stated\ntype: position  community: 2\nPPR 0.0053  betweenness 0.005  degree 3",
+   "size": 11.803130509716922,
+   "title": "PhD Scholarship: Modelling of peatland surface displacements from InSAR observations | fit 5 | chances Medium | deadline not stated\ntype: position  community: 11\nPPR 0.0051  betweenness 0.005  degree 3",
    "url": "https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations/",
    "shape": "box",
    "font": {
@@ -2759,11 +2946,11 @@
    "label": "ETH Zurich",
    "color": {
     "background": "#ff7b72",
-    "border": "#f778ba"
+    "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 12.328144598838255,
-   "title": "Doctoral Position in Statistical Network Modeling | fit 5 | chances Low | deadline not stated\ntype: position  community: 3\nPPR 0.0060  betweenness 0.007  degree 4",
+   "size": 12.302684901801927,
+   "title": "Doctoral Position in Statistical Network Modeling | fit 5 | chances Low | deadline not stated\ntype: position  community: 12\nPPR 0.0059  betweenness 0.008  degree 4",
    "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza",
    "shape": "box",
    "font": {
@@ -2776,11 +2963,11 @@
    "label": "Porsche AG",
    "color": {
     "background": "#ff7b72",
-    "border": "#a371f7"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 8.064290076970982,
-   "title": "Doktorand (m/w/d) Kuenstliche Intelligenz und Large Physics Modelle im Insassenschutz (2 years, fixed term) | fit 5 | chances Low | deadline not stated\ntype: position  community: 11\nPPR 0.0000  betweenness 0.000  degree 3",
+   "size": 8.028923548884311,
+   "title": "Doktorand (m/w/d) Kuenstliche Intelligenz und Large Physics Modelle im Insassenschutz (2 years, fixed term) | fit 5 | chances Low | deadline not stated\ntype: position  community: 13\nPPR 0.0000  betweenness 0.000  degree 3",
    "url": "https://de.linkedin.com/jobs/view/doktorand-m-w-d-k%C3%BCnstliche-intelligenz-und-large-physics-modelle-im-insassenschutz-bef%C3%BCr-2-jahre-at-porsche-ag-4502547542",
    "shape": "box",
    "font": {
@@ -2793,11 +2980,11 @@
    "label": "Porsche AG",
    "color": {
     "background": "#484f58",
-    "border": "#a371f7"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 8.011085363488233,
-   "title": "Porsche AG\ntype: institution  community: 11\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.028923548884311,
+   "title": "Porsche AG\ntype: institution  community: 13\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2810,11 +2997,11 @@
    "label": "physics ml",
    "color": {
     "background": "#8b949e",
-    "border": "#a371f7"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 8.011085363488233,
-   "title": "topic\ntype: topic  community: 11\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.028923548884311,
+   "title": "topic\ntype: topic  community: 13\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2827,11 +3014,11 @@
    "label": "surrogate models",
    "color": {
     "background": "#8b949e",
-    "border": "#a371f7"
+    "border": "#ff7b72"
    },
    "borderWidth": 3,
-   "size": 8.011085363488233,
-   "title": "topic\ntype: topic  community: 11\nPPR 0.0000  betweenness 0.000  degree 1",
+   "size": 8.028923548884311,
+   "title": "topic\ntype: topic  community: 13\nPPR 0.0000  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2844,11 +3031,11 @@
    "label": "KTH Royal Institute of T",
    "color": {
     "background": "#ff7b72",
-    "border": "#3fb950"
+    "border": "#58a6ff"
    },
    "borderWidth": 3,
-   "size": 11.535257583811656,
-   "title": "Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES) | fit 4 | chances Medium | deadline 2026-12-24\ntype: position  community: 2\nPPR 0.0046  betweenness 0.005  degree 3",
+   "size": 11.453239653238507,
+   "title": "Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES) | fit 4 | chances Medium | deadline 2026-12-24\ntype: position  community: 7\nPPR 0.0045  betweenness 0.005  degree 3",
    "url": "https://www.kth.se/lediga-jobb/991900?l=en",
    "shape": "box",
    "font": {
@@ -2864,8 +3051,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.894135584677594,
-   "title": "PhD Student in AI: Causal Modelling and Multi-Agent Systems (SNSF Formal Epistemology of Human-AI Interactions) | fit 4 | chances Low | deadline not stated\ntype: position  community: 5\nPPR 0.0021  betweenness 0.011  degree 2",
+   "size": 9.88060505337519,
+   "title": "PhD Student in AI: Causal Modelling and Multi-Agent Systems (SNSF Formal Epistemology of Human-AI Interactions) | fit 4 | chances Low | deadline not stated\ntype: position  community: 12\nPPR 0.0021  betweenness 0.011  degree 2",
    "url": "https://ch.linkedin.com/jobs/view/phd-student-in-artificial-intelligence-causal-modelling-and-multi-agent-systems-at-university-of-applied-sciences-and-arts-of-southern-switzerland-4496314763",
    "shape": "box",
    "font": {
@@ -2881,8 +3068,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 8.95518045044601,
-   "title": "SUPSI\ntype: institution  community: 5\nPPR 0.0009  betweenness 0.000  degree 1",
+   "size": 8.948423029641042,
+   "title": "SUPSI\ntype: institution  community: 12\nPPR 0.0009  betweenness 0.000  degree 1",
    "url": "",
    "shape": "dot",
    "font": {
@@ -2898,8 +3085,8 @@
     "border": "#79c0ff"
    },
    "borderWidth": 3,
-   "size": 9.776921999919526,
-   "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) | fit 3 | chances Medium | deadline 2026-12-31\ntype: position  community: 5\nPPR 0.0020  betweenness 0.005  degree 2",
+   "size": 9.764180270416501,
+   "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) | fit 3 | chances Medium | deadline 2026-12-31\ntype: position  community: 5\nPPR 0.0019  betweenness 0.005  degree 2",
    "url": "https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory",
    "shape": "box",
    "font": {
@@ -3212,6 +3399,11 @@
   {
    "from": "T:remote sensing",
    "to": "O:jena-brenning-geoai-doctoral-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:remote sensing",
+   "to": "O:jena-giscience-geoai-doctoral-2027",
    "weight": 1
   },
   {
@@ -3935,6 +4127,11 @@
    "weight": 2
   },
   {
+   "from": "L:brenning-alexander-jena",
+   "to": "O:jena-giscience-geoai-doctoral-2027",
+   "weight": 2
+  },
+  {
    "from": "T:spatial ml",
    "to": "O:jena-brenning-geoai-doctoral-2027",
    "weight": 1
@@ -3942,6 +4139,11 @@
   {
    "from": "I:Friedrich Schiller University Jena",
    "to": "O:jena-brenning-geoai-doctoral-2027",
+   "weight": 1
+  },
+  {
+   "from": "I:Friedrich Schiller University Jena",
+   "to": "O:jena-giscience-geoai-doctoral-2027",
    "weight": 1
   },
   {
@@ -4065,8 +4267,18 @@
    "weight": 1
   },
   {
+   "from": "T:multimodal",
+   "to": "O:bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027",
+   "weight": 1
+  },
+  {
    "from": "T:uncertainty",
    "to": "O:jena-brenning-geoai-doctoral-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:uncertainty",
+   "to": "O:jena-giscience-geoai-doctoral-2027",
    "weight": 1
   },
   {
@@ -4087,6 +4299,46 @@
   {
    "from": "I:Uppsala University",
    "to": "O:uu-phd-multimodal-learning-uq-zebrafish-vats-2027",
+   "weight": 1
+  },
+  {
+   "from": "L:rajan-raj-thilak-delft",
+   "to": "T:bayesian",
+   "weight": 1
+  },
+  {
+   "from": "L:rajan-raj-thilak-delft",
+   "to": "T:sensor fusion",
+   "weight": 1
+  },
+  {
+   "from": "L:rajan-raj-thilak-delft",
+   "to": "I:Delft University of Technology",
+   "weight": 1
+  },
+  {
+   "from": "L:rajan-raj-thilak-delft",
+   "to": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
+   "weight": 2
+  },
+  {
+   "from": "T:bayesian",
+   "to": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:sensor fusion",
+   "to": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
+   "weight": 1
+  },
+  {
+   "from": "T:sensor fusion",
+   "to": "O:kit-phd-data-efficient-ai-manufacturing-sensor-fusion",
+   "weight": 1
+  },
+  {
+   "from": "I:Delft University of Technology",
+   "to": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
    "weight": 1
   },
   {
@@ -4125,6 +4377,16 @@
    "weight": 1
   },
   {
+   "from": "O:jena-giscience-geoai-doctoral-2027",
+   "to": "T:geospatial",
+   "weight": 1
+  },
+  {
+   "from": "O:jena-giscience-geoai-doctoral-2027",
+   "to": "T:spatial ML",
+   "weight": 1
+  },
+  {
    "from": "O:ku-pioneer-phd-causality-ml-treatment-decisions",
    "to": "T:representation learning",
    "weight": 1
@@ -4132,6 +4394,11 @@
   {
    "from": "O:ku-pioneer-phd-causality-ml-treatment-decisions",
    "to": "T:statistics",
+   "weight": 1
+  },
+  {
+   "from": "T:statistics",
+   "to": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
    "weight": 1
   },
   {
@@ -4167,6 +4434,11 @@
   {
    "from": "O:bosch-phd-explainable-multimodal-medical-diagnostics-2026-12",
    "to": "T:explainability",
+   "weight": 1
+  },
+  {
+   "from": "I:Robert Bosch GmbH",
+   "to": "O:bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027",
    "weight": 1
   },
   {
@@ -4265,6 +4537,11 @@
    "weight": 1
   },
   {
+   "from": "O:delft-phd-distributed-sensor-fusion-bayesian-2027",
+   "to": "T:optimization",
+   "weight": 1
+  },
+  {
    "from": "O:polito-trainfast-phd-battery-soh-soc-ai-2027",
    "to": "T:digital twin",
    "weight": 1
@@ -4301,12 +4578,17 @@
   },
   {
    "from": "O:kit-phd-data-efficient-ai-manufacturing-sensor-fusion",
-   "to": "T:sensor fusion",
+   "to": "T:manufacturing",
    "weight": 1
   },
   {
-   "from": "O:kit-phd-data-efficient-ai-manufacturing-sensor-fusion",
-   "to": "T:manufacturing",
+   "from": "O:bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027",
+   "to": "T:explainable AI",
+   "weight": 1
+  },
+  {
+   "from": "O:bosch-phd-holistic-xai-multimodal-medical-diagnostics-2027",
+   "to": "T:medical diagnostics",
    "weight": 1
   },
   {
