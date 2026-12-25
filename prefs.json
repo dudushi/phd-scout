@@ -23,30 +23,6 @@
   "industrial": false,
   "pref": true
  },
- "kth-licentiate-ai-multisensor-railway": {
-  "hub": "Stockholm",
-  "km": 0,
-  "where": "in",
-  "tier": 2,
-  "industrial": false,
-  "pref": true
- },
- "kth-licentiate-ai-spatial-planning": {
-  "hub": "Stockholm",
-  "km": 0,
-  "where": "in",
-  "tier": 2,
-  "industrial": false,
-  "pref": true
- },
- "kth-licentiate-compound-climate-risks": {
-  "hub": "Stockholm",
-  "km": 0,
-  "where": "in",
-  "tier": 2,
-  "industrial": false,
-  "pref": true
- },
  "ellis-tampere-multimodal-phd": {
   "hub": "Helsinki",
   "km": 161,
@@ -431,6 +407,14 @@
   "industrial": true,
   "pref": true
  },
+ "scads-leipzig-structure-aware-ml-medical-imaging-2027": {
+  "hub": "Berlin",
+  "km": 149,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
@@ -480,6 +464,30 @@
   "pref": true
  },
  "kth-phd-probabilistic-ml-fluid-mechanics": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-licentiate-ai-multisensor-railway": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-licentiate-ai-spatial-planning": {
+  "hub": "Stockholm",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kth-licentiate-compound-climate-risks": {
   "hub": "Stockholm",
   "km": 0,
   "where": "in",
@@ -750,5 +758,13 @@
   "tier": 1,
   "industrial": false,
   "pref": true
+ },
+ "xu-xiaowei-leipzig": {
+  "hub": "Berlin",
+  "km": 149,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
  }
 }

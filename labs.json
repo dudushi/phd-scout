@@ -418,7 +418,7 @@
   "openings_page": "https://mcml.ai/opportunities/",
   "hook": "",
   "first_seen": "2026-12-08",
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-25",
   "status": "past call expired; watching for the next",
   "past_calls": [
    {
@@ -565,7 +565,7 @@
   ],
   "page_url": "https://mhinne.github.io/",
   "openings_page": "https://www.ru.nl/en/working-at/job-opportunities/",
-  "last_checked": "2026-12-15",
+  "last_checked": "2026-12-25",
   "status": "recruiting: MetaBayes PhD closes 2027-01-07",
   "topics": [
    "bayesian ml"
@@ -885,6 +885,34 @@
   ],
   "hook": "Missing-modality robust fusion for EO time series: Bayesian inference when SAR or optical acquisitions drop out.",
   "lifecycle": "active",
-  "first_seen": "2026-12-24"
+  "first_seen": "2026-12-24",
+  "next_check": "2027-01-07"
+ },
+ {
+  "id": "xu-xiaowei-leipzig",
+  "pi": "Xiaowei Xu",
+  "lab": "Structure-Aware Machine Learning Research Group, ScaDS.AI",
+  "institution": "Leipzig University (ScaDS.AI)",
+  "country": "Germany",
+  "city": "Leipzig",
+  "track": "A",
+  "fit": 7,
+  "why": "Junior group leader at ScaDS.AI Leipzig working on structure-aware ML (spatial, temporal, distributional structure as inductive bias), segmentation, multimodal learning and learning under distribution shift. Overlaps with Kevin's dense-prediction and multimodal fusion work; medical imaging is the new domain.",
+  "recent_papers": [
+   "Decoupled Single-Mask Annotation Noise Detection via Cross-Sectional Patch Self-Consistency (MICCAI 2026)",
+   "MiNQVIS: Mitigating Noisy Queries for Robust Online Video Instance Segmentation (ECCV 2026)",
+   "Domain Knowledge based Comprehensive Segmentation of Type-A Aortic Dissection with Clinically-oriented Evaluation (Medical Image Analysis 2025)"
+  ],
+  "page_url": "https://xiaoweixu.github.io/",
+  "openings_page": "https://ellis.eu/research/jobs/2026-12-31-2-phd-researchers-in-machine-learning-medical-image-analysis",
+  "last_checked": "2026-12-25",
+  "status": "recruiting: 2 PhD posts, apply by 2026-12-31 (rolling)",
+  "topics": [
+   "computer vision",
+   "segmentation",
+   "multimodal learning"
+  ],
+  "hook": "Spatial ranking losses from L2R4D as a structure-aware objective for noisy-label medical segmentation.",
+  "first_seen": "2026-12-25"
  }
 ]
