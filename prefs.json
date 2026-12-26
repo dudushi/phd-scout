@@ -415,6 +415,22 @@
   "industrial": false,
   "pref": false
  },
+ "bocconi-phd-statistics-machine-learning-2027": {
+  "hub": "Milan",
+  "km": 0,
+  "where": "in",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "idemia-telecom-paris-cifre-3d-aware-multi-object-tracking": {
+  "hub": "Paris",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": true,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,

@@ -430,7 +430,7 @@
    }
   ],
   "lifecycle": "watch",
-  "next_check": "2026-12-22"
+  "next_check": "2027-01-01"
  },
  {
   "id": "iosifidis-alexandros-tampere",
@@ -447,7 +447,7 @@
   ],
   "page_url": "https://www.tuni.fi/en/research/computational-intelligence-group-coin",
   "openings_page": "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-26",
   "status": "recruiting (deadline 2026-12-15)",
   "topics": [
    "graph ml",
@@ -483,7 +483,7 @@
   ],
   "page_url": "https://ista.ac.at/en/lampert-group",
   "openings_page": "https://phd.pages.ista.ac.at/apply/",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-26",
   "status": "ISTA PhD call open to 2027-01-08",
   "topics": [
    "computer vision",
@@ -510,7 +510,7 @@
   ],
   "page_url": "https://research-explorer.ista.ac.at/",
   "openings_page": "https://phd.pages.ista.ac.at/apply/",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-26",
   "status": "ISTA PhD call open to 2027-01-08",
   "topics": [
    "bayesian ml",
@@ -537,7 +537,7 @@
   ],
   "page_url": "https://ista.ac.at/en/mondelli-group",
   "openings_page": "https://phd.pages.ista.ac.at/apply/",
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-26",
   "status": "ISTA PhD call open to 2027-01-08",
   "topics": [
    "bayesian ml"
@@ -573,7 +573,7 @@
   "hook": "Probabilistic Learning-to-Rank over model spaces: ranking candidate Bayesian models with SMC-based differentiable relaxations.",
   "lifecycle": "active",
   "first_seen": "2026-12-15",
-  "next_check": "2026-12-22"
+  "next_check": "2027-01-01"
  },
  {
   "id": "bacallado-sergio-cambridge",
@@ -616,7 +616,7 @@
   ],
   "page_url": "https://jhonygiraldo.github.io/",
   "openings_page": "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf",
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-26",
   "status": "recruiting: SIGMA PhD, apply by 2026-12-31 (rolling)",
   "topics": [
    "graph ml"
@@ -692,7 +692,7 @@
   ],
   "page_url": "https://www.geographie.uni-jena.de/en/geoinformatics",
   "openings_page": "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0",
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-26",
   "status": "recruiting: doctoral researcher GeoAI, apply by 2027-01-18",
   "topics": [
    "remote sensing",
@@ -913,6 +913,8 @@
    "multimodal learning"
   ],
   "hook": "Spatial ranking losses from L2R4D as a structure-aware objective for noisy-label medical segmentation.",
-  "first_seen": "2026-12-25"
+  "first_seen": "2026-12-25",
+  "lifecycle": "active",
+  "next_check": "2027-01-08"
  }
 ]

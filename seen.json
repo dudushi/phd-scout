@@ -989,5 +989,46 @@
    "multimodal learning"
   ],
   "industrial": false
+ },
+ {
+  "id": "bocconi-phd-statistics-machine-learning-2027",
+  "title": "PhD in Statistics and Machine Learning (Bocconi, annual call; 6 fellowships, 27,000 EUR gross per year)",
+  "lab": "Department of Computing Sciences / Statistics and Machine Learning PhD programme",
+  "url": "https://www.unibocconi.it/en/programs/phd/phd-statistics-and-machine-learning",
+  "first_seen": "2026-12-26",
+  "deadline": "2027-02-08",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "Italy",
+  "source": "other (official Bocconi programme page opened; kind: program call; jobs.ac.uk / academicpositions copies seen via search)",
+  "institution": "Bocconi University",
+  "city": "Milan",
+  "topics": [
+   "statistics for ML",
+   "Bayesian ML",
+   "machine learning",
+   "time series"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "idemia-telecom-paris-cifre-3d-aware-multi-object-tracking",
+  "title": "PhD (CIFRE): 3D-Aware Multi-Object Tracking under occlusion (IDEMIA Public Security x Telecom Paris)",
+  "lab": "IDEMIA Public Security / Telecom Paris (CIFRE)",
+  "url": "https://careers.idemia.com/job/Courbevoie-PhD-3D-Aware-Multi-Object-Tracking-92400/1432662033/",
+  "first_seen": "2026-12-26",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "France",
+  "source": "LinkedIn job (IDEMIA careers page opened; LinkedIn card 5 days old, 171 applicants)",
+  "institution": "IDEMIA Public Security / Telecom Paris",
+  "city": "Paris",
+  "topics": [
+   "computer vision",
+   "video / spatio-temporal",
+   "transformers"
+  ],
+  "industrial": true
  }
 ]

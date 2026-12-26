@@ -1,4 +1,4 @@
-# Archive (updated 2026-12-25)
+# Archive (updated 2026-12-26)
 
 Positions whose deadline passed or that went stale. They are never re-reported as new. Calls with fit >= 7 keep their lab on the watch list in LABS.md.
 
