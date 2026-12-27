@@ -1030,5 +1030,67 @@
    "transformers"
   ],
   "industrial": true
+ },
+ {
+  "id": "uit-narvik-phd-multimodal-ai-intelligent-infrastructure",
+  "title": "PhD Fellow in Multimodal AI for Intelligent Infrastructure (UiT Narvik, 3 years)",
+  "lab": "Department of Computer Science and Computational Engineering (IDBI)",
+  "url": "https://no.linkedin.com/jobs/view/phd-fellow-in-multimodal-ai-for-intelligent-infrastructure-at-uit-the-arctic-university-of-norway-4504260988",
+  "first_seen": "2026-12-27",
+  "deadline": null,
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Norway",
+  "source": "LinkedIn job (detail page opened; deadline is on Jobbnorge, official page not found)",
+  "institution": "UiT The Arctic University of Norway",
+  "city": "Narvik",
+  "topics": [
+   "multimodal fusion",
+   "machine learning",
+   "time series",
+   "computer vision"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "dtu-wind-artefact-phd-ml-grid-flexibility-2027",
+  "title": "3 PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven Systems (ERC ARTEFACT, DTU Wind)",
+  "lab": "Prof. Tomislav Dragicevic, Power to X and Storage section",
+  "url": "https://dk.linkedin.com/jobs/view/phd-scholarships-in-machine-learning-for-grid-flexibility-of-motor-driven-systems-dtu-wind-at-dtu-technical-university-of-denmark-4505913820",
+  "first_seen": "2026-12-27",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Denmark",
+  "source": "LinkedIn job (detail page opened; official DTU page / deadline not found)",
+  "institution": "DTU - Technical University of Denmark",
+  "city": "Lyngby",
+  "topics": [
+   "Bayesian ML",
+   "uncertainty",
+   "online learning",
+   "time series"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "haw-hamburg-structrl-phd-structure-based-rl-2027",
+  "title": "StructRL: Doctoral position in Structure-Based Reinforcement Learning for Smart Production (HAW Hamburg, CEADS, start April 2027)",
+  "lab": "StructRL project, 3i Research and Transfer Centre (with two industry partners)",
+  "url": "https://de.linkedin.com/jobs/view/structrl-research-project-doctoral-research-opportunities-in-structure-based-reinforcement-learning-for-smart-production-at-deutsche-mathematiker-vereinigung-dmv-4504667856",
+  "first_seen": "2026-12-27",
+  "deadline": null,
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "LinkedIn job (detail page opened; posted via DMV, no deadline stated)",
+  "institution": "Hamburg University of Applied Sciences (HAW Hamburg)",
+  "city": "Hamburg",
+  "topics": [
+   "reinforcement learning",
+   "graph ML",
+   "optimisation"
+  ],
+  "industrial": false
  }
 ]

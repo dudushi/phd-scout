@@ -431,6 +431,30 @@
   "industrial": true,
   "pref": true
  },
+ "uit-narvik-phd-multimodal-ai-intelligent-infrastructure": {
+  "hub": "Helsinki",
+  "km": 986,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "dtu-wind-artefact-phd-ml-grid-flexibility-2027": {
+  "hub": "Copenhagen",
+  "km": 11,
+  "where": "in",
+  "tier": 1,
+  "industrial": false,
+  "pref": true
+ },
+ "haw-hamburg-structrl-phd-structure-based-rl-2027": {
+  "hub": "Hamburg",
+  "km": 0,
+  "where": "in",
+  "tier": 3,
+  "industrial": false,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
