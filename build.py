@@ -16,18 +16,10 @@ D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
 NEW=[
-dict(id="uit-narvik-phd-multimodal-ai-intelligent-infrastructure",title="PhD Fellow in Multimodal AI for Intelligent Infrastructure (UiT Narvik, 3 years)",lab="Department of Computer Science and Computational Engineering (IDBI)",institution="UiT The Arctic University of Norway",city="Narvik",country="Norway",url="https://no.linkedin.com/jobs/view/phd-fellow-in-multimodal-ai-for-intelligent-infrastructure-at-uit-the-arctic-university-of-norway-4504260988",deadline=None,fit=7,chances="Medium",source="LinkedIn job (detail page opened; deadline is on Jobbnorge, official page not found)",topics=["multimodal fusion","machine learning","time series","computer vision"],industrial=False,
-topic="AI / ML methods for multimodal data fusion (images, time series, sensors, physical models) with uncertainty handling, for prediction, anomaly detection and decision support in infrastructure systems; methodology-focused, 3 years, Narvik.",
-why=["Core is ML: multimodal / cross-modal fusion across images and time series with uncertainty is the direct subject of Kevin's ISPRS multimodal fusion paper and his time-series work.","Narvik is remote and far from every hub (not a city for a partner's tech job market), a personal trade-off rather than a fit issue; Norwegian PhD fellows are well paid.","Domain (infrastructure, sensing) is new and the posting stresses AI methodology; deadline not found, so check Jobbnorge quickly."],
-emph="Multimodal fusion paper, dense prediction and uncertainty / ranking-loss experience; offer a fusion-under-uncertainty proposal."),
-dict(id="dtu-wind-artefact-phd-ml-grid-flexibility-2027",title="3 PhD Scholarships in Machine Learning for Grid Flexibility of Motor-Driven Systems (ERC ARTEFACT, DTU Wind)",lab="Prof. Tomislav Dragicevic, Power to X and Storage section",institution="DTU - Technical University of Denmark",city="Lyngby",country="Denmark",url="https://dk.linkedin.com/jobs/view/phd-scholarships-in-machine-learning-for-grid-flexibility-of-motor-driven-systems-dtu-wind-at-dtu-technical-university-of-denmark-4505913820",deadline=None,fit=6,chances="Medium",source="LinkedIn job (detail page opened; official DTU page / deadline not found)",topics=["Bayesian ML","uncertainty","online learning","time series"],industrial=False,
-topic="Three 3-year ERC-funded PhDs: continual learning that keeps rare events under small memory, physics-informed priors across a fleet of sites, and online Bayesian learning with calibrated uncertainty, run on edge hardware (drives / PLCs); research stays at Princeton, NUS or ETH.",
-why=["Project 3 (online Bayesian learning, calibrated uncertainty) and project 2 (priors across a fleet) match Kevin's Bayesian inference and DaVynci Bayesian edge reinforcement; ML is the core.","Lyngby is about 15 km from Copenhagen (tier-1 hub); DKK 30-37k per month.","Gap: embedded / DSP implementation on power-electronics hardware and energy-systems domain are new; the ad is hardware-leaning, so Medium chances at best. Deadline not found."],
-emph="Online Bayesian updating with calibrated uncertainty (DaVynci), bootstrap / MCMC background, willingness to deploy on edge hardware."),
-dict(id="haw-hamburg-structrl-phd-structure-based-rl-2027",title="StructRL: Doctoral position in Structure-Based Reinforcement Learning for Smart Production (HAW Hamburg, CEADS, start April 2027)",lab="StructRL project, 3i Research and Transfer Centre (with two industry partners)",institution="Hamburg University of Applied Sciences (HAW Hamburg)",city="Hamburg",country="Germany",url="https://de.linkedin.com/jobs/view/structrl-research-project-doctoral-research-opportunities-in-structure-based-reinforcement-learning-for-smart-production-at-deutsche-mathematiker-vereinigung-dmv-4504667856",deadline=None,fit=6,chances="Medium",source="LinkedIn job (detail page opened; posted via DMV, no deadline stated)",topics=["reinforcement learning","graph ML","optimisation"],industrial=False,
-topic="New RL methods that discover the structure of problems, store experience in graphs and evaluate it with dynamic programming, tested on a welding / induction heating digital twin; mathematical and algorithmic focus, 36 months, 100% position, doctorate through CEADS.",
-why=["Graphs plus dynamic programming plus decomposition link to Kevin's graph theory, MILP / optimisation (B.Sc. thesis) and GNN skills; ML / algorithms are the core.","Reinforcement learning is new to him (a learning curve); the ad values maths, RL, probability, graph algorithms, Python.","Hamburg is a tier-3 hub; applied university with a cooperative doctorate, so supervision and prestige are less than a top research university; no deadline stated."],
-emph="Graph algorithms + optimisation (MILP thesis), network dynamics projects, PyTorch / PyG."),
+dict(id="rostock-modius-phd-interpretable-ml-tabular-2027",title="Research Assistant (PhD) in Machine Learning: interpretable ML and ML for tabular data (MODIUS RTG, tender P 147/2026)",lab="Chair of Marine Data Science (Jun.-Prof. Stefan Luedtke), Institute for Visual and Analytic Computing",institution="University of Rostock",city="Rostock",country="Germany",url="https://jobs.uni-rostock.de/jobposting/eed207803b3fb50f1712e2dcbfb0bdacabe3528d",deadline="2027-01-15",fit=6,chances="Medium",source="researchersjob.com copy (opened; official portal link taken from it, portal not opened) + search",topics=["machine learning","interpretable ML","tabular data","environment"],industrial=False,
+topic="DFG Research Training Group MODIUS: interpretable ML and ML for tabular data, e.g. initialising tree-based models from formal knowledge and extracting revised knowledge, applied to marine, environmental or epidemiological problems. Full time, TV-L 13, 1 May 2027 to 30 Apr 2031. Sibling MODIUS posts (hybrid inference, spatiotemporal prediction) share the deadline (seen in search snippets only).",
+why=["ML is the core and the ad asks for a CS / maths degree with strong ML skills; environmental applications connect to Kevin's deforestation / climate work.","Interpretable models and tabular data are away from his dense-prediction and GNN profile (learning curve); the ad stresses very good grades, and the final grade is required (96/110 is middling for German calls).","Rostock is far from every hub (about 190 km to Berlin, 280 km to Hamburg); 4-year contract is attractive. The spatiotemporal-prediction sibling post would fit Kevin better: check it on the portal."],
+emph="Environmental ML experience (L2R4D, multimodal fusion), uncertainty, interest in interpretable models; send the final grade and cover letter."),
 ]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
@@ -96,6 +88,7 @@ if not any(c["id"]=="researchersjob" for c in src): src.append(S("researchersjob
 if not any(c["id"]=="miccai-jobs" for c in src): src.append(S("miccai-jobs","MICCAI Society job board (NEW 2026-12-25)","https://miccai.org/job/","society job board",True,1))
 if not any(c["id"]=="eurasip-jobs" for c in src): src.append(S("eurasip-jobs","EURASIP jobs board (NEW 2026-12-24)","https://jobs.eurasip.org","society job board",True,0))
 if not any(c["id"]=="everyphd" for c in src): src.append(S("everyphd","everyPhD / phdscanner aggregators (NEW 2026-12-22)","https://everyphd.com","aggregator",True,0))
+if not any(c["id"]=="connectionists" for c in src): src.append(S("connectionists","Connectionists mailing list archive (NEW 2026-12-28)","https://mailman.srv.cs.cmu.edu/pipermail/connectionists/","mailing list",True,0))
 for c in src:
     if c["id"] in("everyphd","egu-jobs","abg-cifre","linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij","mastodon-phdposition","ellis-jobs","eurasip-jobs","academictransfer"): c["last_used"]=TS
 W("sources.json",src)
@@ -262,11 +255,11 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**3 new positions, 0 new labs. New channel: Jobbank.dk / Jobindex (Danish job aggregators, reachable via search snippets; 1 hit, DTU ARTEFACT). Archived tonight: 0. Labs now on watch: 0. Blocked: Aalto open-positions page 406, academicpositions / euraxess only via search, Jobbnorge not reachable, jobindex.dk 502 for WebFetch, EPFL ECEO posting now filled.**\n\n"
+HEAD="**1 new position, 0 new labs. New channel: Connectionists mailing list archive (reachable via search only; 0 new hits tonight). Archived tonight: 0. Labs now on watch: 0. Blocked: safran-group.com 403 (Cloudflare), TU Berlin / arbeitsagentur 410, jobrxiv 503, applykite 403, baito 429; euraxess / academicpositions only via search.**\n\n"
 dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
-- **Four calls close on 2026-12-31 (4 days):** Telecom Paris SIGMA (fit 8), Scads.AI Leipzig (fit 7, rolling), Tampere multimodal (fit 6), PoliMi online learning (already applied). Then TUM Buchholz 2027-01-01, Uppsala 2027-01-04, Copenhagen 2027-01-05, Radboud MetaBayes 2027-01-07 (fit 8), ISTA 2027-01-08 (page up tonight, 8 Jan 15:00 CET).
-- PoliMi DADS FEDiscovery (planned) closes 2027-01-14: CV, motivation letter, transcripts, email both supervisors.
-- Bocconi Statistics and ML (Milan) closes 2027-02-08 and needs a research proposal: start drafting in January.
+- **Three calls close on 2026-12-31 (3 days):** Telecom Paris SIGMA (fit 8), Scads.AI Leipzig (fit 7), Tampere multimodal (fit 6); PoliMi online learning is already applied. Next: TUM Buchholz 2027-01-01 (fit 8), Uppsala 01-04, Copenhagen 01-05, Radboud MetaBayes 01-07 (fit 8), ISTA 01-08.
+- PoliMi DADS FEDiscovery (planned, deadline 2027-01-14): CV, motivation letter, transcripts, email both supervisors.
+- Italian note: dottorato rankings give points for the final degree grade (Kevin 96/110); publications and a supervisor who wants him matter most.
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): {s['title']} ({s['institution']}, {s.get('city','')}) fit {s['fit']}, {s['url']}\n" for s in closing)+"""
@@ -276,7 +269,7 @@ dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
 None. Re-checked: no watch lab opened a new call tonight.
 
 ## New labs on your path (Track A)
-None added tonight (not enough time to verify PIs on official pages).
+None added tonight (night spent on position verification; many sites blocked).
 
 ## New directions to consider (Track B)
 None added tonight.
@@ -285,12 +278,17 @@ None added tonight.
 Nothing archived (lifecycle.py: no deadline passed).
 
 ## My applications
-UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, deadline 2027-01-14. Like your applications: the DTU ARTEFACT PhD (Bayesian online learning, like your Bayesian edge reinforcement at DaVynci) and StructRL (graphs, like your GNN work).
+UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, closes 2027-01-14. Like your applications: Rostock MODIUS (ML for environmental data, near your deforestation work).
 
 ## Annual programmes
-Pages reached tonight (14): ISTA (open, 8 Jan 2027), ELLIS PhD (closed), IMPRS-IS (closed), CLS (closed), EPFL EDIC (closed), ETH AI Center, TU/e AI, TUM MDSI, ELLIS Linz, TU Wien LogiCS, UvA IvI, Pioneer Centre (status unknown, per-supervisor), CISPA (404, URL needs fixing), Saarbruecken GSCS (unreachable). PoliTo: 42nd-cycle sessions (convention deadlines 8 Jan 2027 and 16 Mar 2027 for industry-funded scholarships; third admissions session in early 2027, from search). Note for Italian calls: ranking gives points for the final degree grade (Kevin 96/110), so publications and a supervisor who wants him matter most.
+No programme page was re-opened tonight (time went on blocked sites); statuses in programs.json are from 2026-12-27: ISTA open (8 Jan 2027), ELLIS / IMPRS-IS / CLS / EDIC closed. Politecnico di Torino 42nd cycle: a search hit shows 8 Jan 2027 as a scholarship-convention date and 14 Jan 2027 on another row (column unclear, not verified); open the bando PDF to confirm.
 
 ## Unverified leads (not in the table)
+- Forschungszentrum Juelich: PhD Scalable AI and Advanced Computing for Earth Observation (geospatial foundation models, 3 years, TVoeD 13 at 75%, open until filled; search snippets only, official page not opened, arbeitsagentur copy returned 410, so it may be closed). Fit about 8 if open.
+- BIFOLD / TU Berlin: doctoral researcher in foundation models for Earth observation (snippet only; posting returned 410, likely closed).
+- Aalto: doctoral researcher in AI audio watermarking / deepfake detection, start Jan 2027 (page 403, snippet only).
+- Safran CIFRE: foundation models for multivariate time series with physics knowledge (page blocked 403; industrial, fit about 8 if open, strong match with the Chronos-2 work; look it up via ABG).
+- EDF CIFRE: deep-learning model reduction for crystal plasticity (snippet only).
 - UCL Medical Physics: Computer Vision and AI for Intracranial Navigation (2612), 3 years funded, deadline 2027-01-08 (search snippet only; medical robotics focus, fit about 5).
 - DKFZ Heidelberg: several PhDs in agentic AI for medical image analysis, start January 2027 (no deadline, snippet only).
 - LMU Munich: 4-year PhD AI weather modelling with GNN message passing, funded by DWD, open until filled (snippet only; fit about 7 if open, Munich is tier 2).
@@ -298,10 +296,14 @@ Pages reached tonight (14): ISTA (open, 8 Jan 2027), ELLIS PhD (closed), IMPRS-I
 - Checked and closed: EPFL ECEO multimodal EO foundation models (filled), Exeter visibility GNN (closed 8 Dec).
 
 ## New channel tonight
-Jobbank.dk / Jobindex.dk (Danish aggregators): reachable only through search snippets; 1 hit (DTU ARTEFACT, no deadline visible).
+Connectionists mailing list archive (mailman.srv.cs.cmu.edu/pipermail/connectionists): direct fetch of the December index failed (no connection), reachable through search snippets only; 0 new hits (latest indexed PhD posts are from Jan 2026).
 
 ## Coverage
-Web searches: 8 (DTU ARTEFACT, UiT Narvik, medical imaging, CIFRE, EO foundation models, Italian dottorato, EURAXESS site: query, GNN climate) plus 18 LinkedIn queries x 2 pages (36 list requests, 0 blocked, 6 detail) and 14 programme page fetches. Shortfall: 8 searches against the minimum 15 (offset by the 36 LinkedIn requests); other-domain searches: medical imaging, climate GNN, energy (via LinkedIn), robotics (via LinkedIn); 2 industrial queries (CIFRE, LinkedIn Industrial PhD). Programme pages checked: 14. ELLIS-unit institutions: Linz, Tuebingen (IMPRS), Zurich ETH, Eindhoven via programme pages; unit_rotation not advanced (shortfall). Aggregators reached: LinkedIn guest, ELLIS, jobs.ac.uk and EURAXESS (search), jobindex (search); academicpositions and findaphd not reached. Unreachable: Aalto (406), Jobbnorge, CISPA (404), jobindex WebFetch (502).
+- Web searches: 11 (Jan-2027 deadline ML PhDs, EURAXESS site:, CIFRE, industrial PhD DK/SE/NL, Italian dottorato, EO foundation models, drug discovery / bioinformatics GNN, speech / NLP, Rostock MODIUS, connectionists, Juelich EO, Oticon). Minimum 15 NOT met: the run was cut short.
+- LinkedIn: 27 list requests (2 blocked), 3 detail requests; repeated cards were all already in seen.json; linkedin_pages.json not re-checked tonight.
+- Programme pages checked: 0 (minimum 8 NOT met); ELLIS units rotation not advanced.
+- Aggregators reached by some route: EURAXESS, academicpositions, jobs.ac.uk (search snippets), researchersjob (opened); findaphd / scholarshipdb not reached.
+- Unreachable: safran-group.com 403, jobs.tu-berlin.de 410, arbeitsagentur 410, jobrxiv 503, applykite 403, aalto.fi 403, getbaito 429, connectionists archive.
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}
@@ -321,7 +323,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: 2 new positions, 0 new labs, new channel: researchersjob.com. Archived 0, watch 0. Blocked: LinkedIn 429/999 on 6 of 44 list requests; Jobbnorge search 404, VUB / academicpositions not fetchable; EURAXESS, jobs.ac.uk, findaphd only via search**
+**Last run {TS}: 1 new position, 0 new labs, new channel: Connectionists archive. Archived 0, watch 0. Blocked: safran-group, aalto.fi, applykite 403; TU Berlin, arbeitsagentur 410; jobrxiv 503; LinkedIn 2 of 27 list requests blocked**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""
