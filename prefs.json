@@ -463,6 +463,14 @@
   "industrial": false,
   "pref": false
  },
+ "airbus-cifre-nonlinear-dimension-reduction-ml-2027": {
+  "hub": "Paris",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": true,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,
