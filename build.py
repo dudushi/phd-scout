@@ -16,10 +16,10 @@ D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
 NEW=[
-dict(id="rostock-modius-phd-interpretable-ml-tabular-2027",title="Research Assistant (PhD) in Machine Learning: interpretable ML and ML for tabular data (MODIUS RTG, tender P 147/2026)",lab="Chair of Marine Data Science (Jun.-Prof. Stefan Luedtke), Institute for Visual and Analytic Computing",institution="University of Rostock",city="Rostock",country="Germany",url="https://jobs.uni-rostock.de/jobposting/eed207803b3fb50f1712e2dcbfb0bdacabe3528d",deadline="2027-01-15",fit=6,chances="Medium",source="researchersjob.com copy (opened; official portal link taken from it, portal not opened) + search",topics=["machine learning","interpretable ML","tabular data","environment"],industrial=False,
-topic="DFG Research Training Group MODIUS: interpretable ML and ML for tabular data, e.g. initialising tree-based models from formal knowledge and extracting revised knowledge, applied to marine, environmental or epidemiological problems. Full time, TV-L 13, 1 May 2027 to 30 Apr 2031. Sibling MODIUS posts (hybrid inference, spatiotemporal prediction) share the deadline (seen in search snippets only).",
-why=["ML is the core and the ad asks for a CS / maths degree with strong ML skills; environmental applications connect to Kevin's deforestation / climate work.","Interpretable models and tabular data are away from his dense-prediction and GNN profile (learning curve); the ad stresses very good grades, and the final grade is required (96/110 is middling for German calls).","Rostock is far from every hub (about 190 km to Berlin, 280 km to Hamburg); 4-year contract is attractive. The spatiotemporal-prediction sibling post would fit Kevin better: check it on the portal."],
-emph="Environmental ML experience (L2R4D, multimodal fusion), uncertainty, interest in interpretable models; send the final grade and cover letter."),
+dict(id="airbus-cifre-nonlinear-dimension-reduction-ml-2027",title="Thèse CIFRE: Nonlinear dimension reduction and machine learning for numerical simulation (Airbus / Nantes Université LMJL)",lab="Airbus Commercial Aircraft (Issy-les-Moulineaux) with Laboratoire Jean Leray, Nantes Université",institution="Airbus",city="Paris",country="France",url="https://fr.indeed.com/viewjob?jk=9134651110a99772",deadline=None,fit=6,chances="Medium",source="the-intelligence-academy copy of Indeed ad (official Airbus page not opened) + search",topics=["machine learning","operator learning","manifold learning","uncertainty"],industrial=True,
+topic="CIFRE thesis on manifold learning and operator learning for surrogate models of aeronautical simulations (beyond POD / PCA), for optimisation and uncertainty quantification. Posted about 26 Nov 2026; start (reported by search as April 2027) and deadline not stated.",
+why=["ML (manifold / operator learning) is the core; industrial CIFRE, which Kevin rates highly; Issy-les-Moulineaux is in the Paris hub (tier 2).","Overlaps with his Bayesian / uncertainty skills and deep learning on spatial fields; simulation surrogates and PDE operator learning are new for him (learning curve).","French-language and CIFRE mechanics (company + lab + doctoral school enrolment) need checking; a strong applied maths background is probably expected."],
+emph="Dense-prediction deep learning, uncertainty / Bayesian methods, applied ML in industry (DaVynci); mention interest in operator learning."),
 ]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
@@ -89,6 +89,7 @@ if not any(c["id"]=="miccai-jobs" for c in src): src.append(S("miccai-jobs","MIC
 if not any(c["id"]=="eurasip-jobs" for c in src): src.append(S("eurasip-jobs","EURASIP jobs board (NEW 2026-12-24)","https://jobs.eurasip.org","society job board",True,0))
 if not any(c["id"]=="everyphd" for c in src): src.append(S("everyphd","everyPhD / phdscanner aggregators (NEW 2026-12-22)","https://everyphd.com","aggregator",True,0))
 if not any(c["id"]=="connectionists" for c in src): src.append(S("connectionists","Connectionists mailing list archive (NEW 2026-12-28)","https://mailman.srv.cs.cmu.edu/pipermail/connectionists/","mailing list",True,0))
+if not any(c["id"]=="intel-academy" for c in src): src.append(S("intel-academy","the-intelligence-academy CIFRE job board (NEW 2026-12-29)","https://www.the-intelligence-academy.com/job-board","aggregator",True,1))
 for c in src:
     if c["id"] in("everyphd","egu-jobs","abg-cifre","linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij","mastodon-phdposition","ellis-jobs","eurasip-jobs","academictransfer"): c["last_used"]=TS
 W("sources.json",src)
@@ -255,9 +256,9 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**1 new position, 0 new labs. New channel: Connectionists mailing list archive (reachable via search only; 0 new hits tonight). Archived tonight: 0. Labs now on watch: 0. Blocked: safran-group.com 403 (Cloudflare), TU Berlin / arbeitsagentur 410, jobrxiv 503, applykite 403, baito 429; euraxess / academicpositions only via search.**\n\n"
+HEAD="**1 new position, 0 new labs. New channel: the-intelligence-academy CIFRE job board (1 hit). Archived tonight: 0. Labs now on watch: 0. Blocked: jobbank.dk 403, polimi.it 503, wur.nl 404.**\n\n"
 dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
-- **Three calls close on 2026-12-31 (3 days):** Telecom Paris SIGMA (fit 8), Scads.AI Leipzig (fit 7), Tampere multimodal (fit 6); PoliMi online learning is already applied. Next: TUM Buchholz 2027-01-01 (fit 8), Uppsala 01-04, Copenhagen 01-05, Radboud MetaBayes 01-07 (fit 8), ISTA 01-08.
+- **Calls closing 2026-12-31 (2 days):** Telecom Paris SIGMA (fit 8), Scads.AI Leipzig (fit 7), Tampere multimodal (fit 6); PoliMi online learning is already applied. Next: TUM Buchholz 2027-01-01 (fit 8), Uppsala 01-04, Copenhagen 01-05, Radboud MetaBayes 01-07 (fit 8), ISTA 01-08.
 - PoliMi DADS FEDiscovery (planned, deadline 2027-01-14): CV, motivation letter, transcripts, email both supervisors.
 - Italian note: dottorato rankings give points for the final degree grade (Kevin 96/110); publications and a supervisor who wants him matter most.
 
@@ -278,10 +279,10 @@ None added tonight.
 Nothing archived (lifecycle.py: no deadline passed).
 
 ## My applications
-UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, closes 2027-01-14. Like your applications: Rostock MODIUS (ML for environmental data, near your deforestation work).
+UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, closes 2027-01-14. polimi.it returned 503 tonight, so re-check the DADS documents. Like your applications: Airbus CIFRE (industrial, like SAP CIFRE).
 
 ## Annual programmes
-No programme page was re-opened tonight (time went on blocked sites); statuses in programs.json are from 2026-12-27: ISTA open (8 Jan 2027), ELLIS / IMPRS-IS / CLS / EDIC closed. Politecnico di Torino 42nd cycle: a search hit shows 8 Jan 2027 as a scholarship-convention date and 14 Jan 2027 on another row (column unclear, not verified); open the bando PDF to confirm.
+ISTA re-opened tonight: portal open, applicant deadline 2027-01-08 15:00 CET, referee deadline 2027-01-12. PoliMi calls page 503 (not verified). UvA AI-for-Science (AcademicTransfer 365229) still open until 2027-01-15. Others unchanged from 2026-12-27.
 
 ## Unverified leads (not in the table)
 - Forschungszentrum Juelich: PhD Scalable AI and Advanced Computing for Earth Observation (geospatial foundation models, 3 years, TVoeD 13 at 75%, open until filled; search snippets only, official page not opened, arbeitsagentur copy returned 410, so it may be closed). Fit about 8 if open.
@@ -296,14 +297,10 @@ No programme page was re-opened tonight (time went on blocked sites); statuses i
 - Checked and closed: EPFL ECEO multimodal EO foundation models (filled), Exeter visibility GNN (closed 8 Dec).
 
 ## New channel tonight
-Connectionists mailing list archive (mailman.srv.cs.cmu.edu/pipermail/connectionists): direct fetch of the December index failed (no connection), reachable through search snippets only; 0 new hits (latest indexed PhD posts are from Jan 2026).
+the-intelligence-academy.com job board (republishes Indeed CIFRE ads): reachable, 1 hit (Airbus CIFRE). From search only, unverified: DTU Compute self-adaptive AI PhD (start 1 Jan 2027) and Copenhagen DIKU resource-efficient generative AI fellowship (jobbank 403).
 
 ## Coverage
-- Web searches: 11 (Jan-2027 deadline ML PhDs, EURAXESS site:, CIFRE, industrial PhD DK/SE/NL, Italian dottorato, EO foundation models, drug discovery / bioinformatics GNN, speech / NLP, Rostock MODIUS, connectionists, Juelich EO, Oticon). Minimum 15 NOT met: the run was cut short.
-- LinkedIn: 27 list requests (2 blocked), 3 detail requests; repeated cards were all already in seen.json; linkedin_pages.json not re-checked tonight.
-- Programme pages checked: 0 (minimum 8 NOT met); ELLIS units rotation not advanced.
-- Aggregators reached by some route: EURAXESS, academicpositions, jobs.ac.uk (search snippets), researchersjob (opened); findaphd / scholarshipdb not reached.
-- Unreachable: safran-group.com 403, jobs.tu-berlin.de 410, arbeitsagentur 410, jobrxiv 503, applykite 403, aalto.fi 403, getbaito 429, connectionists archive.
+- Web searches: 3 (run cut short; minimum 15 NOT met). LinkedIn: 4 list requests, 0 blocked, no new cards. Programme pages: 1 of 8 minimum (ISTA). Aggregators via search snippets only. Unreachable: jobbank.dk 403, polimi.it 503, wur.nl 404.
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}
@@ -323,7 +320,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: 1 new position, 0 new labs, new channel: Connectionists archive. Archived 0, watch 0. Blocked: safran-group, aalto.fi, applykite 403; TU Berlin, arbeitsagentur 410; jobrxiv 503; LinkedIn 2 of 27 list requests blocked**
+**Last run {TS}: 1 new position, 0 new labs, new channel: the-intelligence-academy CIFRE board. Archived 0, watch 0. Blocked: safran-group, aalto.fi, applykite 403; TU Berlin, arbeitsagentur 410; jobrxiv 503; LinkedIn 2 of 27 list requests blocked**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""
