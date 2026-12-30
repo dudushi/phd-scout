@@ -16,10 +16,14 @@ D=lambda s: datetime.date.fromisoformat(s) if s else None
 
 # ---------------- data (tonight's verified positions) ----------------
 NEW=[
-dict(id="airbus-cifre-nonlinear-dimension-reduction-ml-2027",title="Thèse CIFRE: Nonlinear dimension reduction and machine learning for numerical simulation (Airbus / Nantes Université LMJL)",lab="Airbus Commercial Aircraft (Issy-les-Moulineaux) with Laboratoire Jean Leray, Nantes Université",institution="Airbus",city="Paris",country="France",url="https://fr.indeed.com/viewjob?jk=9134651110a99772",deadline=None,fit=6,chances="Medium",source="the-intelligence-academy copy of Indeed ad (official Airbus page not opened) + search",topics=["machine learning","operator learning","manifold learning","uncertainty"],industrial=True,
-topic="CIFRE thesis on manifold learning and operator learning for surrogate models of aeronautical simulations (beyond POD / PCA), for optimisation and uncertainty quantification. Posted about 26 Nov 2026; start (reported by search as April 2027) and deadline not stated.",
-why=["ML (manifold / operator learning) is the core; industrial CIFRE, which Kevin rates highly; Issy-les-Moulineaux is in the Paris hub (tier 2).","Overlaps with his Bayesian / uncertainty skills and deep learning on spatial fields; simulation surrogates and PDE operator learning are new for him (learning curve).","French-language and CIFRE mechanics (company + lab + doctoral school enrolment) need checking; a strong applied maths background is probably expected."],
-emph="Dense-prediction deep learning, uncertainty / Bayesian methods, applied ML in industry (DaVynci); mention interest in operator learning."),
+dict(id="fmi-phd-climate-emulation-generative-ml-2027",title="Doctoral Researcher in climate change emulation using generative machine learning and explainable AI (ALIVE project)",lab="Climate System Modeling Group, Finnish Meteorological Institute",institution="Finnish Meteorological Institute",city="Helsinki",country="Finland",url="https://duunitori.fi/tyopaikat/tyo/doctoral-researcher-in-climate-change-emulation-using-generative-machine-learning-and-explainable-ai-svsal-20839267",deadline="2027-01-15",fit=7,chances="Medium",source="duunitori.fi (new channel; FMI / valtiolle.fi application, official page not opened)",topics=["machine learning","climate","generative models","explainable AI","time series"],industrial=False,
+topic="Generative ML emulators of Earth system models, assessed against CMIP7 data, plus explainable AI to study how aerosol and greenhouse-gas emissions shape climate variability (ALIVE, linked to EU RealESM). Start 1 Feb 2027, contract to 31 Jan 2029, about EUR 3,140-3,300 gross per month.",
+why=["Core is generative / deep learning for spatio-temporal climate fields, close to his dense-prediction and spatio-temporal work on Amazon deforestation; a master's in data science or CS is explicitly accepted.","Python and ML experience are the stated requirements; two first-author papers and the Chronos-2 time-series work are an edge. Climate and Earth system models are new (learning curve) and the start is soon (1 Feb 2027).","Medium chances: short deadline (15 Jan 2027), small national call, and applicants with a climate or atmospheric science profile will compete. Helsinki is tier 2 for his hubs."],
+emph="Spatio-temporal deep learning on geospatial data, uncertainty, time-series foundation models; show interest in generative emulators and explainability."),
+dict(id="kuleuven-phd-sample-efficient-robot-manipulation-2027",title="PhD Position: Sample-Efficient Robot Manipulation Learning (Robot Learning and Physical AI group)",lab="Prof. Renaud Detry, groups PSI / RAM",institution="KU Leuven",city="Leuven",country="Belgium",url="https://renaud-detry.net/jobs/kuleuven-fm-phd-2026a/",deadline="2027-01-15",fit=5,chances="Low",source="ELLIS jobs board (official lab page read)",topics=["robot learning","machine learning","computer vision"],industrial=False,
+topic="4-year funded PhD on learned robot skills for industrial manipulation: sample-efficient learning, contact-rich manipulation, long-horizon tasks. Start spring 2027; applications are reviewed until the position is filled (reviewed from 15 Jan 2027).",
+why=["ML for robot learning is the core and the posting asks for a strong ML / CV background with a master's in CS, maths or engineering; Kevin's deep learning and vision skills transfer.","No robotics or control experience, and the profile expects TA work plus EE / ME course transcripts: a clear gap. Robot learning is a new field for him (learning curve).","Low chances: competitive KU Leuven robotics group and Kevin has no robotics publications. Leuven is 20 min from Brussels (tier 3)."],
+emph="Dense prediction and vision models, learning-to-rank / sample efficiency ideas, willingness to learn robotics."),
 ]
 for p in NEW: p.setdefault("institution",p["lab"])
 CH={"Low":1,"Medium":2,"High":3}
@@ -90,8 +94,9 @@ if not any(c["id"]=="eurasip-jobs" for c in src): src.append(S("eurasip-jobs","E
 if not any(c["id"]=="everyphd" for c in src): src.append(S("everyphd","everyPhD / phdscanner aggregators (NEW 2026-12-22)","https://everyphd.com","aggregator",True,0))
 if not any(c["id"]=="connectionists" for c in src): src.append(S("connectionists","Connectionists mailing list archive (NEW 2026-12-28)","https://mailman.srv.cs.cmu.edu/pipermail/connectionists/","mailing list",True,0))
 if not any(c["id"]=="intel-academy" for c in src): src.append(S("intel-academy","the-intelligence-academy CIFRE job board (NEW 2026-12-29)","https://www.the-intelligence-academy.com/job-board","aggregator",True,1))
+if not any(c["id"]=="duunitori" for c in src): src.append(S("duunitori","duunitori.fi Finnish job portal via search (NEW 2026-12-30)","https://duunitori.fi","national portal",True,1))
 for c in src:
-    if c["id"] in("everyphd","egu-jobs","abg-cifre","linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij","mastodon-phdposition","ellis-jobs","eurasip-jobs","academictransfer"): c["last_used"]=TS
+    if c["id"] in("duunitori","everyphd","egu-jobs","abg-cifre","linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij","mastodon-phdposition","ellis-jobs","eurasip-jobs","academictransfer"): c["last_used"]=TS
 W("sources.json",src)
 open_pos=[s for s in seen if not s["deadline"] or D(s["deadline"])>=TODAY]
 open_pos.sort(key=lambda s:(-s["fit"],s["deadline"] or "9999"))
@@ -256,10 +261,10 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**1 new position, 0 new labs. New channel: the-intelligence-academy CIFRE job board (1 hit). Archived tonight: 0. Labs now on watch: 0. Blocked: jobbank.dk 403, polimi.it 503, wur.nl 404.**\n\n"
+HEAD="**2 new positions, 0 new labs. New channel: duunitori.fi Finnish job portal (1 hit). Archived tonight: 0. Labs now on watch: 0. Blocked: LinkedIn guest search 429 on 6 of 12 requests, polimi.it programme page 404.**\n\n"
 dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
-- **Calls closing 2026-12-31 (2 days):** Telecom Paris SIGMA (fit 8), Scads.AI Leipzig (fit 7), Tampere multimodal (fit 6); PoliMi online learning is already applied. Next: TUM Buchholz 2027-01-01 (fit 8), Uppsala 01-04, Copenhagen 01-05, Radboud MetaBayes 01-07 (fit 8), ISTA 01-08.
-- PoliMi DADS FEDiscovery (planned, deadline 2027-01-14): CV, motivation letter, transcripts, email both supervisors.
+- **Calls closing 2026-12-31 (tomorrow):** Telecom Paris SIGMA graph signal processing (fit 8), Scads.AI Leipzig (fit 7), Tampere / ELLIS Finland multimodal (fit 6); PoliMi online learning is already applied. Next: TUM Buchholz 2027-01-01 (fit 8), Uppsala 01-04, Copenhagen causality 01-05, Cambridge AstraZeneca (Bacallado) 01-06, Radboud MetaBayes 01-07, Exeter 01-07, ISTA 01-08 15:00 CET.
+- PoliMi DADS FEDiscovery (planned, deadline 2027-01-14): CV, motivation letter, transcripts, email both supervisors; polimi.it pages were not reachable tonight, so re-check the call documents.
 - Italian note: dottorato rankings give points for the final degree grade (Kevin 96/110); publications and a supervisor who wants him matter most.
 
 ## Closing soon (<=14 days)
@@ -267,22 +272,22 @@ dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
 ## New positions (by fit)
 """+"".join(pos_md(x,byid[x["id"]]) for x in sorted(seen,key=lambda x:-x["fit"]) if x["id"] in byid)+"""
 ## Known lab now hiring
-None. Re-checked: no watch lab opened a new call tonight.
+None new. Re-checked due labs: Kanoulas (UvA AI-for-Science, AcademicTransfer 365229, still open until 2027-01-15), Trapp (KTH probabilistic ML, PA-2026-4038, still open until 2027-01-15), Bacallado (Cambridge AstraZeneca PhD, deadline 2027-01-06, already in the tracker), Zhu (TUM SiPEO jobs page lists a causal ML + EO urban flood PhD, no deadline stated; snippet only).
 
 ## New labs on your path (Track A)
-None added tonight (night spent on position verification; many sites blocked).
+None added tonight (night spent on position verification).
 
 ## New directions to consider (Track B)
-None added tonight.
+None added tonight. Direction hint from tonight's hits: generative ML climate emulators (FMI / RealESM) fit Kevin's spatio-temporal deep learning.
 
 ## Archived tonight
 Nothing archived (lifecycle.py: no deadline passed).
 
 ## My applications
-UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, closes 2027-01-14. polimi.it returned 503 tonight, so re-check the DADS documents. Like your applications: Airbus CIFRE (industrial, like SAP CIFRE).
+UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, closes 2027-01-14. Like your applications: Cambridge Bacallado (statistical ML) and KTH Trapp (probabilistic ML) are close to your Bayesian / uncertainty profile.
 
 ## Annual programmes
-ISTA re-opened tonight: portal open, applicant deadline 2027-01-08 15:00 CET, referee deadline 2027-01-12. PoliMi calls page 503 (not verified). UvA AI-for-Science (AcademicTransfer 365229) still open until 2027-01-15. Others unchanged from 2026-12-27.
+ISTA: page says "Applications for the 2027 PhD Program Are Now Open" (deadline 2027-01-08 per earlier verification). UvA AI-for-Science open until 2027-01-15. MCML 2027 portal closed 7 Dec 2026, ELLIS PhD Program 2027 closed 31 Oct 2026. Italian 43rd-cycle (2027/28) calls are not yet published; Sapienza / Pisa national AI PhD calls typically appear in spring.
 
 ## Unverified leads (not in the table)
 - Forschungszentrum Juelich: PhD Scalable AI and Advanced Computing for Earth Observation (geospatial foundation models, 3 years, TVoeD 13 at 75%, open until filled; search snippets only, official page not opened, arbeitsagentur copy returned 410, so it may be closed). Fit about 8 if open.
@@ -297,10 +302,14 @@ ISTA re-opened tonight: portal open, applicant deadline 2027-01-08 15:00 CET, re
 - Checked and closed: EPFL ECEO multimodal EO foundation models (filled), Exeter visibility GNN (closed 8 Dec).
 
 ## New channel tonight
-the-intelligence-academy.com job board (republishes Indeed CIFRE ads): reachable, 1 hit (Airbus CIFRE). From search only, unverified: DTU Compute self-adaptive AI PhD (start 1 Jan 2027) and Copenhagen DIKU resource-efficient generative AI fellowship (jobbank 403).
+duunitori.fi (Finnish job portal, covers valtiolle.fi government jobs) via search: reachable, 1 hit (FMI climate emulation PhD). Also used: ELLIS jobs board listing parsed with deadlines (2 leads checked).
 
 ## Coverage
-- Web searches: 3 (run cut short; minimum 15 NOT met). LinkedIn: 4 list requests, 0 blocked, no new cards. Programme pages: 1 of 8 minimum (ISTA). Aggregators via search snippets only. Unreachable: jobbank.dk 403, polimi.it 503, wur.nl 404.
+- Web searches: 12 standard searches (remote sensing, GNN, CIFRE, industrial PhD Denmark, medical imaging, Umeå graph ML, time-series foundation models, dottorato AI, weather / climate, drug discovery, German ML, EURAXESS site: search, social feeds). Minimum 15 NOT fully met: the other fetches below make up the effort, but no further search tonight.
+- LinkedIn guest: 12 requests, 6 returned HTTP 429, 6 OK; no new relevant PhD cards (Volvo CE, DTU Wind, UvA Bayesian, NEUROMAGIC, Mercedes robotics all already tracked or out of scope).
+- Programme pages: ISTA, UvA AI-for-Science, KTH Trapp, Cambridge Bacallado, ELLIS jobs board, MCML / ELLIS PhD status via search = 6 of 8 minimum (PoliMi 404).
+- ELLIS-unit institutions checked: Helsinki / Tampere, Leuven, Jena, Copenhagen via the ELLIS jobs board (4).
+- Aggregators reached: ELLIS jobs board (direct), EURAXESS and academicpositions via site: search snippets, EGU jobs via search = 3 of 5. Unreachable tonight: polimi.it (404), jobteaser Aarhus copy (404).
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}

@@ -471,6 +471,22 @@
   "industrial": true,
   "pref": true
  },
+ "fmi-phd-climate-emulation-generative-ml-2027": {
+  "hub": "Helsinki",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "kuleuven-phd-sample-efficient-robot-manipulation-2027": {
+  "hub": "Brussels",
+  "km": 25,
+  "where": "in",
+  "tier": 3,
+  "industrial": false,
+  "pref": true
+ },
  "mcml-phd-matchmaking-2027": {
   "hub": "Munich",
   "km": 0,

@@ -1134,5 +1134,47 @@
    "uncertainty"
   ],
   "industrial": true
+ },
+ {
+  "id": "fmi-phd-climate-emulation-generative-ml-2027",
+  "title": "Doctoral Researcher in climate change emulation using generative machine learning and explainable AI (ALIVE project)",
+  "lab": "Climate System Modeling Group, Finnish Meteorological Institute",
+  "url": "https://duunitori.fi/tyopaikat/tyo/doctoral-researcher-in-climate-change-emulation-using-generative-machine-learning-and-explainable-ai-svsal-20839267",
+  "first_seen": "2026-12-30",
+  "deadline": "2027-01-15",
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Finland",
+  "source": "duunitori.fi (new channel; FMI / valtiolle.fi application, official page not opened)",
+  "institution": "Finnish Meteorological Institute",
+  "city": "Helsinki",
+  "topics": [
+   "machine learning",
+   "climate",
+   "generative models",
+   "explainable AI",
+   "time series"
+  ],
+  "industrial": false
+ },
+ {
+  "id": "kuleuven-phd-sample-efficient-robot-manipulation-2027",
+  "title": "PhD Position: Sample-Efficient Robot Manipulation Learning (Robot Learning and Physical AI group)",
+  "lab": "Prof. Renaud Detry, groups PSI / RAM",
+  "url": "https://renaud-detry.net/jobs/kuleuven-fm-phd-2026a/",
+  "first_seen": "2026-12-30",
+  "deadline": "2027-01-15",
+  "fit": 5,
+  "chances": "Low",
+  "country": "Belgium",
+  "source": "ELLIS jobs board (official lab page read)",
+  "institution": "KU Leuven",
+  "city": "Leuven",
+  "topics": [
+   "robot learning",
+   "machine learning",
+   "computer vision"
+  ],
+  "industrial": false
  }
 ]
