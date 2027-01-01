@@ -254,9 +254,9 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**0 new positions, 0 new labs. New channel: UZH jobs portal via search (0 open hits). Archived tonight: 0. Labs now on watch: 0. Blocked: safran-group.com 403, WUR vacancy 404, LinkedIn guest not used tonight.**\n\n"
+HEAD="**0 new positions, 0 new labs. New channel: Informatics Europe job platform (reachable, 0 useful hits). Archived tonight: 4 (ELLIS Tampere multimodal, PoliMi online learning / game theory, Telecom Paris graph summarization, Scads Leipzig medical imaging). Labs now on watch: 2 (Giraldo / Telecom Paris, Xu / Leipzig). Blocked: safran-group.com 403, karrierestart.no 403, edf.fr 403, jobs.uni-jena.de 410, LinkedIn guest 14 of 38 requests failed.**\n\n"
 dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
-- **Calls closing 2026-12-31 (tomorrow):** Telecom Paris SIGMA graph signal processing (fit 8), Scads.AI Leipzig (fit 7), Tampere / ELLIS Finland multimodal (fit 6) close today 2026-12-31; PoliMi online learning is already applied. Next: TUM Buchholz 2027-01-01 (fit 8), Uppsala 01-04, Copenhagen causality 01-05, Cambridge AstraZeneca (Bacallado) 01-06, Radboud MetaBayes 01-07, Exeter 01-07, ISTA 01-08 15:00 CET.
+- **Calls closing soon:** TUM Buchholz / Emmy Noether causal representation learning closes today 2027-01-01 (fit 8); Uppsala 01-04, Copenhagen causality 01-05, Cambridge AstraZeneca (Bacallado) 01-06, Radboud MetaBayes 01-07, Exeter 01-07, ISTA 01-08 15:00 CET (applicants; referees 01-12), PoliMi DADS FEDiscovery 01-14 (planned, see below).
 - PoliMi DADS FEDiscovery (planned, deadline 2027-01-14): CV, motivation letter, transcripts, email both supervisors; polimi.it pages were not reachable tonight, so re-check the call documents.
 - Italian note: dottorato rankings give points for the final degree grade (Kevin 96/110); publications and a supervisor who wants him matter most.
 
@@ -265,7 +265,7 @@ dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
 ## New positions (by fit)
 """+"".join(pos_md(x,byid[x["id"]]) for x in sorted(seen,key=lambda x:-x["fit"]) if x["id"] in byid)+"""
 ## Known lab now hiring
-None new. Re-checked due labs: Kanoulas (UvA AI-for-Science, AcademicTransfer 365229, still open until 2027-01-15), Trapp (KTH probabilistic ML, PA-2026-4038, still open until 2027-01-15), Bacallado (Cambridge AstraZeneca PhD, deadline 2027-01-06, already in the tracker), Zhu (TUM SiPEO jobs page lists a causal ML + EO urban flood PhD, no deadline stated; snippet only).
+None new. Re-checked 2027-01-01: Kanoulas (UvA AI-for-Science, open until 2027-01-15, AcademicTransfer 365229), Trapp (KTH probabilistic ML, still open), Bacallado (Cambridge, closes 2027-01-06 23:59 UK), Albarqouni (Bonn CIR/01/2027 foundation / VLM medicine PhD, open until filled, start Feb-Apr 2027, already tracked), PoliMi page lists DADS call deadline 14 Jan 2027. TUM SiPEO jobs page showed no concrete opening; MCML page has no new call.
 
 ## New labs on your path (Track A)
 None added tonight (night spent on position verification).
@@ -274,19 +274,24 @@ None added tonight (night spent on position verification).
 None added tonight. Direction hint from tonight's hits: generative ML climate emulators (FMI / RealESM) fit Kevin's spatio-temporal deep learning.
 
 ## Archived tonight
-Nothing archived (lifecycle.py: no deadline passed).
+Archived tonight: ELLIS Tampere multimodal PhD, PoliMi online learning and game theory (Kevin applied), Telecom Paris signal-aware graph summarization, Scads Leipzig structure-aware ML for medical imaging. Labs now on watch: Giraldo (Telecom Paris), Xu (Leipzig).
 
 ## My applications
-UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06. PoliMi DADS FEDiscovery: planned, closes 2027-01-14. Like your applications: Cambridge Bacallado (statistical ML) and KTH Trapp (probabilistic ML) are close to your Bayesian / uncertainty profile.
+UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06 (due in 5 days: mention a recent paper of each PI). PoliMi DADS FEDiscovery: planned, closes 2027-01-14 (3rd call 42nd cycle; activities start 1 Feb 2027): prepare CV, motivation letter, transcripts and contact both supervisors now. Like your applications: Cambridge Bacallado (statistical ML) and KTH Trapp (probabilistic ML).
 
 ## Annual programmes
-ISTA: page says "Applications for the 2027 PhD Program Are Now Open" (deadline 2027-01-08 per earlier verification). UvA AI-for-Science open until 2027-01-15. MCML 2027 portal closed 7 Dec 2026, ELLIS PhD Program 2027 closed 31 Oct 2026. Italian 43rd-cycle (2027/28) calls are not yet published; Sapienza / Pisa national AI PhD calls typically appear in spring.
+ISTA (re-opened 2027-01-01): applications OPEN, applicant deadline 8 Jan 2027 15:00 CET, referee deadline 12 Jan 2027 23:59 CET, programme start 15 Sep 2027. UvA AI-for-Science open until 2027-01-15. KTH Probabilistic ML open. PoliMi 3rd call 42nd cycle closes 14 Jan 2027, next call (4th) deadline 15 Apr 2027. MCML 2027 portal closed 7 Dec 2026, ELLIS PhD Program 2027 closed 31 Oct 2026. Italian 43rd-cycle calls not yet published.
 
 ## Unverified leads (not in the table)
 - Forschungszentrum Juelich: PhD Scalable AI and Advanced Computing for Earth Observation (geospatial foundation models, 3 years, TVoeD 13 at 75%, open until filled; search snippets only, official page not opened, arbeitsagentur copy returned 410, so it may be closed). Fit about 8 if open.
 - BIFOLD / TU Berlin: doctoral researcher in foundation models for Earth observation (snippet only; posting returned 410, likely closed).
 - Aalto: doctoral researcher in AI audio watermarking / deepfake detection, start Jan 2027 (page 403, snippet only).
-- Safran CIFRE: foundation models for multivariate time series with physics knowledge (page blocked 403; industrial, fit about 8 if open, strong match with the Chronos-2 work; look it up via ABG).
+- Safran CIFRE: "Modeles de fondation physiques pour l'identification de systemes dynamiques" (Safran Tech, Chateaufort, with GREYC Caen; foundation models for multivariate time series with physical constraints, diffusion / flow matching for inverse problems; Bac+5 AI / maths / CS, PyTorch; 36 months). Posting found in search, official page 403 (Cloudflare), so open / deadline NOT verified. Industrial, fit about 8, strong match with the Chronos-2 work.
+- OsloMet (Oslo, tier 3): PhD Research Fellow in AI and ML (robust learning, time series, network science, simulation-based inference), deadline 2027-01-29, posted 2026-12-28; aggregator copy (researchersjob.com) only, official page not found. Fit about 7 if real.
+- Ville de Paris CIFRE 2027: 10 CIFRE doctoral contracts, deadline 2027-03-01 noon, start 1 Nov 2027, 3 years, EUR 29,046 gross; subject list PDF not readable, so ML topics unknown (industrial-style, Paris tier 2).
+- NTNU ML for time series on graphs (time-series foundation models, spatiotemporal GNNs): deadline was 2026-11-20, closed; strong lab match, watch for the next call.
+- Jena Chair of Geoinformatics GeoAI post: page returns 410, closed.
+- LinkedIn cards checked tonight (no ML core / no deadline / not verified): St. Gallen HSG measuring AI models (behavioural data, not ML core), Hamburg StructRL RL doctoral project (no official page found), Eindhoven cardiac surgery decision support AI, Leiden efficient optimisation for simulation (LinkedIn pages gave no readable description).
 - EDF CIFRE: deep-learning model reduction for crystal plasticity (snippet only).
 - UCL Medical Physics: Computer Vision and AI for Intracranial Navigation (2612), 3 years funded, deadline 2027-01-08 (search snippet only; medical robotics focus, fit about 5).
 - DKFZ Heidelberg: several PhDs in agentic AI for medical image analysis, start January 2027 (no deadline, snippet only).
@@ -295,16 +300,15 @@ ISTA: page says "Applications for the 2027 PhD Program Are Now Open" (deadline 2
 - Checked and closed: EPFL ECEO multimodal EO foundation models (filled), Exeter visibility GNN (closed 8 Dec).
 
 ## New channel tonight
-UZH jobs portal (jobs.uzh.ch) via search: reachable, 0 open hits (forest canopy height PhDs closed 16 Aug 2026).
+Informatics Europe job platform (informatics-europe.org): reachable, 0 useful open hits (Bern deep learning / world models PhD has no deadline and was posted Aug 2026; UZH portal from last night still 0).
 
 ## Coverage
-- Web searches: 6 standard searches tonight (ML PhD Jan 2027, EO deep learning, GNN, CIFRE, satellite time series, plus fetches of Safran, WUR, Vienna Kriege, TUM SiPEO). Minimum 15 NOT met: light holiday-eve run, no new verified positions found; the other checks this week are in earlier digests.
-- LinkedIn guest: 0 requests tonight (skipped).
-- Programme pages: not re-opened tonight (ISTA, UvA, KTH still open per 2026-12-30 check). Minimum 8 NOT met.
-- ELLIS-unit institutions: not rotated tonight.
-- Aggregators reached via search: academicpositions, EGU jobs, ml-news, ABG / intelligence-academy = 3+ of 5.
-- Unreachable: safran-group.com (403), wur.nl vacancy (404), TUM SiPEO jobs page lists no openings.
-- Results: Vienna Kriege PhD closed 2026-03-26; WUR causal EO PhD closed 2026-05-11; UZH canopy height closed 2026-08-16; Safran CIFRE foundation models for time series (fit ~8, industrial) still unverified, find it via ABG or Safran careers.
+- Web searches: 12 searches and 14 page fetches (Jena GeoAI, StructRL, Safran CIFRE, ML PhD Jan 2027, EO deep learning, industrial PhD Denmark, Italian dottorato 43rd cycle, graph / time-series FM, CIFRE in French, closing-date query, OsloMet, plus Informatics Europe, ISTA, UvA, KTH, Cambridge, MCML, PoliMi, Albarqouni, EDF, Ville de Paris). Minimum 15 searches NOT met (holiday run, returns were mostly stale 2026 postings).
+- LinkedIn guest: 38 requests across 12 keywords x 9 locations (4 extra detail fetches); 14 returned no data (blocked / rate-limited); 28 PhD-titled cards, none new and verifiable as ML core with an official page.
+- Programme pages opened: ISTA, UvA AI-for-Science, KTH, MCML, PoliMi, Albarqouni, Cambridge Bacallado (7 of minimum 8; ELLIS units not rotated tonight).
+- ELLIS-unit institutions: not rotated tonight (minimum 4 NOT met).
+- Aggregators reached by some route: academicpositions / EGU jobs / ml-news google-group copies / jobteaser via search = 3+ of 5.
+- Unreachable: safran-group.com (403), edf.fr (403), karrierestart.no (403), jobs.uni-jena.de (410).
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}
@@ -324,7 +328,7 @@ rd=f"""# phd-scout: nightly PhD digest for Kevin
 
 **Website:** https://dudushi.github.io/phd-scout/ (RStudio-style workspace) and [the map with a deadline time slider](https://dudushi.github.io/phd-scout/map.html). Offline copy: [dashboard.html](dashboard.html).
 
-**Last run {TS}: 1 new position, 0 new labs, new channel: the-intelligence-academy CIFRE board. Archived 0, watch 0. Blocked: safran-group, aalto.fi, applykite 403; TU Berlin, arbeitsagentur 410; jobrxiv 503; LinkedIn 2 of 27 list requests blocked**
+**Last run {TS}: 0 new positions, 0 new labs, new channel: Informatics Europe job platform. Archived 4, watch 2 (promoted labs). Blocked: safran-group, edf.fr, karrierestart.no 403; jobs.uni-jena.de 410; LinkedIn guest 14 of 38 requests failed**
 
 ## Closing soon (<=14 days)
 """+"".join(f"- **{s['deadline']}** ({days(s)} d): [{s['title']}]({s['url']}) ({s['institution']}), fit {s['fit']}, chances {s['chances']}\n" for s in closing)+f"""

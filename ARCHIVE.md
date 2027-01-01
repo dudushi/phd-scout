@@ -1,9 +1,13 @@
-# Archive (updated 2026-12-31)
+# Archive (updated 2027-01-01)
 
 Positions whose deadline passed or that went stale. They are never re-reported as new. Calls with fit >= 7 keep their lab on the watch list in LABS.md.
 
 | Archived | Fit | Title | Lab / PI | City | Country | Deadline | Reason | Lab kept? |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-01 | 6 | [PhD in Multimodal Learning, Foundation Models and Agentic Systems](https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found) | Multimodal Intelligence Lab, ELLIS Institute Finland | Tampere | Finland | 2026-12-31 | deadline passed | no |
+| 2027-01-01 | 3 | [PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)](https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory) | Prof. A. Marchesi | Milan | Italy | 2026-12-31 | deadline passed | no |
+| 2027-01-01 | 8 | [Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees)](https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf) | Jhony H. Giraldo, Aref Einizade, Philippe Ciblat | Palaiseau | France | 2026-12-31 | deadline passed | yes (watch) |
+| 2027-01-01 | 7 | [2 PhD Researchers in Machine Learning & Medical Image Analysis (structure-aware ML, ScaDS.AI)](https://ellis.eu/research/jobs/2026-12-31-2-phd-researchers-in-machine-learning-medical-image-analysis) | Structure-Aware Machine Learning group, Xiaowei Xu, ScaDS.AI | Leipzig | Germany | 2026-12-31 | deadline passed | yes (watch) |
 | 2026-12-25 | 6 | [Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring](https://www.kth.se/lediga-jobb/992477?l=en) | Assoc. Prof. A. Nascetti, Geodesy and Geoinformatics | Stockholm | Sweden | 2026-12-24 | deadline passed | no |
 | 2026-12-25 | 5 | [Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning](https://www.kth.se/lediga-jobb/991843?l=en) | Assoc. Prof. Z. Kalantari, Environmental Engineering | Stockholm | Sweden | 2026-12-24 | deadline passed | no |
 | 2026-12-25 | 4 | [Doctoral student (licentiate) in compound climate risks and adaptation (CASCADES)](https://www.kth.se/lediga-jobb/991900?l=en) | Assoc. Prof. Z. Kalantari / G. Taheri, SEED | Stockholm | Sweden | 2026-12-24 | deadline passed | no |

@@ -622,9 +622,18 @@
    "graph ml"
   ],
   "hook": "Bayesian edge reinforcement from user feedback as a signal-on-graph summarisation problem.",
-  "lifecycle": "active",
+  "lifecycle": "watch",
   "first_seen": "2026-12-16",
-  "next_check": "2027-01-02"
+  "next_check": "2027-01-02",
+  "past_calls": [
+   {
+    "id": "telecom-paris-phd-signal-aware-graph-summarization",
+    "title": "Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees)",
+    "deadline": "2026-12-31",
+    "fit": 8,
+    "url": "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf"
+   }
+  ]
  },
  {
   "id": "weichwald-sebastian-copenhagen",
@@ -914,7 +923,16 @@
   ],
   "hook": "Spatial ranking losses from L2R4D as a structure-aware objective for noisy-label medical segmentation.",
   "first_seen": "2026-12-25",
-  "lifecycle": "active",
-  "next_check": "2027-01-08"
+  "lifecycle": "watch",
+  "next_check": "2027-01-08",
+  "past_calls": [
+   {
+    "id": "scads-leipzig-structure-aware-ml-medical-imaging-2027",
+    "title": "2 PhD Researchers in Machine Learning & Medical Image Analysis (structure-aware ML, ScaDS.AI)",
+    "deadline": "2026-12-31",
+    "fit": 7,
+    "url": "https://ellis.eu/research/jobs/2026-12-31-2-phd-researchers-in-machine-learning-medical-image-analysis"
+   }
+  ]
  }
 ]

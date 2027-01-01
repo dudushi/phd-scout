@@ -210,5 +210,92 @@
   "archived_on": "2026-12-25",
   "archive_reason": "deadline passed",
   "lab_kept": false
+ },
+ {
+  "id": "ellis-tampere-multimodal-phd",
+  "title": "PhD in Multimodal Learning, Foundation Models and Agentic Systems",
+  "lab": "Multimodal Intelligence Lab, ELLIS Institute Finland",
+  "url": "https://ellis.eu/research/jobs/2026-12-31-multiple-phd-and-postdoc-positions-in-multimodal-learning-found",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-31",
+  "fit": 6,
+  "chances": "Medium",
+  "country": "Finland",
+  "source": "other (ELLIS jobs)",
+  "institution": "Tampere University / ELLIS Institute Finland",
+  "topics": [
+   "computer vision"
+  ],
+  "city": "Tampere",
+  "archived_on": "2027-01-01",
+  "archive_reason": "deadline passed",
+  "lab_kept": false
+ },
+ {
+  "id": "polimi-phd-online-learning-game-theory",
+  "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant)",
+  "lab": "Prof. A. Marchesi",
+  "url": "https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory",
+  "first_seen": "2026-12-04",
+  "deadline": "2026-12-31",
+  "fit": 3,
+  "chances": "Medium",
+  "country": "Italy",
+  "source": "other (ELLIS jobs)",
+  "institution": "Politecnico di Milano",
+  "topics": [
+   "bayesian ml"
+  ],
+  "city": "Milan",
+  "archived_on": "2027-01-01",
+  "archive_reason": "deadline passed",
+  "lab_kept": false
+ },
+ {
+  "id": "telecom-paris-phd-signal-aware-graph-summarization",
+  "title": "Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees)",
+  "lab": "Jhony H. Giraldo, Aref Einizade, Philippe Ciblat",
+  "url": "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf",
+  "first_seen": "2026-12-16",
+  "deadline": "2026-12-31",
+  "fit": 8,
+  "chances": "Medium",
+  "country": "France",
+  "source": "ELLIS jobs board + official call PDF",
+  "institution": "Telecom Paris, Institut Polytechnique de Paris",
+  "city": "Palaiseau",
+  "topics": [
+   "graph ml",
+   "gnn theory",
+   "graph signal processing"
+  ],
+  "industrial": false,
+  "archived_on": "2027-01-01",
+  "archive_reason": "deadline passed",
+  "lab_kept": true
+ },
+ {
+  "id": "scads-leipzig-structure-aware-ml-medical-imaging-2027",
+  "title": "2 PhD Researchers in Machine Learning & Medical Image Analysis (structure-aware ML, ScaDS.AI)",
+  "lab": "Structure-Aware Machine Learning group, Xiaowei Xu, ScaDS.AI",
+  "url": "https://ellis.eu/research/jobs/2026-12-31-2-phd-researchers-in-machine-learning-medical-image-analysis",
+  "first_seen": "2026-12-25",
+  "deadline": "2026-12-31",
+  "fit": 7,
+  "chances": "Medium",
+  "country": "Germany",
+  "source": "other (ELLIS jobs board; ELLIS page and MICCAI Society job page opened; PI homepage read)",
+  "institution": "Leipzig University (ScaDS.AI)",
+  "city": "Leipzig",
+  "topics": [
+   "computer vision",
+   "medical imaging",
+   "segmentation",
+   "multimodal learning"
+  ],
+  "industrial": false,
+  "archived_on": "2027-01-01",
+  "archive_reason": "deadline passed",
+  "lab_kept": true
  }
 ]

@@ -23,14 +23,6 @@
   "industrial": false,
   "pref": true
  },
- "ellis-tampere-multimodal-phd": {
-  "hub": "Helsinki",
-  "km": 161,
-  "where": "far",
-  "tier": 2,
-  "industrial": false,
-  "pref": false
- },
  "supsi-idsia-phd-causal-multi-agent": {
   "hub": "Milan",
   "km": 63,
@@ -46,14 +38,6 @@
   "tier": 2,
   "industrial": false,
   "pref": false
- },
- "polimi-phd-online-learning-game-theory": {
-  "hub": "Milan",
-  "km": 0,
-  "where": "in",
-  "tier": 0,
-  "industrial": false,
-  "pref": true
  },
  "kth-phd-probabilistic-ml-trapp": {
   "hub": "Stockholm",
@@ -220,14 +204,6 @@
   "km": 0,
   "where": "in",
   "tier": 0,
-  "industrial": false,
-  "pref": true
- },
- "telecom-paris-phd-signal-aware-graph-summarization": {
-  "hub": "Paris",
-  "km": 18,
-  "where": "in",
-  "tier": 2,
   "industrial": false,
   "pref": true
  },
@@ -407,14 +383,6 @@
   "industrial": true,
   "pref": true
  },
- "scads-leipzig-structure-aware-ml-medical-imaging-2027": {
-  "hub": "Berlin",
-  "km": 149,
-  "where": "far",
-  "tier": 1,
-  "industrial": false,
-  "pref": false
- },
  "bocconi-phd-statistics-machine-learning-2027": {
   "hub": "Milan",
   "km": 0,
@@ -566,6 +534,38 @@
   "tier": 2,
   "industrial": false,
   "pref": true
+ },
+ "ellis-tampere-multimodal-phd": {
+  "hub": "Helsinki",
+  "km": 161,
+  "where": "far",
+  "tier": 2,
+  "industrial": false,
+  "pref": false
+ },
+ "polimi-phd-online-learning-game-theory": {
+  "hub": "Milan",
+  "km": 0,
+  "where": "in",
+  "tier": 0,
+  "industrial": false,
+  "pref": true
+ },
+ "telecom-paris-phd-signal-aware-graph-summarization": {
+  "hub": "Paris",
+  "km": 18,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
+ },
+ "scads-leipzig-structure-aware-ml-medical-imaging-2027": {
+  "hub": "Berlin",
+  "km": 149,
+  "where": "far",
+  "tier": 1,
+  "industrial": false,
+  "pref": false
  },
  "zhu-xiaoxiang": {
   "hub": "Munich",
