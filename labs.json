@@ -934,5 +934,39 @@
     "url": "https://ellis.eu/research/jobs/2026-12-31-2-phd-researchers-in-machine-learning-medical-image-analysis"
    }
   ]
+ },
+ {
+  "id": "watch-simon-buchholz-emmy-noether-group-with-prof-niki-kilbertus-a",
+  "pi": "Simon Buchholz (Emmy Noether group) with Prof. Niki Kilbertus, AI for Scientific Modeling",
+  "lab": "Simon Buchholz (Emmy Noether group) with Prof. Niki Kilbertus, AI for Scientific Modeling",
+  "institution": "TU Munich",
+  "city": "Munich",
+  "country": "Germany",
+  "track": "A",
+  "fit": 8,
+  "topics": [
+   "causal ML",
+   "Bayesian ML",
+   "foundation models"
+  ],
+  "why": "Posted a strong-fit PhD call (Promotionsstelle im Bereich des maschinellen Lernens (causal representation learning, Emmy Noether group)); watch for the next one.",
+  "recent_papers": [],
+  "page_url": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
+  "openings_page": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd",
+  "hook": "",
+  "first_seen": "2027-01-02",
+  "last_checked": "2027-01-02",
+  "status": "past call expired; watching for the next",
+  "past_calls": [
+   {
+    "id": "tum-phd-causal-representation-learning-buchholz-2027",
+    "title": "Promotionsstelle im Bereich des maschinellen Lernens (causal representation learning, Emmy Noether group)",
+    "deadline": "2027-01-01",
+    "fit": 8,
+    "url": "https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd"
+   }
+  ],
+  "lifecycle": "watch",
+  "next_check": "2027-01-09"
  }
 ]

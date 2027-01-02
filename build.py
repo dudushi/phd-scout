@@ -87,6 +87,7 @@ if not any(c["id"]=="everyphd" for c in src): src.append(S("everyphd","everyPhD 
 if not any(c["id"]=="connectionists" for c in src): src.append(S("connectionists","Connectionists mailing list archive (NEW 2026-12-28)","https://mailman.srv.cs.cmu.edu/pipermail/connectionists/","mailing list",True,0))
 if not any(c["id"]=="intel-academy" for c in src): src.append(S("intel-academy","the-intelligence-academy CIFRE job board (NEW 2026-12-29)","https://www.the-intelligence-academy.com/job-board","aggregator",True,1))
 if not any(c["id"]=="uzh-jobs" for c in src): src.append(S("uzh-jobs","UZH jobs portal via search (NEW 2026-12-31)","https://www.jobs.uzh.ch","university portal",True,0))
+if not any(c["id"]=="philab-cin" for c in src): src.append(S("philab-cin","ESA Phi-lab CIN schemes via search (NEW 2027-01-02)","https://cin.philab.esa.int","society job board",True,0))
 if not any(c["id"]=="duunitori" for c in src): src.append(S("duunitori","duunitori.fi Finnish job portal via search (NEW 2026-12-30)","https://duunitori.fi","national portal",True,1))
 for c in src:
     if c["id"] in("duunitori","everyphd","egu-jobs","abg-cifre","linkedin-guest-jobs","websearch","phdfinder-telegram","uva-werkenbij","mastodon-phdposition","ellis-jobs","eurasip-jobs","academictransfer"): c["last_used"]=TS
@@ -254,9 +255,9 @@ newlabsA=[l for l in LABS_NEW if l["track"]=="A"]; newlabsB=[l for l in LABS_NEW
 def pos_md(s,p):
     return f"### {p['title']}\n- **Lab / PI:** {p['lab']}; {p['institution']}, {p['city']}, {p['country']}\n- **Link:** {p['url']} | **Deadline:** {dl(s)} | **Source:** {p['source']}\n- **Topic:** {p['topic']}\n- **Fit {p['fit']}/10, chances {p['chances']}:**\n"+"".join(f"  - {w}\n" for w in p["why"])+f"- **Emphasise:** {p['emph']}\n\n"
 byid={p["id"]:p for p in NEW}
-HEAD="**0 new positions, 0 new labs. New channel: Informatics Europe job platform (reachable, 0 useful hits). Archived tonight: 4 (ELLIS Tampere multimodal, PoliMi online learning / game theory, Telecom Paris graph summarization, Scads Leipzig medical imaging). Labs now on watch: 2 (Giraldo / Telecom Paris, Xu / Leipzig). Blocked: safran-group.com 403, karrierestart.no 403, edf.fr 403, jobs.uni-jena.de 410, LinkedIn guest 14 of 38 requests failed.**\n\n"
+HEAD="**0 new positions, 0 new labs. New channel: ESA Phi-lab cin.philab.esa.int schemes (reachable via search, 0 useful hits: visiting-researcher schemes, not PhDs). Archived tonight: 1 (TUM Buchholz causal representation learning, closed 2027-01-01). Labs now on watch: 1 (Buchholz / Emmy Noether group, TUM). Blocked: LinkedIn guest search HTTP 429 on all requests tonight, jobs.ac.uk 403.**\n\n"
 dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
-- **Calls closing soon:** TUM Buchholz / Emmy Noether causal representation learning closes today 2027-01-01 (fit 8); Uppsala 01-04, Copenhagen causality 01-05, Cambridge AstraZeneca (Bacallado) 01-06, Radboud MetaBayes 01-07, Exeter 01-07, ISTA 01-08 15:00 CET (applicants; referees 01-12), PoliMi DADS FEDiscovery 01-14 (planned, see below).
+- **Calls closing soon:** Aarhus distributional regression 01-03 (fit 6); Uppsala 01-04, Copenhagen causality 01-05, Cambridge AstraZeneca (Bacallado) 01-06, Radboud MetaBayes 01-07, Exeter 01-07, ISTA 01-08 15:00 CET (applicants; referees 01-12), PoliMi DADS FEDiscovery 01-14 (planned, see below).
 - PoliMi DADS FEDiscovery (planned, deadline 2027-01-14): CV, motivation letter, transcripts, email both supervisors; polimi.it pages were not reachable tonight, so re-check the call documents.
 - Italian note: dottorato rankings give points for the final degree grade (Kevin 96/110); publications and a supervisor who wants him matter most.
 
@@ -265,22 +266,22 @@ dig=f"# PhD digest {TS}\n\n"+HEAD+"""## Action needed today
 ## New positions (by fit)
 """+"".join(pos_md(x,byid[x["id"]]) for x in sorted(seen,key=lambda x:-x["fit"]) if x["id"] in byid)+"""
 ## Known lab now hiring
-None new. Re-checked 2027-01-01: Kanoulas (UvA AI-for-Science, open until 2027-01-15, AcademicTransfer 365229), Trapp (KTH probabilistic ML, still open), Bacallado (Cambridge, closes 2027-01-06 23:59 UK), Albarqouni (Bonn CIR/01/2027 foundation / VLM medicine PhD, open until filled, start Feb-Apr 2027, already tracked), PoliMi page lists DADS call deadline 14 Jan 2027. TUM SiPEO jobs page showed no concrete opening; MCML page has no new call.
+None new. Re-checked earlier (pages not re-opened tonight beyond ISTA): Kanoulas (UvA AI-for-Science, open until 2027-01-15, AcademicTransfer 365229), Trapp (KTH probabilistic ML, still open), Bacallado (Cambridge, closes 2027-01-06 23:59 UK), Albarqouni (Bonn CIR/01/2027 foundation / VLM medicine PhD, open until filled, start Feb-Apr 2027, already tracked), PoliMi page lists DADS call deadline 14 Jan 2027. TUM SiPEO jobs page showed no concrete opening; MCML page has no new call.
 
 ## New labs on your path (Track A)
-None added tonight (night spent on position verification).
+None added tonight (holiday run, LinkedIn blocked).
 
 ## New directions to consider (Track B)
 None added tonight. Direction hint from tonight's hits: generative ML climate emulators (FMI / RealESM) fit Kevin's spatio-temporal deep learning.
 
 ## Archived tonight
-Archived tonight: ELLIS Tampere multimodal PhD, PoliMi online learning and game theory (Kevin applied), Telecom Paris signal-aware graph summarization, Scads Leipzig structure-aware ML for medical imaging. Labs now on watch: Giraldo (Telecom Paris), Xu (Leipzig).
+Archived: TUM Buchholz / Emmy Noether causal representation learning (deadline passed). Lab now on watch: Buchholz / Kilbertus group (TUM).
 
 ## My applications
 UvA symmetries, MCML matchmaking, SAP CIFRE, PoliMi online learning: applied, no news found tonight; follow-ups 2027-01-06 (due in 5 days: mention a recent paper of each PI). PoliMi DADS FEDiscovery: planned, closes 2027-01-14 (3rd call 42nd cycle; activities start 1 Feb 2027): prepare CV, motivation letter, transcripts and contact both supervisors now. Like your applications: Cambridge Bacallado (statistical ML) and KTH Trapp (probabilistic ML).
 
 ## Annual programmes
-ISTA (re-opened 2027-01-01): applications OPEN, applicant deadline 8 Jan 2027 15:00 CET, referee deadline 12 Jan 2027 23:59 CET, programme start 15 Sep 2027. UvA AI-for-Science open until 2027-01-15. KTH Probabilistic ML open. PoliMi 3rd call 42nd cycle closes 14 Jan 2027, next call (4th) deadline 15 Apr 2027. MCML 2027 portal closed 7 Dec 2026, ELLIS PhD Program 2027 closed 31 Oct 2026. Italian 43rd-cycle calls not yet published.
+ISTA (re-verified 2027-01-02): applications OPEN, applicant deadline 8 Jan 2027 15:00 CET, referee deadline 12 Jan 2027 23:59 CET, programme start 15 Sep 2027. UvA AI-for-Science open until 2027-01-15. KTH Probabilistic ML open. PoliMi 3rd call 42nd cycle closes 14 Jan 2027, next call (4th) deadline 15 Apr 2027. MCML 2027 portal closed 7 Dec 2026, ELLIS PhD Program 2027 closed 31 Oct 2026. Italian 43rd-cycle calls not yet published.
 
 ## Unverified leads (not in the table)
 - Forschungszentrum Juelich: PhD Scalable AI and Advanced Computing for Earth Observation (geospatial foundation models, 3 years, TVoeD 13 at 75%, open until filled; search snippets only, official page not opened, arbeitsagentur copy returned 410, so it may be closed). Fit about 8 if open.
@@ -300,15 +301,18 @@ ISTA (re-opened 2027-01-01): applications OPEN, applicant deadline 8 Jan 2027 15
 - Checked and closed: EPFL ECEO multimodal EO foundation models (filled), Exeter visibility GNN (closed 8 Dec).
 
 ## New channel tonight
-Informatics Europe job platform (informatics-europe.org): reachable, 0 useful open hits (Bern deep learning / world models PhD has no deadline and was posted Aug 2026; UZH portal from last night still 0).
+ESA Phi-lab Collaborative Innovation Network (cin.philab.esa.int): reachable via search, 0 useful hits (visiting-researcher schemes, deadlines passed, no PhDs).
+
+## Checked tonight, not added
+- Leeds 2517 Satellite monitoring of environmental and climate risks (deadline 2027-04-30): NON-FUNDED and EO / civil-engineering core, not ML core. Skipped.
+- Utrecht fault-slip ML PhD (EGU jobs 8923, start June 2027): Earth-science MSc required, ML a tool. Skipped.
+- Unverified leads from 2027-01-01 (Juelich EO, Safran CIFRE, OsloMet, LMU weather GNN, DKFZ, UCL) remain unverified tonight; Safran CIFRE page still only reachable as search snippet.
 
 ## Coverage
-- Web searches: 12 searches and 14 page fetches (Jena GeoAI, StructRL, Safran CIFRE, ML PhD Jan 2027, EO deep learning, industrial PhD Denmark, Italian dottorato 43rd cycle, graph / time-series FM, CIFRE in French, closing-date query, OsloMet, plus Informatics Europe, ISTA, UvA, KTH, Cambridge, MCML, PoliMi, Albarqouni, EDF, Ville de Paris). Minimum 15 searches NOT met (holiday run, returns were mostly stale 2026 postings).
-- LinkedIn guest: 38 requests across 12 keywords x 9 locations (4 extra detail fetches); 14 returned no data (blocked / rate-limited); 28 PhD-titled cards, none new and verifiable as ML core with an official page.
-- Programme pages opened: ISTA, UvA AI-for-Science, KTH, MCML, PoliMi, Albarqouni, Cambridge Bacallado (7 of minimum 8; ELLIS units not rotated tonight).
-- ELLIS-unit institutions: not rotated tonight (minimum 4 NOT met).
-- Aggregators reached by some route: academicpositions / EGU jobs / ml-news google-group copies / jobteaser via search = 3+ of 5.
-- Unreachable: safran-group.com (403), edf.fr (403), karrierestart.no (403), jobs.uni-jena.de (410).
+- Web searches: 4 searches and 4 page fetches (general ML PhD Jan 2027, EURAXESS site: query, EO deep learning, CIFRE in French; Leeds, ISTA, EGU jobs, jobs.ac.uk). Minimum 15 NOT met: holiday run, low yield, LinkedIn blocked.
+- LinkedIn guest: 4 requests, all HTTP 429 (blocked); no retry with other keywords.
+- Programme pages opened: ISTA only (minimum 8 NOT met). ELLIS-unit rotation not done (minimum 4 NOT met).
+- Aggregators reached by some route: EURAXESS (search), academicpositions (search), EGU jobs (fetch); jobs.ac.uk 403.
 """
 open(f"digests/{TS}.md","w").write(dig)
 apps=J("applications.json",[]); allpos={x["id"]:x for x in J("archive.json",[])+seen}; alllabs={x["id"]:x for x in labs}

@@ -295,14 +295,6 @@
   "industrial": false,
   "pref": false
  },
- "tum-phd-causal-representation-learning-buchholz-2027": {
-  "hub": "Munich",
-  "km": 0,
-  "where": "in",
-  "tier": 2,
-  "industrial": false,
-  "pref": true
- },
  "dtu-phd-context-aware-ai-traveller-behaviour-2027": {
   "hub": "Copenhagen",
   "km": 11,
@@ -566,6 +558,14 @@
   "tier": 1,
   "industrial": false,
   "pref": false
+ },
+ "tum-phd-causal-representation-learning-buchholz-2027": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
  },
  "zhu-xiaoxiang": {
   "hub": "Munich",
@@ -838,5 +838,13 @@
   "tier": 1,
   "industrial": false,
   "pref": false
+ },
+ "watch-simon-buchholz-emmy-noether-group-with-prof-niki-kilbertus-a": {
+  "hub": "Munich",
+  "km": 0,
+  "where": "in",
+  "tier": 2,
+  "industrial": false,
+  "pref": true
  }
 }
